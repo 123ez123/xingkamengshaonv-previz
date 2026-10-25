@@ -1,0 +1,102 @@
+{
+  "sample_rate": 22050,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "fps": 24,
+  "timeline_frames": 1344,
+  "duration_seconds": 56.0,
+  "track_count": 38,
+  "dialogue_count": 9,
+  "effect_track_count": 29,
+  "unscaled_mix_peak": 0.8462493896484375,
+  "master_gain": 1,
+  "final_mix_peak": 0.8462493896484375,
+  "clipped_samples": 0,
+  "note": "临时审核占位声音；9条对白复用原WAV，粉桃为人声嘤拟声。效果由标准库自主合成，无音乐。最终配音、真实动物拟声与声音设计仍待正式制作。",
+  "files": [
+    {
+      "file_name": "01_桃子.wav",
+      "duration_seconds": 2.9751927437641723,
+      "peak": 0.660675048828125,
+      "sample_count": 65603
+    },
+    {
+      "file_name": "02_水仙花精灵.wav",
+      "duration_seconds": 3.7281632653061223,
+      "peak": 0.940277099609375,
+      "sample_count": 82206
+    },
+    {
+      "file_name": "03_桃子.wav",
+      "duration_seconds": 1.7947845804988662,
+      "peak": 0.54498291015625,
+      "sample_count": 39575
+    },
+    {
+      "file_name": "04_水仙花精灵.wav",
+      "duration_seconds": 1.189342403628118,
+      "peak": 0.165802001953125,
+      "sample_count": 26225
+    },
+    {
+      "file_name": "05_男生A.wav",
+      "duration_seconds": 2.49578231292517,
+      "peak": 0.43182373046875,
+      "sample_count": 55032
+    },
+    {
+      "file_name": "06_桃子.wav",
+      "duration_seconds": 1.8035374149659864,
+      "peak": 0.781097412109375,
+      "sample_count": 39768
+    },
+    {
+      "file_name": "07_男生B.wav",
+      "duration_seconds": 3.0205442176870747,
+      "peak": 0.5621337890625,
+      "sample_count": 66603
+    },
+    {
+      "file_name": "08_男生C.wav",
+      "duration_seconds": 1.335736961451247,
+      "peak": 0.502166748046875,
+      "sample_count": 29453
+    },
+    {
+      "file_name": "09_粉桃_劝阻拟声.wav",
+      "duration_seconds": 2.4073015873015873,
+      "peak": 0.338409423828125,
+      "sample_count": 53081
+    },
+    {
+      "file_name": "FX_弹丸掠过_审核占位.wav",
+      "duration_seconds": 0.28,
+      "peak": 0.3599853515625,
+      "sample_count": 6174
+    },
+    {
+      "file_name": "FX_弹丸撞墙桌_审核占位.wav",
+      "duration_seconds": 0.28,
+      "peak": 0.3511962890625,
+      "sample_count": 6174
+    },
+    {
+      "file_name": "FX_轻脚步_审核占位.wav",
+      "duration_seconds": 0.18,
+      "peak": 0.334747314453125,
+      "sample_count": 3969
+    },
+    {
+      "file_name": "FX_门把拉动受阻_审核占位.wav",
+      "duration_seconds": 0.64,
+      "peak": 0.347412109375,
+      "sample_count": 14112
+    },
+    {
+      "file_name": "整场临时混音_56秒.wav",
+      "duration_seconds": 56.0,
+      "peak": 0.846221923828125,
+      "sample_count": 1234800
+    }
+  ]
+}

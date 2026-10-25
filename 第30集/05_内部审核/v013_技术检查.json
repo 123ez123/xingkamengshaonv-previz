@@ -1,0 +1,734 @@
+{
+  "file": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\04_新版预演\\E30_30-1_30-2_v013.blend",
+  "images": 26,
+  "unpacked_images": [],
+  "libraries": 0,
+  "sounds": [
+    {
+      "name": "30-1_精灵世界_动作音效.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\30-1_精灵世界_动作音效.wav"
+    },
+    {
+      "name": "30-1_精灵世界_无词旋律提示.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\30-1_精灵世界_无词旋律提示.wav"
+    },
+    {
+      "name": "30-1_精灵世界_环境.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\30-1_精灵世界_环境.wav"
+    },
+    {
+      "name": "30-2_操场夜_动作音效.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\30-2_操场夜_动作音效.wav"
+    },
+    {
+      "name": "30-2_操场夜_环境.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\30-2_操场夜_环境.wav"
+    },
+    {
+      "name": "D01_精灵A.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D01_精灵A.wav"
+    },
+    {
+      "name": "D02_精灵B.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D02_精灵B.wav"
+    },
+    {
+      "name": "D03_精灵C.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D03_精灵C.wav"
+    },
+    {
+      "name": "D04_精灵A.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D04_精灵A.wav"
+    },
+    {
+      "name": "D05_精灵B.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D05_精灵B.wav"
+    },
+    {
+      "name": "D06_森木宇.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D06_森木宇.wav"
+    },
+    {
+      "name": "D07_桃子.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D07_桃子.wav"
+    },
+    {
+      "name": "D08_严诺一.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D08_严诺一.wav"
+    },
+    {
+      "name": "D09_欧阳雪.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D09_欧阳雪.wav"
+    },
+    {
+      "name": "D10_森木宇.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D10_森木宇.wav"
+    },
+    {
+      "name": "D11_桃子.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D11_桃子.wav"
+    },
+    {
+      "name": "D12_欧阳雪.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D12_欧阳雪.wav"
+    },
+    {
+      "name": "D13_严诺一.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D13_严诺一.wav"
+    },
+    {
+      "name": "D14_苍冥夜.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D14_苍冥夜.wav"
+    },
+    {
+      "name": "D15_桃子.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D15_桃子.wav"
+    },
+    {
+      "name": "D16_桃子.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D16_桃子.wav"
+    },
+    {
+      "name": "D17_森木宇.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D17_森木宇.wav"
+    },
+    {
+      "name": "D18_欧阳雪.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D18_欧阳雪.wav"
+    },
+    {
+      "name": "D19_严诺一.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D19_严诺一.wav"
+    },
+    {
+      "name": "D20_森木宇.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D20_森木宇.wav"
+    },
+    {
+      "name": "D21_森木宇.wav",
+      "packed": true,
+      "filepath": "//..\\02_资产\\声音\\v012\\D21_森木宇.wav"
+    }
+  ],
+  "strips": [
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D01_精灵A_临时对白",
+      "start": 101,
+      "end": 225,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D02_精灵B_临时对白",
+      "start": 269,
+      "end": 380,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D03_精灵C_临时对白",
+      "start": 413,
+      "end": 521,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D04_精灵A_临时对白",
+      "start": 557,
+      "end": 591,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D05_精灵B_临时对白",
+      "start": 618,
+      "end": 632,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "D06_森木宇_临时对白",
+      "start": 697,
+      "end": 757,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "临时_动作音效",
+      "start": 1,
+      "end": 813,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "临时_环境",
+      "start": 1,
+      "end": 813,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "name": "临时_无词旋律提示",
+      "start": 1,
+      "end": 813,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D07_桃子_临时对白",
+      "start": 407,
+      "end": 454,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D08_严诺一_临时对白",
+      "start": 476,
+      "end": 492,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D09_欧阳雪_临时对白",
+      "start": 507,
+      "end": 546,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D10_森木宇_临时对白",
+      "start": 587,
+      "end": 717,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D11_桃子_临时对白",
+      "start": 740,
+      "end": 757,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D12_欧阳雪_临时对白",
+      "start": 740,
+      "end": 754,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D13_严诺一_临时对白",
+      "start": 741,
+      "end": 756,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D14_苍冥夜_临时对白",
+      "start": 767,
+      "end": 853,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D15_桃子_临时对白",
+      "start": 991,
+      "end": 1103,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D16_桃子_临时对白",
+      "start": 1295,
+      "end": 1604,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D17_森木宇_临时对白",
+      "start": 1703,
+      "end": 1773,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D18_欧阳雪_临时对白",
+      "start": 1799,
+      "end": 1902,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D19_严诺一_临时对白",
+      "start": 1943,
+      "end": 2097,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D20_森木宇_临时对白",
+      "start": 2147,
+      "end": 2379,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "D21_森木宇_临时对白",
+      "start": 2600,
+      "end": 2695,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "临时_动作音效",
+      "start": 1,
+      "end": 2855,
+      "mute": false,
+      "volume": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "name": "临时_环境",
+      "start": 1,
+      "end": 2855,
+      "mute": false,
+      "volume": 1.0
+    }
+  ],
+  "checks": [
+    {
+      "shot": "01_02",
+      "samples": 12,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "01_03",
+      "samples": 56,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "01_04",
+      "samples": 48,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "01_05",
+      "samples": 48,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "01_06",
+      "samples": 21,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "01_07",
+      "samples": 9,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_02",
+      "samples": 8,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_07",
+      "samples": 6,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_11",
+      "samples": 6,
+      "head_flags": [],
+      "possible_eye_occlusions": [
+        {
+          "frame": 267,
+          "eye": "桃子_眼",
+          "by": "双柱_-1"
+        },
+        {
+          "frame": 267,
+          "eye": "桃子_眼.001",
+          "by": "双柱_-1"
+        },
+        {
+          "frame": 270,
+          "eye": "桃子_眼",
+          "by": "双柱_-1"
+        }
+      ],
+      "pet_clipping": [
+        {
+          "frame": 264,
+          "pet": "粉桃",
+          "x": [
+            0.822,
+            0.942
+          ],
+          "y": [
+            0.719,
+            1.012
+          ]
+        },
+        {
+          "frame": 267,
+          "pet": "粉桃",
+          "x": [
+            0.842,
+            0.96
+          ],
+          "y": [
+            0.711,
+            1.001
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "02_14",
+      "samples": 20,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_15",
+      "samples": 24,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_16",
+      "samples": 9,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_17",
+      "samples": 18,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_18",
+      "samples": 8,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": [
+        {
+          "frame": 566,
+          "pet": "粉桃",
+          "x": [
+            0.942,
+            0.995
+          ],
+          "y": [
+            0.572,
+            0.673
+          ]
+        },
+        {
+          "frame": 569,
+          "pet": "粉桃",
+          "x": [
+            0.955,
+            1.005
+          ],
+          "y": [
+            0.575,
+            0.675
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "02_19",
+      "samples": 52,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_20",
+      "samples": 8,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_21",
+      "samples": 36,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_22",
+      "samples": 7,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_23",
+      "samples": 6,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_24",
+      "samples": 7,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_25",
+      "samples": 8,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_27",
+      "samples": 40,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_29",
+      "samples": 13,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_31",
+      "samples": 79,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_31C",
+      "samples": 26,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_32",
+      "samples": 20,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_33",
+      "samples": 32,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_34",
+      "samples": 48,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_35",
+      "samples": 68,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_36",
+      "samples": 23,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_36B",
+      "samples": 21,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_36C",
+      "samples": 55,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_39",
+      "samples": 13,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    },
+    {
+      "shot": "02_40",
+      "samples": 36,
+      "head_flags": [],
+      "possible_eye_occlusions": [],
+      "pet_clipping": []
+    }
+  ],
+  "float_ranges": [
+    {
+      "scene": "30-1_精灵世界",
+      "layer": "精灵A_悬浮层",
+      "z_min": -0.037552203983068466,
+      "z_max": 0.03775808960199356
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "layer": "精灵B_悬浮层",
+      "z_min": -0.03729137405753136,
+      "z_max": 0.0375337190926075
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "layer": "精灵C_悬浮层",
+      "z_min": -0.03766496106982231,
+      "z_max": 0.037678394466638565
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "苍冥夜_悬浮层",
+      "z_min": -0.07571245729923248,
+      "z_max": 0.07569866627454758
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "炮仗花精灵_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.3294767439365387
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "君子兰精灵_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.32947370409965515
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "冰箭精灵_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.3293968737125397
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "冰麒麟_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.3294006288051605
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "幽冥精灵_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.3294183611869812
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "玄舞精灵_悬浮层",
+      "z_min": 0.0,
+      "z_max": 0.32943737506866455
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "粉桃_位移表演层",
+      "z_min": -0.026771828532218933,
+      "z_max": 0.18065719306468964
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "冰果_位移表演层",
+      "z_min": -0.026239359751343727,
+      "z_max": 0.20795688033103943
+    },
+    {
+      "scene": "30-2_操场夜",
+      "layer": "紫珞_位移表演层",
+      "z_min": -0.025251811370253563,
+      "z_max": 0.17276398837566376
+    }
+  ]
+}

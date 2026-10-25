@@ -1,0 +1,15 @@
+{
+  "original_208_now": 208,
+  "inserted_wide": [
+    481,
+    516
+  ],
+  "original_674_now": 710,
+  "frame_end": 1016,
+  "time_mapping": {
+    "through_428": "unchanged",
+    "428_to_480": "stretch_to_428_to_516",
+    "after_480": "+36"
+  },
+  "user_live_edits_preserved": true
+}

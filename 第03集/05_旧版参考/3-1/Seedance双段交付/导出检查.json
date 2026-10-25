@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "source_blend_sha256": "767da6579159069de873ad1ac0d4a15840c9eb70e9ab92df837f80586b85e9ff",
+  "split_after_frame": 672,
+  "total_frames": 1230,
+  "videos": [
+    {
+      "name": "EP03_3-1_v04_01_28s.mp4",
+      "duration_seconds": 28.0,
+      "frames": 672,
+      "fps": 24.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "bytes": 9987589,
+      "endpoints": [
+        {
+          "source_frame": 1,
+          "mean_absolute_pixel_error": 0.653
+        },
+        {
+          "source_frame": 672,
+          "mean_absolute_pixel_error": 0.573
+        }
+      ]
+    },
+    {
+      "name": "EP03_3-1_v04_02_23s25.mp4",
+      "duration_seconds": 23.25,
+      "frames": 558,
+      "fps": 24.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "bytes": 10066252,
+      "endpoints": [
+        {
+          "source_frame": 673,
+          "mean_absolute_pixel_error": 0.655
+        },
+        {
+          "source_frame": 1230,
+          "mean_absolute_pixel_error": 0.474
+        }
+      ]
+    }
+  ],
+  "both_prompts_cover_all_asset_tags": true
+}

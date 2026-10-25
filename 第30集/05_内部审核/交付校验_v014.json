@@ -1,0 +1,39 @@
+{
+  "version": "v014",
+  "created": "2026-10-23T10:18:10.000093",
+  "frames": 3666,
+  "fps": 24,
+  "duration": 152.75,
+  "audio": {
+    "duration": 152.75,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak_dbfs": -2.458576900555713,
+    "clipped_samples": 0
+  },
+  "dialogue_count": 21,
+  "max_dialogue_overrun": 0,
+  "packed_sounds": 26,
+  "files": [
+    {
+      "path": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\04_新版预演\\E30_30-1_30-2_v014.blend",
+      "bytes": 270513345,
+      "sha256": "3653fb5bc1a460c76d7a74ed6b1f959e12a85f5a7a348e61c8efa828c414af36"
+    },
+    {
+      "path": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\05_内部审核\\E30_v014_悬浮萌宠_带声预览.mp4",
+      "bytes": 6470090,
+      "sha256": "06574aacba77cdadc47cc3ccb65299a395ae0282b9af04dff6b3fa391329adc0"
+    },
+    {
+      "path": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\02_资产\\声音\\v012\\对白时间表_v012.json",
+      "bytes": 17334,
+      "sha256": "c8d71497d6f62b1ef0e0e54ce7d026b1b07127381173824fd3ed85d8888eda42"
+    },
+    {
+      "path": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\02_资产\\声音\\v012\\E30_v012_全段临时混音.wav",
+      "bytes": 29328044,
+      "sha256": "401575915e5dd8b3f7f265ad9a047b10199310798df7a9aff3a74e3bc781308c"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "file": "第29集_电影白模预演_v07.blend",
+  "sha256": "fa019d95151c39b41eaaadb36a2db639d74d1cb0acb0ee9de02ab93c4766ef2f",
+  "reopened": true,
+  "saved_frame": 1,
+  "frames": 7599,
+  "fps": 24,
+  "seconds": 316.625,
+  "cameras": 84,
+  "packed_sounds": 35,
+  "dialogue_lines": 24,
+  "packed_reference_images": 6,
+  "fonts_packed": true,
+  "libraries": 0,
+  "scenes": [
+    "审核剪辑_带声粗剪",
+    "第29集_连续预演"
+  ],
+  "review_movie_relative_path": "//..\\06_输出\\审核材料\\第29集_内部带声粗剪_v07.mp4",
+  "review_movie_exists": true,
+  "group_shot_29": [
+    {
+      "frame": 2250,
+      "who": "桃子",
+      "projection": [
+        0.8472925424575806,
+        0.4902302622795105,
+        6.61199426651001
+      ]
+    },
+    {
+      "frame": 2250,
+      "who": "欧阳雪",
+      "projection": [
+        0.24693086743354797,
+        0.5047677755355835,
+        7.544100284576416
+      ]
+    },
+    {
+      "frame": 2250,
+      "who": "严诺一",
+      "projection": [
+        0.44822704792022705,
+        0.503828763961792,
+        7.477213382720947
+      ]
+    },
+    {
+      "frame": 2273,
+      "who": "桃子",
+      "projection": [
+        0.8472926020622253,
+        0.4902355372905731,
+        6.611993312835693
+      ]
+    },
+    {
+      "frame": 2273,
+      "who": "欧阳雪",
+      "projection": [
+        0.24914146959781647,
+        0.504854679107666,
+        7.550510883331299
+      ]
+    },
+    {
+      "frame": 2273,
+      "who": "严诺一",
+      "projection": [
+        0.44616562128067017,
+        0.5037356019020081,
+        7.470803737640381
+      ]
+    },
+    {
+      "frame": 2297,
+      "who": "桃子",
+      "projection": [
+        0.8472926616668701,
+        0.49024108052253723,
+        6.611992359161377
+      ]
+    },
+    {
+      "frame": 2297,
+      "who": "欧阳雪",
+      "projection": [
+        0.25144413113594055,
+        0.5049450397491455,
+        7.5572004318237305
+      ]
+    },
+    {
+      "frame": 2297,
+      "who": "严诺一",
+      "projection": [
+        0.44401079416275024,
+        0.5036381483078003,
+        7.464115619659424
+      ]
+    }
+  ],
+  "proportions": [
+    {
+      "who": "桃子",
+      "height": 1.6,
+      "float_reference": 0
+    },
+    {
+      "who": "欧阳雪",
+      "height": 1.6,
+      "float_reference": 0
+    },
+    {
+      "who": "严诺一",
+      "height": 1.6,
+      "float_reference": 0
+    },
+    {
+      "who": "炮仗花精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "君子兰精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "冰箭精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "冰麒麟",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "幽冥精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "玄舞精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "AI精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "热搜精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "信号精灵",
+      "height": 1.55,
+      "float_reference": 0.3
+    },
+    {
+      "who": "粉桃",
+      "height": 0.2,
+      "float_reference": 1.43
+    },
+    {
+      "who": "冰果",
+      "height": 0.2,
+      "float_reference": 1.43
+    },
+    {
+      "who": "紫珞",
+      "height": 0.2,
+      "float_reference": 1.43
+    }
+  ],
+  "source_movie_hash_matches": true,
+  "limitations": "本次重开与技术/截图检查不等于人类全片实时看听验收；无正式歌曲/精细表演/Seedance试生成。"
+}

@@ -1,0 +1,472 @@
+[
+  {
+    "id": 1,
+    "speaker": "桃子",
+    "text": "风铃草精灵，护花铜铃。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 3,
+    "file": "D001.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 2,
+    "speaker": "风铃草精灵",
+    "text": "桃子，你怎么了？星卡师是不能用魔法攻击普通人的，你忘了吗？",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D002.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 3,
+    "speaker": "桃子",
+    "text": "风铃草精灵，照我说的去做。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D003.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 4,
+    "speaker": "桃子",
+    "text": "拂风流音。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 3,
+    "file": "D004.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 5,
+    "speaker": "男生C",
+    "text": "头晕……我要吐了……",
+    "voice": "Microsoft Kangkang",
+    "rate": 2,
+    "file": "D005.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 6,
+    "speaker": "男生A和B",
+    "text": "她到底是什么人……怎么会变身，还会变出这些东西……",
+    "voice": "Microsoft Kangkang",
+    "rate": 3,
+    "file": "D006.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 7,
+    "speaker": "男生C",
+    "text": "放我出去！你听见没有！放我出去！",
+    "voice": "Microsoft Kangkang",
+    "rate": 4,
+    "file": "D007.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 8,
+    "speaker": "桃子",
+    "text": "我熬夜学习，刻苦用功，努力追赶，我那么努力地融入这里……",
+    "voice": "Microsoft Yaoyao",
+    "rate": 3,
+    "file": "D008.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 9,
+    "speaker": "桃子",
+    "text": "而你们呢？总是偏见的认为我会拖A班成绩的后腿……",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D009.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 10,
+    "speaker": "桃子",
+    "text": "拂风流音！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D010.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 11,
+    "speaker": "严诺一",
+    "text": "桃子！",
+    "voice": "Microsoft Huihui",
+    "rate": 4,
+    "file": "D011.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 12,
+    "speaker": "欧阳雪",
+    "text": "桃子！",
+    "voice": "Microsoft Huihui Desktop",
+    "rate": 4,
+    "file": "D012.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 13,
+    "speaker": "严诺一",
+    "text": "桃子，停手！",
+    "voice": "Microsoft Huihui",
+    "rate": 4,
+    "file": "D013.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 14,
+    "speaker": "严诺一",
+    "text": "桃子，在人类面前变身是我们星卡师的禁忌，被人知道我们的身份怎么办！",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D014.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 15,
+    "speaker": "欧阳雪",
+    "text": "诺一，拦住桃子。我去拿梦境卷轴。",
+    "voice": "Microsoft Huihui Desktop",
+    "rate": 3,
+    "file": "D015.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 16,
+    "speaker": "严诺一·幻听",
+    "text": "欧阳雪说得对，我们早该离你远一点。",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D016.wav",
+    "subjective": true,
+    "internal": false
+  },
+  {
+    "id": 17,
+    "speaker": "欧阳雪·幻听",
+    "text": "这烂摊子谁爱管谁管，我真的受够了。",
+    "voice": "Microsoft Huihui Desktop",
+    "rate": 3,
+    "file": "D017.wav",
+    "subjective": true,
+    "internal": false
+  },
+  {
+    "id": 18,
+    "speaker": "桃子",
+    "text": "我就知道你们会这么说。你和欧阳雪都看不起我，不想跟我扯上关系。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D018.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 19,
+    "speaker": "严诺一",
+    "text": "桃子，认真看着我，我刚才只说了“停手”。",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D019.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 20,
+    "speaker": "桃子",
+    "text": "是你！刚才你就是这么说的。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D020.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 21,
+    "speaker": "桃子",
+    "text": "水仙花精灵，大蒜头攻击！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D021.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 22,
+    "speaker": "水仙花精灵",
+    "text": "桃子……",
+    "voice": "Microsoft Huihui",
+    "rate": 1,
+    "file": "D022.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 23,
+    "speaker": "桃子",
+    "text": "攻击！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D023.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 24,
+    "speaker": "严诺一",
+    "text": "桃子，你听我说……",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D024.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 25,
+    "speaker": "桃子",
+    "text": "我不听！你们所有人都在讨厌我。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D025.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 26,
+    "speaker": "严诺一",
+    "text": "星梦之光，暗夜力量，变身！",
+    "voice": "Microsoft Huihui",
+    "rate": 4,
+    "file": "D026.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 27,
+    "speaker": "严诺一",
+    "text": "桃子！你别胡思乱想！我和欧阳雪从来没有这么想过，也从没觉得你拖累我们！",
+    "voice": "Microsoft Huihui",
+    "rate": 4,
+    "file": "D027.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 28,
+    "speaker": "桃子",
+    "text": "我果然是你们的累赘！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D028.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 29,
+    "speaker": "严诺一",
+    "text": "我们从来没觉得你是负担！",
+    "voice": "Microsoft Huihui",
+    "rate": 4,
+    "file": "D029.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 30,
+    "speaker": "桃子",
+    "text": "我知道你们都后悔认识我了。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 3,
+    "file": "D030.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 31,
+    "speaker": "严诺一·心声",
+    "text": "怎么回事？桃子眼睛里的黑雾是什么？",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D031.wav",
+    "subjective": false,
+    "internal": true
+  },
+  {
+    "id": 32,
+    "speaker": "严诺一·心声",
+    "text": "你听不见，那就看着我——",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D032.wav",
+    "subjective": false,
+    "internal": true
+  },
+  {
+    "id": 33,
+    "speaker": "桃子",
+    "text": "连你也要对我出手了吗？！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D033.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 34,
+    "speaker": "桃子·心声",
+    "text": "好温暖的感觉……",
+    "voice": "Microsoft Yaoyao",
+    "rate": 1,
+    "file": "D034.wav",
+    "subjective": false,
+    "internal": true
+  },
+  {
+    "id": 35,
+    "speaker": "桃子",
+    "text": "诺一，你的脸……",
+    "voice": "Microsoft Yaoyao",
+    "rate": 1,
+    "file": "D035.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 36,
+    "speaker": "严诺一",
+    "text": "现在能好好听我说话了？",
+    "voice": "Microsoft Huihui",
+    "rate": 2,
+    "file": "D036.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 37,
+    "speaker": "桃子",
+    "text": "我听见你们说……后悔认识我。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 2,
+    "file": "D037.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 38,
+    "speaker": "严诺一",
+    "text": "我和欧阳雪永远不会说那种话。",
+    "voice": "Microsoft Huihui",
+    "rate": 2,
+    "file": "D038.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 39,
+    "speaker": "桃子",
+    "text": "可每句话都像真的，我越怕你们不要我，就越听见你们赶我走……",
+    "voice": "Microsoft Yaoyao",
+    "rate": 2,
+    "file": "D039.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 40,
+    "speaker": "严诺一",
+    "text": "没关系，你只要记住一件事……",
+    "voice": "Microsoft Huihui",
+    "rate": 2,
+    "file": "D040.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 41,
+    "speaker": "严诺一",
+    "text": "记住，我和欧阳雪永远在你身边。",
+    "voice": "Microsoft Huihui",
+    "rate": 2,
+    "file": "D041.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 42,
+    "speaker": "严诺一",
+    "text": "你刚才应该是被黑灵力控制了，所以想法被扭曲了，星卡师之间的真心共鸣可以让黑灵力无法寄生，你现在应该没事了。",
+    "voice": "Microsoft Huihui",
+    "rate": 3,
+    "file": "D042.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 43,
+    "speaker": "桃子·心声",
+    "text": "我竟然伤害了最信任我的朋友，还用魔法禁锢了同学。",
+    "voice": "Microsoft Yaoyao",
+    "rate": 2,
+    "file": "D043.wav",
+    "subjective": false,
+    "internal": true
+  },
+  {
+    "id": 44,
+    "speaker": "桃子",
+    "text": "怎么办？我触犯星卡师不能暴露身份，不能伤害普通人的禁忌怎么办？！",
+    "voice": "Microsoft Yaoyao",
+    "rate": 4,
+    "file": "D044.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 45,
+    "speaker": "男生A",
+    "text": "不、不要杀我！我会什么都不说。",
+    "voice": "Microsoft Kangkang",
+    "rate": 3,
+    "file": "D045.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 46,
+    "speaker": "男生B",
+    "text": "对不起、对不起，我什么都没看到。",
+    "voice": "Microsoft Kangkang",
+    "rate": 4,
+    "file": "D046.wav",
+    "subjective": false,
+    "internal": false
+  },
+  {
+    "id": 47,
+    "speaker": "男生C",
+    "text": "马上放了我们，不然我就把刚才拍的视频发布到网上。",
+    "voice": "Microsoft Kangkang",
+    "rate": 4,
+    "file": "D047.wav",
+    "subjective": false,
+    "internal": false
+  }
+]

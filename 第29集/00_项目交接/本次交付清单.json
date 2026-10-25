@@ -1,0 +1,41 @@
+{
+  "current_blend": "04_新版预演/第29集_电影白模预演_v07.blend",
+  "current_review": "06_输出/审核材料/第29集_内部带声粗剪_v07.mp4",
+  "frames": 7599,
+  "fps": 24,
+  "seconds": 316.625,
+  "reopen_check": true,
+  "movie_decode_check": true,
+  "files": [
+    {
+      "path": "04_新版预演/第29集_电影白模预演_v07.blend",
+      "bytes": 111925622,
+      "sha256": "fa019d95151c39b41eaaadb36a2db639d74d1cb0acb0ee9de02ab93c4766ef2f"
+    },
+    {
+      "path": "06_输出/审核材料/第29集_内部带声粗剪_v07.mp4",
+      "bytes": 9925592,
+      "sha256": "163bd59de4151100a63b2afdf1f6e5f3d643bb3a8a1e97389f6f9c0608cbc04e"
+    },
+    {
+      "path": "README_打开工程.md",
+      "bytes": 2794,
+      "sha256": "afd76224a385ff97ba562448924fc9dab55487ab7c163af4e00e7ff528ddbd75"
+    },
+    {
+      "path": "04_新版预演/分镜与对白总表.md",
+      "bytes": 9413,
+      "sha256": "d7d489287f3b297f98200c2da205217a6030a1c246eb28ee69dc9c650e1507bc"
+    },
+    {
+      "path": "04_新版预演/自审与交付说明.md",
+      "bytes": 4864,
+      "sha256": "4c1fce865ec1ef19f0c8a0c5c3499d5813a20384a6c113cc8f6735606b55a896"
+    },
+    {
+      "path": "02_资产/正式资产与缺失清单.md",
+      "bytes": 1347,
+      "sha256": "e41b4b4fc116965aa41359bc18aaf99cba0d5422d5c79fd091e8831cb347a66b"
+    }
+  ]
+}

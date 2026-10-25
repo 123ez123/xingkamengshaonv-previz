@@ -1,0 +1,180 @@
+{
+  "file": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\04_新版预演\\E30_30-1_30-2_v009.blend",
+  "scenes": [
+    {
+      "name": "30-1_精灵世界",
+      "fps": 24,
+      "frames": [
+        1,
+        1008
+      ],
+      "cameras": 9,
+      "objects": 114
+    },
+    {
+      "name": "30-2_操场夜",
+      "fps": 24,
+      "frames": [
+        1,
+        3960
+      ],
+      "cameras": 40,
+      "objects": 423
+    }
+  ],
+  "libraries": [],
+  "images": 26,
+  "unpacked": [],
+  "closeup_checks": [
+    {
+      "shot": "01_02",
+      "subject": "精灵A",
+      "sample_count": 18,
+      "flagged": []
+    },
+    {
+      "shot": "01_03",
+      "subject": "精灵A",
+      "sample_count": 42,
+      "flagged": []
+    },
+    {
+      "shot": "01_04",
+      "subject": "精灵B",
+      "sample_count": 36,
+      "flagged": []
+    },
+    {
+      "shot": "01_05",
+      "subject": "精灵C",
+      "sample_count": 36,
+      "flagged": []
+    },
+    {
+      "shot": "01_06",
+      "subject": "精灵A",
+      "sample_count": 24,
+      "flagged": []
+    },
+    {
+      "shot": "01_07",
+      "subject": "精灵B",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_02",
+      "subject": "苍冥夜",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_07",
+      "subject": "桃子",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_11",
+      "subject": "桃子",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_15",
+      "subject": "桃子",
+      "sample_count": 24,
+      "flagged": []
+    },
+    {
+      "shot": "02_16",
+      "subject": "严诺一",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_17",
+      "subject": "欧阳雪",
+      "sample_count": 18,
+      "flagged": []
+    },
+    {
+      "shot": "02_19",
+      "subject": "森木宇",
+      "sample_count": 36,
+      "flagged": []
+    },
+    {
+      "shot": "02_21",
+      "subject": "苍冥夜",
+      "sample_count": 36,
+      "flagged": []
+    },
+    {
+      "shot": "02_22",
+      "subject": "冰麒麟",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_23",
+      "subject": "冰箭精灵",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_24",
+      "subject": "君子兰精灵",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_25",
+      "subject": "炮仗花精灵",
+      "sample_count": 12,
+      "flagged": []
+    },
+    {
+      "shot": "02_27",
+      "subject": "桃子",
+      "sample_count": 30,
+      "flagged": []
+    },
+    {
+      "shot": "02_29",
+      "subject": "桃子",
+      "sample_count": 24,
+      "flagged": []
+    },
+    {
+      "shot": "02_31",
+      "subject": "桃子",
+      "sample_count": 96,
+      "flagged": []
+    },
+    {
+      "shot": "02_33",
+      "subject": "森木宇",
+      "sample_count": 30,
+      "flagged": []
+    },
+    {
+      "shot": "02_34",
+      "subject": "欧阳雪",
+      "sample_count": 42,
+      "flagged": []
+    },
+    {
+      "shot": "02_35",
+      "subject": "严诺一",
+      "sample_count": 66,
+      "flagged": []
+    },
+    {
+      "shot": "02_36",
+      "subject": "森木宇",
+      "sample_count": 84,
+      "flagged": []
+    }
+  ]
+}

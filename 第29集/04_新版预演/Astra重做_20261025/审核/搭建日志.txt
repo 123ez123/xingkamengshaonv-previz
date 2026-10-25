@@ -1,0 +1,27 @@
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:14: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  S.world=bpy.data.worlds.new('夜色_有层次');S.world.use_nodes=True
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+MASTER BAKED 1451
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:421: DeprecationWarning: 'SoundStrip.frame_final_end' is expected to be removed in Blender 6.0
+  music.frame_final_end=S.frame_end
+Traceback (most recent call last):
+  File "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py", line 452, in <module>
+    (ROOT/'审核/复用对象.json').write_text(json.dumps(names,ensure_ascii=False,indent=2),encoding='utf8')
+                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Program Files\Blender Foundation\Blender 5.1\5.1\python\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type Object is not JSON serializable
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

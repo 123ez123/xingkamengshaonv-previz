@@ -1,0 +1,1440 @@
+{
+  "status": "v02_manual_landmark_reprojection_refinement",
+  "room_m": [
+    8.2,
+    7.0,
+    3.35
+  ],
+  "dimension_authorization": "User requested regular school scale and slightly enlarged interior, no measurements available",
+  "dimension_reference": "https://www.legco.gov.hk/yr98-99/english/fc/pwsc/papers/pw200156.htm",
+  "source_reference_area_m2": [
+    56,
+    67
+  ],
+  "axes": {
+    "X": "teaching wall towards rear display",
+    "Y": "exterior windows towards corridor",
+    "Z": "up"
+  },
+  "desk_size_m": [
+    0.45,
+    0.62,
+    0.74
+  ],
+  "seat_height_m": 0.437,
+  "count_confidence": "20 pairs, inferred from 5 visible desk columns x 4, pending high-angle confirmation",
+  "exterior_windows": [
+    {
+      "x0": 0.72,
+      "x1": 3.7,
+      "z0": 1.05,
+      "z1": 2.63
+    },
+    {
+      "x0": 4.49,
+      "x1": 7.47,
+      "z0": 1.05,
+      "z1": 2.63
+    }
+  ],
+  "corridor_openings": [
+    {
+      "type": "door",
+      "x0": 0.77,
+      "x1": 1.75,
+      "z0": 0,
+      "z1": 2.5
+    },
+    {
+      "type": "window",
+      "x0": 2.68,
+      "x1": 5.31,
+      "z0": 1.073,
+      "z1": 2.433
+    },
+    {
+      "type": "door",
+      "x0": 6.57,
+      "x1": 7.55,
+      "z0": 0,
+      "z1": 2.5
+    }
+  ],
+  "desks": [
+    {
+      "id": "R01_C01",
+      "desk": [
+        2.8692,
+        1.0893,
+        0
+      ],
+      "chair": [
+        3.3292,
+        1.0893,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R01_C02",
+      "desk": [
+        2.8975,
+        2.2411,
+        0
+      ],
+      "chair": [
+        3.3575,
+        2.2411,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R01_C03",
+      "desk": [
+        3.0158,
+        3.5484,
+        0
+      ],
+      "chair": [
+        3.4478,
+        3.5484,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.432,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R01_C04",
+      "desk": [
+        3.002,
+        4.7912,
+        0
+      ],
+      "chair": [
+        3.4307,
+        4.7912,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.4287,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R01_C05",
+      "desk": [
+        3.079,
+        6.1333,
+        0
+      ],
+      "chair": [
+        3.539,
+        6.1333,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R02_C01",
+      "desk": [
+        3.9258,
+        1.0786,
+        0
+      ],
+      "chair": [
+        4.3858,
+        1.0786,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R02_C02",
+      "desk": [
+        3.864,
+        2.2533,
+        0
+      ],
+      "chair": [
+        4.324,
+        2.2533,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R02_C03",
+      "desk": [
+        3.8928,
+        3.5139,
+        0
+      ],
+      "chair": [
+        4.3528,
+        3.5139,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R02_C04",
+      "desk": [
+        3.8757,
+        4.7783,
+        0
+      ],
+      "chair": [
+        4.3357,
+        4.7783,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R02_C05",
+      "desk": [
+        4.1208,
+        6.1548,
+        0
+      ],
+      "chair": [
+        4.4382,
+        6.1548,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.3174,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R03_C01",
+      "desk": [
+        4.9609,
+        1.0079,
+        0
+      ],
+      "chair": [
+        5.3707,
+        1.0079,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.4098,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R03_C02",
+      "desk": [
+        4.9561,
+        2.2336,
+        0
+      ],
+      "chair": [
+        5.4161,
+        2.2336,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R03_C03",
+      "desk": [
+        4.9106,
+        3.4924,
+        0
+      ],
+      "chair": [
+        5.3706,
+        3.4924,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "flat_notebook",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R03_C04",
+      "desk": [
+        5.0343,
+        4.811,
+        0
+      ],
+      "chair": [
+        5.4329,
+        4.811,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.3986,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R03_C05",
+      "desk": [
+        4.8832,
+        6.1238,
+        0
+      ],
+      "chair": [
+        5.3432,
+        6.1238,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R04_C01",
+      "desk": [
+        5.8157,
+        1.0184,
+        0
+      ],
+      "chair": [
+        6.2757,
+        1.0184,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R04_C02",
+      "desk": [
+        5.8973,
+        2.1942,
+        0
+      ],
+      "chair": [
+        6.3573,
+        2.1942,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R04_C03",
+      "desk": [
+        5.8708,
+        3.469,
+        0
+      ],
+      "chair": [
+        6.3308,
+        3.469,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R04_C04",
+      "desk": [
+        5.8779,
+        4.7589,
+        0
+      ],
+      "chair": [
+        6.3379,
+        4.7589,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "open_book",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    },
+    {
+      "id": "R04_C05",
+      "desk": [
+        5.9258,
+        6.0516,
+        0
+      ],
+      "chair": [
+        6.3858,
+        6.0516,
+        0
+      ],
+      "yaw_deg": 0,
+      "chair_yaw_deg": 0,
+      "prop": "book_stack",
+      "placement_method": "manual centres in four cross-views, joint reprojection least squares",
+      "chair_offset_m": 0.46,
+      "chair_position_note": "tucked to clear next desktop; exact individual seat pose provisional"
+    }
+  ],
+  "cameras": [
+    {
+      "id": "REF_01_REAR_DIAGONAL",
+      "reference": "photo_01",
+      "location": [
+        1.249290579488589,
+        0.6650590079003689,
+        1.3322666755555024
+      ],
+      "target": [
+        5.38049745478065,
+        3.478153600664603,
+        1.192164692342453
+      ],
+      "lens_mm": 16.060752588001705,
+      "rotation_matrix": [
+        [
+          0.5627876009015402,
+          0.02439890188251942,
+          -0.8262413750584121
+        ],
+        [
+          -0.8265986208748077,
+          0.01395250709695961,
+          -0.562618918552847
+        ],
+        [
+          -0.0021991451417159302,
+          0.9996049325271641,
+          0.028020396642609885
+        ]
+      ]
+    },
+    {
+      "id": "REF_02_FRONT_DIAGONAL",
+      "reference": "photo_02",
+      "location": [
+        7.335718793108034,
+        6.374838055837554,
+        1.4374488431395296
+      ],
+      "target": [
+        3.2967312787286795,
+        3.440019952925089,
+        1.1664828646386045
+      ],
+      "lens_mm": 15.192045152754094,
+      "rotation_matrix": [
+        [
+          -0.5876495933867862,
+          -0.04616437739049567,
+          0.8077975028758709
+        ],
+        [
+          0.8091059151963893,
+          -0.028658787603536795,
+          0.586963620582493
+        ],
+        [
+          -0.003946313033475035,
+          0.9985226708258773,
+          0.05419319570018499
+        ]
+      ]
+    },
+    {
+      "id": "REF_03_CORRIDOR",
+      "reference": "photo_03",
+      "location": [
+        4.084621054688017,
+        0.3599977995637783,
+        1.1513498600089291
+      ],
+      "target": [
+        4.06376329393947,
+        5.352583315445138,
+        0.8799556441010981
+      ],
+      "lens_mm": 18.48663533089353,
+      "rotation_matrix": [
+        [
+          0.9999909268152462,
+          0.0008628092764851056,
+          0.004171552149709453
+        ],
+        [
+          0.004118567756413232,
+          0.05428288923871533,
+          -0.9985171031762717
+        ],
+        [
+          -0.0010879737226457257,
+          0.9985252242662926,
+          0.05427884318156623
+        ]
+      ]
+    },
+    {
+      "id": "REF_04_WINDOWS",
+      "reference": "photo_04",
+      "location": [
+        3.856667847253445,
+        6.325069370004587,
+        1.4119443226062716
+      ],
+      "target": [
+        4.01766782866218,
+        1.3322986786114352,
+        1.1967239026830394
+      ],
+      "lens_mm": 14.49571020459975,
+      "rotation_matrix": [
+        [
+          -0.9994711061678019,
+          -0.0045462264754366575,
+          -0.03219999628174702
+        ],
+        [
+          -0.03197389743777965,
+          -0.04321229928226655,
+          0.9985541382786304
+        ],
+        [
+          -0.005931089136813868,
+          0.9990555685323884,
+          0.04304408398464643
+        ]
+      ]
+    },
+    {
+      "id": "REF_05_FRONT_STRAIGHT",
+      "reference": "photo_05",
+      "location": [
+        7.241924224319183,
+        3.463284331844529,
+        1.506178805985562
+      ],
+      "target": [
+        2.2646322996450587,
+        3.4897935464810907,
+        1.0309290210165418
+      ],
+      "lens_mm": 16.52791905575326,
+      "rotation_matrix": [
+        [
+          0.00523159550118113,
+          -0.09505384932480032,
+          0.9954583849348249
+        ],
+        [
+          0.9999858267946102,
+          -0.00048648892417413325,
+          -0.005301842927312339
+        ],
+        [
+          0.0009882400575036976,
+          0.9954720131962849,
+          0.09504995699380403
+        ]
+      ]
+    },
+    {
+      "id": "REF_06_REAR_STRAIGHT",
+      "reference": "photo_06",
+      "location": [
+        1.6156194821256453,
+        3.5627079122498135,
+        1.1795251734491354
+      ],
+      "target": [
+        6.605763705924392,
+        3.4684018533364105,
+        0.8802477220094762
+      ],
+      "lens_mm": 16.173374501324357,
+      "rotation_matrix": [
+        [
+          -0.018370951727825435,
+          0.06000777583058492,
+          -0.9980288447597494
+        ],
+        [
+          -0.9997931216013501,
+          0.0076137171418820815,
+          0.01886121178268063
+        ],
+        [
+          0.00873052869198826,
+          0.9981688725617271,
+          0.059855490287931856
+        ]
+      ]
+    },
+    {
+      "id": "OVERVIEW_AXON",
+      "location": [
+        -6,
+        -6,
+        11
+      ],
+      "target": [
+        4.1,
+        3.5,
+        0
+      ],
+      "lens_mm": 40,
+      "ortho": 12.7
+    },
+    {
+      "id": "PLAN_TOP",
+      "location": [
+        4.1,
+        3.5,
+        12
+      ],
+      "target": [
+        4.1,
+        3.5,
+        0
+      ],
+      "lens_mm": 40,
+      "ortho": 9.5
+    }
+  ],
+  "wall_assets": {
+    "front_board": {
+      "center": [
+        0.04,
+        3.55,
+        1.705
+      ],
+      "size": [
+        0.065,
+        4.0,
+        1.13
+      ]
+    },
+    "rear_board": {
+      "center": [
+        8.155,
+        3.55,
+        1.68
+      ],
+      "size": [
+        0.08,
+        2.8,
+        1.2
+      ]
+    },
+    "rear_locker": {
+      "center": [
+        7.93,
+        3.59,
+        0.455
+      ],
+      "size": [
+        0.5,
+        3.24,
+        0.91
+      ]
+    }
+  },
+  "calibration_notes": [
+    "manual image landmarks, not automatic measured photogrammetry",
+    "8.2x7m interior remains an assumption",
+    "desk height 0.74m anchor; original focal length not available",
+    "desk centres fitted; individual yaw and chair spacing not yet edge calibrated"
+  ],
+  "rear_papers": [
+    {
+      "name": "Word slip 1",
+      "center": [
+        8.079,
+        4.647751808166504,
+        2.055314540863037
+      ],
+      "size": [
+        0.006,
+        0.19606854021549225,
+        0.10527684539556503
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        798,
+        466
+      ]
+    },
+    {
+      "name": "Word slip 2",
+      "center": [
+        8.079,
+        4.354226112365723,
+        2.0565292835235596
+      ],
+      "size": [
+        0.006,
+        0.19530320167541504,
+        0.10507091879844666
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        837,
+        466
+      ]
+    },
+    {
+      "name": "Word slip 3",
+      "center": [
+        8.079,
+        4.64009428024292,
+        1.8823344707489014
+      ],
+      "size": [
+        0.006,
+        0.19612348079681396,
+        0.10535087436437607
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        799,
+        489
+      ]
+    },
+    {
+      "name": "Word slip 4",
+      "center": [
+        8.079,
+        4.354002475738525,
+        1.8838481903076172
+      ],
+      "size": [
+        0.006,
+        0.19537723064422607,
+        0.10514983534812927
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        837,
+        489
+      ]
+    },
+    {
+      "name": "Word slip 5",
+      "center": [
+        8.079,
+        4.6474995613098145,
+        1.6714859008789062
+      ],
+      "size": [
+        0.006,
+        0.196234330534935,
+        0.10545267909765244
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        798,
+        517
+      ]
+    },
+    {
+      "name": "Word slip 6",
+      "center": [
+        8.079,
+        4.361238479614258,
+        1.665884017944336
+      ],
+      "size": [
+        0.006,
+        0.1954910010099411,
+        0.10525485128164291
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        836,
+        518
+      ]
+    },
+    {
+      "name": "Word slip 7",
+      "center": [
+        8.079,
+        4.647365570068359,
+        1.4680231809616089
+      ],
+      "size": [
+        0.006,
+        0.19632308185100555,
+        0.10554590076208115
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        798,
+        544
+      ]
+    },
+    {
+      "name": "Word slip 8",
+      "center": [
+        8.079,
+        4.353456974029541,
+        1.4628641605377197
+      ],
+      "size": [
+        0.006,
+        0.19555924832820892,
+        0.10534235835075378
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        837,
+        545
+      ]
+    },
+    {
+      "name": "Word slip 9",
+      "center": [
+        8.079,
+        4.345669746398926,
+        1.2596856355667114
+      ],
+      "size": [
+        0.006,
+        0.1956278383731842,
+        0.1054299846291542
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        838,
+        572
+      ]
+    },
+    {
+      "name": "A4 row 1 col 1",
+      "center": [
+        8.079,
+        4.091794490814209,
+        2.065107583999634
+      ],
+      "size": [
+        0.006,
+        0.1796465665102005,
+        0.254717081785202
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        872,
+        465
+      ]
+    },
+    {
+      "name": "A4 row 1 col 2",
+      "center": [
+        8.079,
+        3.8675568103790283,
+        2.0585439205169678
+      ],
+      "size": [
+        0.006,
+        0.17911158502101898,
+        0.25434359908103943
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        902,
+        466
+      ]
+    },
+    {
+      "name": "A4 row 1 col 3",
+      "center": [
+        8.079,
+        3.651445150375366,
+        2.059438467025757
+      ],
+      "size": [
+        0.006,
+        0.1785939782857895,
+        0.25397568941116333
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        931,
+        466
+      ]
+    },
+    {
+      "name": "A4 row 1 col 4",
+      "center": [
+        8.079,
+        3.2284903526306152,
+        2.0611891746520996
+      ],
+      "size": [
+        0.006,
+        0.17758330702781677,
+        0.25325560569763184
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        988,
+        466
+      ]
+    },
+    {
+      "name": "A4 row 2 col 1",
+      "center": [
+        8.079,
+        4.0912346839904785,
+        1.7652455568313599
+      ],
+      "size": [
+        0.006,
+        0.1797647476196289,
+        0.25504931807518005
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        872,
+        505
+      ]
+    },
+    {
+      "name": "A4 row 2 col 2",
+      "center": [
+        8.079,
+        3.8668699264526367,
+        1.7666124105453491
+      ],
+      "size": [
+        0.006,
+        0.17922614514827728,
+        0.2546665668487549
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        902,
+        505
+      ]
+    },
+    {
+      "name": "A4 row 2 col 3",
+      "center": [
+        8.079,
+        3.643176555633545,
+        1.7679753303527832
+      ],
+      "size": [
+        0.006,
+        0.17869018018245697,
+        0.25428491830825806
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        932,
+        505
+      ]
+    },
+    {
+      "name": "A4 row 2 col 4",
+      "center": [
+        8.079,
+        3.434999465942383,
+        1.769243597984314
+      ],
+      "size": [
+        0.006,
+        0.1781918704509735,
+        0.25392991304397583
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        960,
+        505
+      ]
+    },
+    {
+      "name": "A4 row 2 col 5",
+      "center": [
+        8.079,
+        3.219998836517334,
+        1.770553469657898
+      ],
+      "size": [
+        0.006,
+        0.17767830193042755,
+        0.2535632848739624
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        989,
+        505
+      ]
+    },
+    {
+      "name": "A4 row 3 col 1",
+      "center": [
+        8.079,
+        4.09067440032959,
+        1.4649922847747803
+      ],
+      "size": [
+        0.006,
+        0.1798836588859558,
+        0.25538215041160583
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        872,
+        545
+      ]
+    },
+    {
+      "name": "A4 row 3 col 2",
+      "center": [
+        8.079,
+        3.866164445877075,
+        1.4668104648590088
+      ],
+      "size": [
+        0.006,
+        0.17934457957744598,
+        0.25499841570854187
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        902,
+        545
+      ]
+    },
+    {
+      "name": "A4 row 3 col 3",
+      "center": [
+        8.079,
+        3.6572282314300537,
+        1.4685025215148926
+      ],
+      "size": [
+        0.006,
+        0.1788436472415924,
+        0.2546413540840149
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        930,
+        545
+      ]
+    },
+    {
+      "name": "A4 row 3 col 4",
+      "center": [
+        8.079,
+        3.4414451122283936,
+        1.4702500104904175
+      ],
+      "size": [
+        0.006,
+        0.17832672595977783,
+        0.2542724907398224
+      ],
+      "yaw_x_deg": 0,
+      "source_pixel": [
+        959,
+        545
+      ]
+    },
+    {
+      "name": "Collage photo 1",
+      "center": [
+        8.079,
+        2.9393086433410645,
+        1.7945939302444458
+      ],
+      "size": [
+        0.006,
+        0.08112478256225586,
+        0.14141587913036346
+      ],
+      "yaw_x_deg": -15,
+      "source_pixel": [
+        1027,
+        502
+      ]
+    },
+    {
+      "name": "Collage photo 2",
+      "center": [
+        8.079,
+        3.0126237869262695,
+        1.6824296712875366
+      ],
+      "size": [
+        0.006,
+        0.08860930055379868,
+        0.14900505542755127
+      ],
+      "yaw_x_deg": 12,
+      "source_pixel": [
+        1017,
+        517
+      ]
+    },
+    {
+      "name": "Collage photo 3",
+      "center": [
+        8.079,
+        2.7693872451782227,
+        1.6914960145950317
+      ],
+      "size": [
+        0.006,
+        0.11775729060173035,
+        0.10412929207086563
+      ],
+      "yaw_x_deg": -12,
+      "source_pixel": [
+        1050,
+        516
+      ]
+    },
+    {
+      "name": "Collage photo 4",
+      "center": [
+        8.079,
+        3.093350410461426,
+        1.547669768333435
+      ],
+      "size": [
+        0.006,
+        0.10352123528718948,
+        0.1417148858308792
+      ],
+      "yaw_x_deg": 12,
+      "source_pixel": [
+        1006,
+        535
+      ]
+    },
+    {
+      "name": "Collage photo 5",
+      "center": [
+        8.079,
+        2.8349361419677734,
+        1.5347405672073364
+      ],
+      "size": [
+        0.006,
+        0.10316534340381622,
+        0.12658515572547913
+      ],
+      "yaw_x_deg": -20,
+      "source_pixel": [
+        1041,
+        537
+      ]
+    },
+    {
+      "name": "Collage photo 6",
+      "center": [
+        8.079,
+        2.5777080059051514,
+        1.5813168287277222
+      ],
+      "size": [
+        0.006,
+        0.09545492380857468,
+        0.1337728351354599
+      ],
+      "yaw_x_deg": 9,
+      "source_pixel": [
+        1076,
+        531
+      ]
+    },
+    {
+      "name": "Collage photo 7",
+      "center": [
+        8.079,
+        2.284332036972046,
+        1.5389785766601562
+      ],
+      "size": [
+        0.006,
+        0.09508700668811798,
+        0.12611529231071472
+      ],
+      "yaw_x_deg": 8,
+      "source_pixel": [
+        1116,
+        537
+      ]
+    },
+    {
+      "name": "Collage photo 8",
+      "center": [
+        8.079,
+        2.8122456073760986,
+        1.408310890197754
+      ],
+      "size": [
+        0.006,
+        0.11053179204463959,
+        0.12663595378398895
+      ],
+      "yaw_x_deg": 20,
+      "source_pixel": [
+        1044,
+        554
+      ]
+    },
+    {
+      "name": "Collage photo 9",
+      "center": [
+        8.079,
+        2.53269100189209,
+        1.3958299160003662
+      ],
+      "size": [
+        0.006,
+        0.11011964827775955,
+        0.11153410375118256
+      ],
+      "yaw_x_deg": -19,
+      "source_pixel": [
+        1082,
+        556
+      ]
+    },
+    {
+      "name": "Collage photo 10",
+      "center": [
+        8.079,
+        2.4512579441070557,
+        1.2627232074737549
+      ],
+      "size": [
+        0.006,
+        0.110031858086586,
+        0.11897393316030502
+      ],
+      "yaw_x_deg": -18,
+      "source_pixel": [
+        1093,
+        574
+      ]
+    },
+    {
+      "name": "Collage photo 11",
+      "center": [
+        8.079,
+        2.6348636150360107,
+        1.2609690427780151
+      ],
+      "size": [
+        0.006,
+        0.10295145213603973,
+        0.1414569616317749
+      ],
+      "yaw_x_deg": -3,
+      "source_pixel": [
+        1068,
+        574
+      ]
+    },
+    {
+      "name": "Collage photo 12",
+      "center": [
+        8.079,
+        2.7892699241638184,
+        1.2222250699996948
+      ],
+      "size": [
+        0.006,
+        0.11054427921772003,
+        0.11926531791687012
+      ],
+      "yaw_x_deg": 18,
+      "source_pixel": [
+        1047,
+        579
+      ]
+    },
+    {
+      "name": "Collage photo 13",
+      "center": [
+        8.079,
+        2.899858236312866,
+        1.2136807441711426
+      ],
+      "size": [
+        0.006,
+        0.08856869488954544,
+        0.12681812047958374
+      ],
+      "yaw_x_deg": 3,
+      "source_pixel": [
+        1032,
+        580
+      ]
+    },
+    {
+      "name": "Collage photo 14",
+      "center": [
+        8.079,
+        2.9964663982391357,
+        1.3545193672180176
+      ],
+      "size": [
+        0.006,
+        0.10343150794506073,
+        0.12682217359542847
+      ],
+      "yaw_x_deg": 17,
+      "source_pixel": [
+        1019,
+        561
+      ]
+    },
+    {
+      "name": "Collage photo 15",
+      "center": [
+        8.079,
+        3.1370530128479004,
+        1.3756691217422485
+      ],
+      "size": [
+        0.006,
+        0.08881908655166626,
+        0.12693002820014954
+      ],
+      "yaw_x_deg": 11,
+      "source_pixel": [
+        1000,
+        558
+      ]
+    },
+    {
+      "name": "Collage photo 16",
+      "center": [
+        8.079,
+        3.099426031112671,
+        1.2191839218139648
+      ],
+      "size": [
+        0.006,
+        0.08140502125024796,
+        0.13445450365543365
+      ],
+      "yaw_x_deg": 2,
+      "source_pixel": [
+        1005,
+        579
+      ]
+    },
+    {
+      "name": "Collage photo 17",
+      "center": [
+        8.079,
+        3.1819612979888916,
+        1.502212405204773
+      ],
+      "size": [
+        0.006,
+        0.09625115245580673,
+        0.11196886748075485
+      ],
+      "yaw_x_deg": -5,
+      "source_pixel": [
+        994,
+        541
+      ]
+    },
+    {
+      "name": "Collage photo 18",
+      "center": [
+        8.079,
+        2.960278034210205,
+        1.5263229608535767
+      ],
+      "size": [
+        0.006,
+        0.10334134101867676,
+        0.10433819144964218
+      ],
+      "yaw_x_deg": -15,
+      "source_pixel": [
+        1024,
+        538
+      ]
+    }
+  ],
+  "floor_paper_cluster": [
+    5.163258171088014,
+    4.927131105537017,
+    0.0
+  ]
+}

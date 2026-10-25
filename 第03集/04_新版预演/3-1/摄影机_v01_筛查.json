@@ -1,0 +1,2889 @@
+{
+  "version": "v01",
+  "shot_count": 34,
+  "frames": 1488,
+  "reopened": true,
+  "issues": [
+    {
+      "shot": 5,
+      "frame": 169,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 170,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 171,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 172,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 173,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 174,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 175,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 176,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 177,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 178,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 179,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 180,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 181,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 182,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 183,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 184,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 185,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 186,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 187,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 188,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 189,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 190,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 191,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 192,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 193,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 194,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 195,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 196,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 197,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 198,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 199,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 200,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 201,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 202,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 203,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 5,
+      "frame": 204,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 6,
+      "frame": 205,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 206,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 207,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 208,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 209,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 210,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 211,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 212,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 213,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 214,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 215,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 216,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 217,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 218,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 219,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 220,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 221,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 222,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 223,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 224,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 225,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 226,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 227,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 228,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 229,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 230,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 231,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 232,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 233,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 234,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 235,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 236,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 237,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 238,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 239,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 6,
+      "frame": 240,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 265,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 266,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 267,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 268,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 269,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 270,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 271,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 272,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 273,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 274,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 275,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 276,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 277,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 278,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 279,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 280,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 281,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 282,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 283,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 284,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 285,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 286,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 287,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 288,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 289,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 290,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 291,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 292,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 293,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 294,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 295,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 296,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 297,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 298,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 299,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 8,
+      "frame": 300,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 301,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 302,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 303,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 304,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 305,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 306,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 307,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 308,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 309,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 310,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 311,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 312,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 313,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 314,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 315,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 316,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 317,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 318,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 319,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 320,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 321,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 322,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 323,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 9,
+      "frame": 324,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 373,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 374,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 375,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 376,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 377,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 378,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 379,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 380,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 381,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 382,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 383,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 384,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 385,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 386,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 387,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 388,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 389,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 390,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 391,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 392,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 393,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 394,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 395,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 396,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 397,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 398,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 399,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 400,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 401,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 402,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 403,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 404,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 405,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 406,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 407,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 12,
+      "frame": 408,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "粉桃_身体"
+    },
+    {
+      "shot": 13,
+      "frame": 409,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 13,
+      "frame": 410,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 13,
+      "frame": 411,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 13,
+      "frame": 412,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 21,
+      "frame": 913,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 914,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 915,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 916,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 917,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 918,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 919,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 920,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 921,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 922,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 923,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 924,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 925,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 926,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 927,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 928,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 929,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 930,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 931,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 932,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 933,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 934,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 935,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 21,
+      "frame": 936,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1201,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1202,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1203,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1204,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1205,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1206,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1207,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1208,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1209,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1210,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1211,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1212,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1213,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1214,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1215,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1216,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1217,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1218,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1219,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1220,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1221,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1222,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1223,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1224,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1225,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1226,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1227,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1228,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1229,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1230,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1231,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1232,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1233,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1234,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1235,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1236,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1237,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1238,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1239,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1240,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1241,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1242,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1243,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1244,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1245,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1246,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1247,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1248,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1249,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1250,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1251,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1252,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1253,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1254,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1255,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1256,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1257,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1258,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1259,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1260,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1261,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1262,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1263,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1264,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1265,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1266,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1267,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1268,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1269,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1270,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1271,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1272,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1273,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1274,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1275,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1276,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1277,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1278,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1279,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1280,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1281,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1282,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1283,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1284,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1285,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1286,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1287,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1288,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1289,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1290,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1291,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1292,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1293,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1294,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1295,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1296,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1297,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1298,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1299,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1300,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1301,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1302,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1303,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1304,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_头"
+    },
+    {
+      "shot": 28,
+      "frame": 1305,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1306,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1307,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1308,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1309,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1310,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1311,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1312,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1313,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1314,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1315,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1316,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1317,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1318,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1319,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 28,
+      "frame": 1320,
+      "actor": "男生B",
+      "issue": "head_center_occlusion",
+      "occluder": "男生A_朝向标识"
+    },
+    {
+      "shot": 29,
+      "frame": 1321,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1321,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1322,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1322,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1323,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1323,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1324,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1324,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1325,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1325,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1326,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1326,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1327,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1327,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1328,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1328,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1329,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1329,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1330,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1330,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1331,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1331,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1332,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1332,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1333,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1333,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1334,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1334,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1335,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1335,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1336,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1336,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1337,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1337,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1338,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1338,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1339,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1339,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1340,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1340,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1341,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1341,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1342,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1342,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1343,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1343,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 29,
+      "frame": 1344,
+      "issue": "camera_outside_room",
+      "position": [
+        7.249388217926025,
+        7.049439907073975,
+        1.5749999284744263
+      ]
+    },
+    {
+      "shot": 29,
+      "frame": 1344,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Open door leaf 2"
+    },
+    {
+      "shot": 30,
+      "frame": 1345,
+      "issue": "camera_outside_room",
+      "position": [
+        8.25,
+        5.0,
+        1.5799999237060547
+      ]
+    },
+    {
+      "shot": 30,
+      "frame": 1345,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Rear display wall"
+    },
+    {
+      "shot": 30,
+      "frame": 1346,
+      "issue": "camera_outside_room",
+      "position": [
+        8.213031768798828,
+        5.086366653442383,
+        1.5826565027236938
+      ]
+    },
+    {
+      "shot": 30,
+      "frame": 1346,
+      "actor": "男生C",
+      "issue": "head_center_occlusion",
+      "occluder": "Rear display wall"
+    },
+    {
+      "shot": 34,
+      "frame": 1465,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1466,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1467,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1468,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1469,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1470,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1471,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1472,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1473,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1474,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1475,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1476,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1477,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1478,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1479,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1480,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1481,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1482,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1483,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1484,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1485,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1486,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1487,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    },
+    {
+      "shot": 34,
+      "frame": 1488,
+      "actor": "桃子",
+      "issue": "head_center_occlusion",
+      "occluder": "男生C_头"
+    }
+  ],
+  "audio": [
+    {
+      "name": "临时对白_01_桃子",
+      "start": 553.0,
+      "end": 624,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_02_水仙花精灵",
+      "start": 673.0,
+      "end": 762,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_03_桃子",
+      "start": 793.0,
+      "end": 836,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_04_水仙花精灵",
+      "start": 859.0,
+      "end": 888,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_05_男生A",
+      "start": 1081.0,
+      "end": 1141,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_06_桃子",
+      "start": 1153.0,
+      "end": 1196,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_07_男生B",
+      "start": 1201.0,
+      "end": 1273,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_08_男生C",
+      "start": 1321.0,
+      "end": 1353,
+      "mute": false,
+      "packed": true
+    }
+  ],
+  "limits": "逐帧主脸中心投影和中心射线只是筛查，须结合起中末及关键动作图判断。"
+}

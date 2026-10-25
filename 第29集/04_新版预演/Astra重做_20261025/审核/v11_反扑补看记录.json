@@ -1,0 +1,114 @@
+{
+  "completed": true,
+  "version": "v11",
+  "run": 1792907244218,
+  "global_range_seconds": [
+    247,
+    277
+  ],
+  "clip_seconds": [
+    0,
+    30
+  ],
+  "rate": 1,
+  "total_frames": 720,
+  "dropped_frames": 0,
+  "wall_elapsed_seconds": 30.043,
+  "clip_sha256": "b59f77ccac4b6ee9645449fe3af68b9cfc791b9e86a11efd0c39a8b80b1010e4",
+  "full_movie_sha256": "9b63fb64bc78c32209dcea817912bef62f64005141456c95654b741c300d40f9",
+  "observed_screenshots": [
+    "v11_反扑复查_01.png",
+    "v11_反扑复查_02.png",
+    "v11_反扑复查_03.png",
+    "v11_反扑复查_04.png",
+    "v11_反扑复查_05.png",
+    "v11_反扑复查_06.png"
+  ],
+  "events": [
+    {
+      "received_time": 1792907244.2387488,
+      "type": "seeking",
+      "run": 1792907244218,
+      "wall": 1792907244234,
+      "time": 0,
+      "duration": 30,
+      "rate": 1,
+      "paused": false,
+      "ready": 1,
+      "total": 4,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    },
+    {
+      "received_time": 1792907244.2394366,
+      "type": "play",
+      "run": 1792907244218,
+      "wall": 1792907244235,
+      "time": 0.000986,
+      "duration": 30,
+      "rate": 1,
+      "paused": false,
+      "ready": 4,
+      "total": 4,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    },
+    {
+      "received_time": 1792907244.2395446,
+      "type": "waiting",
+      "run": 1792907244218,
+      "wall": 1792907244235,
+      "time": 0.001316,
+      "duration": 30,
+      "rate": 1,
+      "paused": false,
+      "ready": 4,
+      "total": 4,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    },
+    {
+      "received_time": 1792907244.2403681,
+      "type": "seeked",
+      "run": 1792907244218,
+      "wall": 1792907244236,
+      "time": 0.001614,
+      "duration": 30,
+      "rate": 1,
+      "paused": false,
+      "ready": 4,
+      "total": 4,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    },
+    {
+      "received_time": 1792907274.2793775,
+      "type": "pause",
+      "run": 1792907244218,
+      "wall": 1792907274276,
+      "time": 30,
+      "duration": 30,
+      "rate": 1,
+      "paused": true,
+      "ready": 4,
+      "total": 720,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    },
+    {
+      "received_time": 1792907274.281138,
+      "type": "ended",
+      "run": 1792907244218,
+      "wall": 1792907274278,
+      "time": 30,
+      "duration": 30,
+      "rate": 1,
+      "paused": true,
+      "ready": 4,
+      "total": 720,
+      "dropped": 0,
+      "source": "http://127.0.0.1:8768/attack30_v11.mp4"
+    }
+  ],
+  "observations": "正面演唱—回头—防线受击连贯，未再见整画面遮挡。玄舞补位、炮仗花靠近支援可读。模型周期查看实时画面与最近缓冲帧，非人工逐帧或听辨验收。"
+}

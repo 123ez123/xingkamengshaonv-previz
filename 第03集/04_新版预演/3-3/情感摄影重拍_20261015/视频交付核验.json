@@ -1,0 +1,26 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 640,
+      "height": 360,
+      "r_frame_rate": "24/1",
+      "nb_frames": "4326"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "r_frame_rate": "0/0",
+      "nb_frames": "3883"
+    }
+  ],
+  "format": {
+    "duration": "180.250000"
+  },
+  "sha256": "b2c3b028c1b44e72705ab98d62aff7df025b9fd5bb6c2f61cd1859e8daf87bd1",
+  "source_frames": 4326,
+  "screenshots": 284
+}

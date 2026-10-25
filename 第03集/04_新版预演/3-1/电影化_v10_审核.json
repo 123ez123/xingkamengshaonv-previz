@@ -1,0 +1,296 @@
+{
+  "reopened": true,
+  "engine": "BLENDER_EEVEE",
+  "shot_count": 14,
+  "frame_count": 1488,
+  "issues": [
+    {
+      "shot": 10,
+      "frame": 1000,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        1.06864333152771,
+        0.7458367347717285,
+        1.858987808227539
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1001,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        1.0542330741882324,
+        0.7446684837341309,
+        1.8863952159881592
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1002,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        1.0399174690246582,
+        0.7434188723564148,
+        1.9142085313796997
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1003,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        1.0257596969604492,
+        0.7420945167541504,
+        1.9423060417175293
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1004,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        1.0118176937103271,
+        0.7407010793685913,
+        1.9705694913864136
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1005,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        0.9981403350830078,
+        0.739246129989624,
+        1.998888611793518
+      ]
+    },
+    {
+      "shot": 10,
+      "frame": 1006,
+      "type": "main_head_offscreen",
+      "actor": "男生C",
+      "uv": [
+        0.9847685694694519,
+        0.7377379536628723,
+        2.0271594524383545
+      ]
+    }
+  ],
+  "head_near": [],
+  "camera_motion": [
+    {
+      "shot": 1,
+      "camera_net_move_m": 0.132,
+      "camera_net_turn_degrees": 0.83,
+      "focus_distance_range_m": [
+        1.344,
+        2.013
+      ]
+    },
+    {
+      "shot": 2,
+      "camera_net_move_m": 0.251,
+      "camera_net_turn_degrees": 6.11,
+      "focus_distance_range_m": [
+        2.257,
+        2.29
+      ]
+    },
+    {
+      "shot": 3,
+      "camera_net_move_m": 0.114,
+      "camera_net_turn_degrees": 2.04,
+      "focus_distance_range_m": [
+        1.304,
+        1.438
+      ]
+    },
+    {
+      "shot": 4,
+      "camera_net_move_m": 0.125,
+      "camera_net_turn_degrees": 4.13,
+      "focus_distance_range_m": [
+        1.484,
+        2.203
+      ]
+    },
+    {
+      "shot": 5,
+      "camera_net_move_m": 0.096,
+      "camera_net_turn_degrees": 1.21,
+      "focus_distance_range_m": [
+        1.951,
+        2.071
+      ]
+    },
+    {
+      "shot": 6,
+      "camera_net_move_m": 3.677,
+      "camera_net_turn_degrees": 104.71,
+      "focus_distance_range_m": [
+        0.718,
+        3.44
+      ]
+    },
+    {
+      "shot": 7,
+      "camera_net_move_m": 2.509,
+      "camera_net_turn_degrees": 136.69,
+      "focus_distance_range_m": [
+        0.524,
+        2.092
+      ]
+    },
+    {
+      "shot": 8,
+      "camera_net_move_m": 0.0,
+      "camera_net_turn_degrees": 0.1,
+      "focus_distance_range_m": [
+        4.972,
+        4.973
+      ]
+    },
+    {
+      "shot": 9,
+      "camera_net_move_m": 3.717,
+      "camera_net_turn_degrees": 0.0,
+      "focus_distance_range_m": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "shot": 10,
+      "camera_net_move_m": 1.115,
+      "camera_net_turn_degrees": 30.78,
+      "focus_distance_range_m": [
+        1.547,
+        2.215
+      ]
+    },
+    {
+      "shot": 11,
+      "camera_net_move_m": 0.102,
+      "camera_net_turn_degrees": 4.51,
+      "focus_distance_range_m": [
+        1.35,
+        1.446
+      ]
+    },
+    {
+      "shot": 12,
+      "camera_net_move_m": 0.09,
+      "camera_net_turn_degrees": 0.44,
+      "focus_distance_range_m": [
+        1.422,
+        1.511
+      ]
+    },
+    {
+      "shot": 13,
+      "camera_net_move_m": 1.283,
+      "camera_net_turn_degrees": 30.78,
+      "focus_distance_range_m": [
+        1.013,
+        1.872
+      ]
+    },
+    {
+      "shot": 14,
+      "camera_net_move_m": 1.586,
+      "camera_net_turn_degrees": 133.8,
+      "focus_distance_range_m": [
+        0.55,
+        4.412
+      ]
+    }
+  ],
+  "root_peak_speed_mps": {
+    "男生A": 2.055729802908524,
+    "男生B": 2.0075751147596677,
+    "男生C": 2.2272004618962686,
+    "粉桃": 6.8650197132568
+  },
+  "sounds": [
+    {
+      "name": "临时对白_01_桃子",
+      "frame": 553.0,
+      "end": 624,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_02_水仙花精灵",
+      "frame": 673.0,
+      "end": 762,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_03_桃子",
+      "frame": 793.0,
+      "end": 836,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_04_水仙花精灵",
+      "frame": 859.0,
+      "end": 888,
+      "packed": true,
+      "mute": false,
+      "volume": 1.25
+    },
+    {
+      "name": "临时对白_05_男生A",
+      "frame": 1081.0,
+      "end": 1141,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_06_桃子",
+      "frame": 1153.0,
+      "end": 1196,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_07_男生B",
+      "frame": 1201.0,
+      "end": 1273,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时对白_08_男生C",
+      "frame": 1321.0,
+      "end": 1353,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421
+    },
+    {
+      "name": "临时拟声_粉桃嘤叫_劝阻节奏",
+      "frame": 173.0,
+      "end": 231,
+      "packed": true,
+      "mute": false,
+      "volume": 0.75
+    }
+  ],
+  "libraries": 0,
+  "limits": "主脸中心投影/射线是筛查。接触、身体姿态及真实景深由Eevee起中末与关键帧补充判断。"
+}

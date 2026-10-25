@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P01_带声审核.mp4",
+    "frames": 545,
+    "duration": 22.708333,
+    "fps": 24,
+    "first_global_frame": 1,
+    "last_global_frame": 545,
+    "audio": true
+  },
+  {
+    "id": 2,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P02_带声审核.mp4",
+    "frames": 695,
+    "duration": 28.958333,
+    "fps": 24,
+    "first_global_frame": 546,
+    "last_global_frame": 1240,
+    "audio": true
+  },
+  {
+    "id": 3,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P03_带声审核.mp4",
+    "frames": 588,
+    "duration": 24.5,
+    "fps": 24,
+    "first_global_frame": 1241,
+    "last_global_frame": 1828,
+    "audio": true
+  },
+  {
+    "id": 4,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P04_带声审核.mp4",
+    "frames": 580,
+    "duration": 24.166667,
+    "fps": 24,
+    "first_global_frame": 1829,
+    "last_global_frame": 2408,
+    "audio": true
+  },
+  {
+    "id": 5,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P05_带声审核.mp4",
+    "frames": 663,
+    "duration": 27.625,
+    "fps": 24,
+    "first_global_frame": 2409,
+    "last_global_frame": 3071,
+    "audio": true
+  },
+  {
+    "id": 6,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P06_带声审核.mp4",
+    "frames": 697,
+    "duration": 29.041667,
+    "fps": 24,
+    "first_global_frame": 3072,
+    "last_global_frame": 3768,
+    "audio": true
+  },
+  {
+    "id": 7,
+    "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-3\\Seedance交付准备_20261016\\审核分段\\P07_带声审核.mp4",
+    "frames": 558,
+    "duration": 23.25,
+    "fps": 24,
+    "first_global_frame": 3769,
+    "last_global_frame": 4326,
+    "audio": true
+  }
+]

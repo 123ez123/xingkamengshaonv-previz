@@ -1,0 +1,24 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "308.000000",
+        "nb_frames": "7392"
+      },
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "308.000000",
+        "nb_frames": "7220"
+      }
+    ]
+  },
+  "sha256": "d38f0da44f096bac489ffd6efa5639d90caad35c4a63d077ca7c75832cd5c7a0",
+  "full_decode": "passed"
+}

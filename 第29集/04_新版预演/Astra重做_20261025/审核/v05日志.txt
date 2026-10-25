@@ -1,0 +1,10 @@
+00:02.031  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v04.blend"
+BlenderMCP addon registered
+信息: 已另存为 "第29集_Astra预演_v05.blend"
+信息: 文件总数 225 | 更改 28 项 | 失败 0 项
+信息: 已另存为 "第29集_Astra预演_v05.blend"
+V05 88 images 28
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

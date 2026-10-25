@@ -1,0 +1,238 @@
+{
+  "file": "第29集_电影白模预演_最终版.blend",
+  "sha256": "4ded89b116ee9c707321284ab8b76d7a64c169032c6c2980f1371a9f50563b7e",
+  "reopened": true,
+  "active_scene": "第29集_连续预演",
+  "saved_frame": 1,
+  "frame_range": [
+    1,
+    7455
+  ],
+  "fps": 24,
+  "seconds": 310.625,
+  "camera_markers": 97,
+  "ordinary_notes": [],
+  "packed_sound_count": 35,
+  "dialogue_count": 24,
+  "packed_images": 6,
+  "fonts_packed": true,
+  "libraries": 0,
+  "sounds": [
+    {
+      "name": "临时对白_08_严诺一",
+      "start": 194,
+      "end": 294,
+      "packed": true
+    },
+    {
+      "name": "临时对白_10_欧阳雪",
+      "start": 410,
+      "end": 662,
+      "packed": true
+    },
+    {
+      "name": "临时对白_14_欧阳雪",
+      "start": 787,
+      "end": 1132,
+      "packed": true
+    },
+    {
+      "name": "临时对白_15_桃子",
+      "start": 1149,
+      "end": 1262,
+      "packed": true
+    },
+    {
+      "name": "临时对白_17_桃子",
+      "start": 1315,
+      "end": 1450,
+      "packed": true
+    },
+    {
+      "name": "临时对白_18_严诺一",
+      "start": 1467,
+      "end": 1522,
+      "packed": true
+    },
+    {
+      "name": "临时对白_19_桃子",
+      "start": 1539,
+      "end": 1696,
+      "packed": true
+    },
+    {
+      "name": "临时对白_21_欧阳雪",
+      "start": 1737,
+      "end": 1801,
+      "packed": true
+    },
+    {
+      "name": "临时对白_22_严诺一",
+      "start": 1818,
+      "end": 1888,
+      "packed": true
+    },
+    {
+      "name": "临时对白_23_桃子",
+      "start": 1905,
+      "end": 1982,
+      "packed": true
+    },
+    {
+      "name": "临时对白_30_欧阳雪",
+      "start": 2257,
+      "end": 2329,
+      "packed": true
+    },
+    {
+      "name": "临时对白_32_桃子",
+      "start": 2442,
+      "end": 2780,
+      "packed": true
+    },
+    {
+      "name": "临时对白_33_AI精灵",
+      "start": 2796,
+      "end": 2825,
+      "packed": true
+    },
+    {
+      "name": "临时对白_35_欧阳雪",
+      "start": 2938,
+      "end": 3104,
+      "packed": true
+    },
+    {
+      "name": "临时对白_36_信号精灵",
+      "start": 3121,
+      "end": 3324,
+      "packed": true
+    },
+    {
+      "name": "临时对白_37_欧阳雪",
+      "start": 3361,
+      "end": 3488,
+      "packed": true
+    },
+    {
+      "name": "临时对白_39_严诺一",
+      "start": 3601,
+      "end": 3788,
+      "packed": true
+    },
+    {
+      "name": "临时对白_40_热搜精灵",
+      "start": 3804,
+      "end": 3881,
+      "packed": true
+    },
+    {
+      "name": "临时对白_56_桃子OS",
+      "start": 5242,
+      "end": 5496,
+      "packed": true
+    },
+    {
+      "name": "临时对白_65_苍冥夜",
+      "start": 5945,
+      "end": 6046,
+      "packed": true
+    },
+    {
+      "name": "临时对白_69_君子兰精灵",
+      "start": 6177,
+      "end": 6275,
+      "packed": true
+    },
+    {
+      "name": "临时对白_70_冰箭精灵",
+      "start": 6297,
+      "end": 6330,
+      "packed": true
+    },
+    {
+      "name": "临时对白_72_欧阳雪",
+      "start": 6395,
+      "end": 6446,
+      "packed": true
+    },
+    {
+      "name": "临时对白_73_桃子",
+      "start": 6467,
+      "end": 6535,
+      "packed": true
+    },
+    {
+      "name": "仅拍点_无正式歌曲",
+      "start": 2339,
+      "end": 7456,
+      "packed": true
+    },
+    {
+      "name": "占位冲击_06",
+      "start": 133,
+      "end": 144,
+      "packed": true
+    },
+    {
+      "name": "占位冲击_13",
+      "start": 746,
+      "end": 757,
+      "packed": true
+    },
+    {
+      "name": "占位冲击_25",
+      "start": 2040,
+      "end": 2051,
+      "packed": true
+    },
+    {
+      "name": "占位冲击_67",
+      "start": 6086,
+      "end": 6097,
+      "packed": true
+    },
+    {
+      "name": "占位冲击_74",
+      "start": 6544,
+      "end": 6555,
+      "packed": true
+    },
+    {
+      "name": "占位飞行_05",
+      "start": 115,
+      "end": 125,
+      "packed": true
+    },
+    {
+      "name": "占位飞行_12",
+      "start": 732,
+      "end": 742,
+      "packed": true
+    },
+    {
+      "name": "占位飞行_24",
+      "start": 1992,
+      "end": 2002,
+      "packed": true
+    },
+    {
+      "name": "占位飞行_66",
+      "start": 6056,
+      "end": 6066,
+      "packed": true
+    },
+    {
+      "name": "结尾三色星光占位",
+      "start": 7240,
+      "end": 7312,
+      "packed": true
+    }
+  ],
+  "review_movie_relative": "//..\\06_输出\\审核材料\\第29集_最终预演_带声.mp4",
+  "review_movie_exists": true,
+  "review_movie_sha256": "54b5649f43a54895234ff73d452ca3e3a3dd7ccc17748d6c6edf56df1115e439",
+  "render_source_file": "第29集_电影白模预演_v16.blend",
+  "render_source_sha256": "04d731b24e0a9d7d284be05f146df5cebb79b2aba678bca0e544b78e3ae014bd",
+  "scope": "重开、打包、媒体路径、时间轴及音频解码核验；创作判断与播放条件另见三重自审报告"
+}

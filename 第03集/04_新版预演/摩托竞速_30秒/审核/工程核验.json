@@ -1,0 +1,22 @@
+{
+  "reopen_success": true,
+  "frame_range": [
+    1,
+    720
+  ],
+  "fps": 24,
+  "camera_count": 1,
+  "camera_bindings": [
+    "01_并驾齐驱"
+  ],
+  "red_head_outside_safe_frame": [],
+  "approx_lateral_bike_clearance_m": 0.49293161869049074,
+  "approx_red_wall_clearance_m": 0.5649998092651369,
+  "camera_clearance_to_left_wall_face_m": -12.567972946166993,
+  "front_tire_cross_frames": {
+    "RED": 665,
+    "BLUE": 669
+  },
+  "external_libraries": 0,
+  "missing_images": []
+}

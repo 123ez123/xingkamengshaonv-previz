@@ -1,0 +1,2536 @@
+[
+  {
+    "segment": 1,
+    "title": "铜铃禁锢与男生惊恐",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 1,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              0.7291,
+              0.6844,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.25
+            ],
+            "head_forward": [
+              0.8327,
+              0.5537,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.25
+            ],
+            "head_forward": [
+              -0.1717,
+              0.9852,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.3,
+              0.0
+            ],
+            "head_forward": [
+              -0.7551,
+              -0.6322,
+              0.1736
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.15,
+              5.48,
+              0.0
+            ],
+            "head_forward": [
+              -0.7942,
+              -0.5824,
+              0.1736
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.57,
+              0.0
+            ],
+            "head_forward": [
+              -0.6379,
+              -0.7503,
+              0.1736
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": false,
+            "position": [
+              1.42,
+              8.15,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.9,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": false,
+            "position": [
+              1.42,
+              8.0,
+              1.4034
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": false,
+            "position": [
+              1.42,
+              8.43,
+              1.561
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              9.08,
+              1.551
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩；首次落铃前尚未出现",
+        "source_camera": "CAM_01_门仍打不开，威胁仍在"
+      },
+      {
+        "boundary": "尾",
+        "frame": 545,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              0.7255,
+              0.6811,
+              -0.0988
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2154
+            ],
+            "head_forward": [
+              0.8327,
+              0.5537,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2846
+            ],
+            "head_forward": [
+              0.5797,
+              0.8148,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": false,
+            "position": [
+              1.42,
+              8.15,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.9,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": false,
+            "position": [
+              1.42,
+              8.0,
+              1.4206
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": false,
+            "position": [
+              1.42,
+              8.43,
+              1.5663
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              9.08,
+              1.5563
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_11_AB抱团惊恐"
+      }
+    ]
+  },
+  {
+    "segment": 2,
+    "title": "求救、桃子宣泄与朋友真实劝阻",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 546,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              0.7255,
+              0.6811,
+              -0.0989
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2141
+            ],
+            "head_forward": [
+              0.8327,
+              0.5537,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2859
+            ],
+            "head_forward": [
+              0.5797,
+              0.8148,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6192,
+              -0.7427,
+              0.2549
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": false,
+            "position": [
+              1.42,
+              8.15,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.9,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": false,
+            "position": [
+              1.42,
+              8.0,
+              1.4184
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": false,
+            "position": [
+              1.42,
+              8.43,
+              1.5657
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              9.08,
+              1.5557
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_12_C拍罩求救，贴近角色脸部"
+      },
+      {
+        "boundary": "尾",
+        "frame": 1240,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7912,
+              0.6114,
+              0.0164
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2278
+            ],
+            "head_forward": [
+              0.8327,
+              0.5537,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2722
+            ],
+            "head_forward": [
+              0.5797,
+              0.8148,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              2.25,
+              5.2,
+              0.0
+            ],
+            "head_forward": [
+              0.7913,
+              -0.6114,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": true,
+            "position": [
+              1.72,
+              5.91,
+              0.0
+            ],
+            "head_forward": [
+              0.7497,
+              -0.6618,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2471,
+              3.3029,
+              1.2631
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.92,
+              5.33,
+              1.6431
+            ],
+            "head_forward": [
+              0.808,
+              -0.5892,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": true,
+            "position": [
+              1.49,
+              5.96,
+              1.4475
+            ],
+            "head_forward": [
+              0.214,
+              -0.9768,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_26_欧阳雪决定去拿卷轴，贴近角色脸部"
+      }
+    ]
+  },
+  {
+    "segment": 3,
+    "title": "桃子误听与命令水仙",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 1241,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7912,
+              0.6114,
+              0.0165
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.23
+            ],
+            "head_forward": [
+              0.8327,
+              0.5537,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.27
+            ],
+            "head_forward": [
+              0.5797,
+              0.8148,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              2.25,
+              5.2,
+              0.0
+            ],
+            "head_forward": [
+              0.7913,
+              -0.6114,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": true,
+            "position": [
+              1.72,
+              5.91,
+              0.0
+            ],
+            "head_forward": [
+              0.7497,
+              -0.6618,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2471,
+              3.3029,
+              1.2637
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.92,
+              5.33,
+              1.6437
+            ],
+            "head_forward": [
+              0.808,
+              -0.5892,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": true,
+            "position": [
+              1.49,
+              5.96,
+              1.4494
+            ],
+            "head_forward": [
+              0.214,
+              -0.9768,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_27_桃子把关心听成嫌弃，贴近角色脸部"
+      },
+      {
+        "boundary": "尾",
+        "frame": 1828,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7886,
+              0.6094,
+              0.0821
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2578
+            ],
+            "head_forward": [
+              -0.6101,
+              0.7924,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2422
+            ],
+            "head_forward": [
+              -0.6695,
+              0.7428,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              2.25,
+              5.2,
+              0.0
+            ],
+            "head_forward": [
+              0.7913,
+              -0.6114,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2471,
+              3.3029,
+              1.274
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.92,
+              5.33,
+              1.654
+            ],
+            "head_forward": [
+              0.808,
+              -0.5892,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.554
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_38_攻击命令压过迟疑，贴近角色脸部"
+      }
+    ]
+  },
+  {
+    "segment": 4,
+    "title": "诺一受伤变身与解释失败",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 1829,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7904,
+              0.607,
+              0.0822
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2604
+            ],
+            "head_forward": [
+              -0.611,
+              0.7916,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2396
+            ],
+            "head_forward": [
+              -0.6704,
+              0.742,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              2.2623,
+              5.18,
+              0.0
+            ],
+            "head_forward": [
+              0.7931,
+              -0.6091,
+              0.0007
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2477,
+              3.3023,
+              1.2749
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.9323,
+              5.31,
+              1.6549
+            ],
+            "head_forward": [
+              0.8098,
+              -0.5867,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.5549
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_39_水仙含痛释放首轮"
+      },
+      {
+        "boundary": "尾",
+        "frame": 2408,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.8284,
+              0.5467,
+              0.1219
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2677
+            ],
+            "head_forward": [
+              -0.6982,
+              0.716,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2323
+            ],
+            "head_forward": [
+              -0.7182,
+              0.6959,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              1.98,
+              5.13,
+              0.0
+            ],
+            "head_forward": [
+              0.8346,
+              -0.5508,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2624,
+              3.2883,
+              1.2769
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.65,
+              5.26,
+              1.6569
+            ],
+            "head_forward": [
+              0.8464,
+              -0.5326,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.5569
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_56_语言仍无法抵达她：反应大特写"
+      }
+    ]
+  },
+  {
+    "segment": 5,
+    "title": "发现黑雾、冒险拥抱与清醒",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 2409,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.8321,
+              0.5491,
+              -0.0777
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.27
+            ],
+            "head_forward": [
+              -0.6982,
+              0.716,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.23
+            ],
+            "head_forward": [
+              -0.7182,
+              0.6959,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              1.98,
+              5.13,
+              0.0
+            ],
+            "head_forward": [
+              0.8346,
+              -0.5508,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.2624,
+              3.2883,
+              1.2774
+            ],
+            "head_forward": [
+              0.7071,
+              -0.7071,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              1.65,
+              5.26,
+              1.6574
+            ],
+            "head_forward": [
+              0.8464,
+              -0.5326,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.5574
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_57_后悔认识我：泪眼与崩溃"
+      },
+      {
+        "boundary": "尾",
+        "frame": 3071,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.9812,
+              0.18,
+              -0.0698
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2448
+            ],
+            "head_forward": [
+              0.9105,
+              0.4135,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2552
+            ],
+            "head_forward": [
+              -0.3074,
+              0.9516,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              4.1069,
+              3.5629,
+              0.0
+            ],
+            "head_forward": [
+              0.9409,
+              0.3358,
+              -0.0453
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.1979,
+              3.3717,
+              1.269
+            ],
+            "head_forward": [
+              0.741,
+              -0.6715,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              4.5869,
+              3.8829,
+              1.65
+            ],
+            "head_forward": [
+              0.7416,
+              -0.6709,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.549
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_74_重新埋肩：脸部贴近而非远处旁观"
+      }
+    ]
+  },
+  {
+    "segment": 6,
+    "title": "说出恐惧、托脸承诺与真心共鸣",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 3072,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.9812,
+              0.18,
+              -0.0698
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2474
+            ],
+            "head_forward": [
+              0.9105,
+              0.4135,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2526
+            ],
+            "head_forward": [
+              -0.3074,
+              0.9516,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              4.1069,
+              3.5629,
+              0.0
+            ],
+            "head_forward": [
+              0.9409,
+              0.3358,
+              -0.0453
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.1979,
+              3.3717,
+              1.27
+            ],
+            "head_forward": [
+              0.7412,
+              -0.6713,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              4.5869,
+              3.8829,
+              1.65
+            ],
+            "head_forward": [
+              0.7416,
+              -0.6709,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.55
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_75_说出误听的恐惧，贴近角色脸部"
+      },
+      {
+        "boundary": "尾",
+        "frame": 3768,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7913,
+              0.6114,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2899
+            ],
+            "head_forward": [
+              0.8025,
+              0.5967,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2101
+            ],
+            "head_forward": [
+              -0.4482,
+              0.8939,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              3.9594,
+              3.8791,
+              0.0
+            ],
+            "head_forward": [
+              0.7913,
+              -0.6114,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.32,
+              3.54,
+              1.61
+            ],
+            "head_forward": [
+              0.9662,
+              -0.2577,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              4.0794,
+              3.8591,
+              1.61
+            ],
+            "head_forward": [
+              0.7182,
+              -0.6959,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.55
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_84_桃子听见真心与共鸣，贴近角色脸部"
+      }
+    ]
+  },
+  {
+    "segment": 7,
+    "title": "愧疚、禁忌与手机威胁",
+    "states": [
+      {
+        "boundary": "首",
+        "frame": 3769,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              -0.7913,
+              0.6114,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.29
+            ],
+            "head_forward": [
+              0.8021,
+              0.5972,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.21
+            ],
+            "head_forward": [
+              -0.4483,
+              0.8939,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              3.9591,
+              3.8793,
+              0.0
+            ],
+            "head_forward": [
+              0.7913,
+              -0.6114,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.32,
+              3.54,
+              1.609
+            ],
+            "head_forward": [
+              0.9662,
+              -0.2577,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              4.0791,
+              3.8593,
+              1.609
+            ],
+            "head_forward": [
+              0.7182,
+              -0.6958,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.549
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_85_看见自己伤害了朋友，贴近角色脸部"
+      },
+      {
+        "boundary": "尾",
+        "frame": 4326,
+        "actors": [
+          {
+            "actor": "桃子",
+            "present": true,
+            "position": [
+              4.45,
+              3.5,
+              0.0
+            ],
+            "head_forward": [
+              0.6754,
+              0.7375,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "水仙花精灵",
+            "present": true,
+            "position": [
+              3.5191,
+              3.5517,
+              0.2629
+            ],
+            "head_forward": [
+              0.7578,
+              0.6525,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "风铃草精灵",
+            "present": true,
+            "position": [
+              4.6101,
+              2.5815,
+              0.2371
+            ],
+            "head_forward": [
+              -0.4586,
+              0.8886,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生A",
+            "present": true,
+            "position": [
+              6.6,
+              5.04,
+              0.0
+            ],
+            "head_forward": [
+              -0.7567,
+              -0.5858,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生B",
+            "present": true,
+            "position": [
+              7.1,
+              5.34,
+              0.0
+            ],
+            "head_forward": [
+              -0.8058,
+              -0.5161,
+              0.2902
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "男生C",
+            "present": true,
+            "position": [
+              7.06,
+              6.35,
+              0.0
+            ],
+            "head_forward": [
+              -0.6084,
+              -0.7395,
+              0.2879
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "严诺一",
+            "present": true,
+            "position": [
+              3.9278,
+              3.9036,
+              0.0
+            ],
+            "head_forward": [
+              0.7881,
+              0.6155,
+              0.0
+            ],
+            "costume": "变身"
+          },
+          {
+            "actor": "欧阳雪",
+            "present": false,
+            "position": [
+              1.42,
+              8.5,
+              0.0
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "校服"
+          },
+          {
+            "actor": "粉桃",
+            "present": true,
+            "position": [
+              4.32,
+              3.54,
+              1.6157
+            ],
+            "head_forward": [
+              0.6962,
+              0.7178,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "紫珞",
+            "present": true,
+            "position": [
+              4.0478,
+              3.8836,
+              1.6157
+            ],
+            "head_forward": [
+              0.7718,
+              0.6359,
+              0.0
+            ],
+            "costume": "依正式图"
+          },
+          {
+            "actor": "冰果",
+            "present": false,
+            "position": [
+              1.42,
+              8.68,
+              1.5557
+            ],
+            "head_forward": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "costume": "依正式图"
+          }
+        ],
+        "rear_door": "关闭，变换与首帧一致",
+        "peach_props": {
+          "right": "魔法麦克风",
+          "left": "答案之书"
+        },
+        "bell_allocation": "AB一罩、C一罩，后门原地",
+        "source_camera": "CAM_91_桃子与诺一看向手机"
+      }
+    ]
+  }
+]

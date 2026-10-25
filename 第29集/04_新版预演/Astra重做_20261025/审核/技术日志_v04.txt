@@ -1,0 +1,7 @@
+00:02.156  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v04.blend"
+BlenderMCP addon registered
+SAMPLES 150 FLAGS [{'镜号': '001', 'frame': 1, 'name': '桃子', 'face_front_dot': -0.853, 'face_inside': True, 'nonself_blocking_rays': 0, 'blocking_objects': []}, {'镜号': '001', 'frame': 30, 'name': '桃子', 'face_front_dot': -0.853, 'face_inside': True, 'nonself_blocking_rays': 0, 'blocking_objects': []}, {'镜号': '001', 'frame': 60, 'name': '桃子', 'face_front_dot': -0.846, 'face_inside': True, 'nonself_blocking_rays': 0, 'blocking_objects': []}, {'镜号': '050', 'frame': 4308, 'name': '路人02', 'face_front_dot': -0.419, 'face_inside': True, 'nonself_blocking_rays': 0, 'blocking_objects': []}, {'镜号': '050', 'frame': 4344, 'name': '路人02', 'face_front_dot': -0.822, 'face_inside': True, 'nonself_blocking_rays': 0, 'blocking_objects': []}]
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

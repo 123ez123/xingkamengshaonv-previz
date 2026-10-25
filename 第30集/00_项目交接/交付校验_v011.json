@@ -1,0 +1,23 @@
+{
+  "blend": "04_新版预演\\E30_30-1_30-2_v011.blend",
+  "sha256": "ece74d7d1b59e21b313b512769115aa555e6a20239dae6c11ac31d8898e2e16c",
+  "source": "v009最新保存文件，无普通修改标记；局部修改，非重建",
+  "scene_frames": [
+    812,
+    2854
+  ],
+  "total_seconds": 152.75,
+  "cut_count": 54,
+  "sound": "无声，对白估读未带声核对",
+  "video": "05_内部审核\\E30_v011_节奏检查_无声.mp4",
+  "video_sha256": "1142a24fb786d030be040890d8b59e54a19c4a93c3b0b5b84bfe0c19c83735d2",
+  "playback": {
+    "full_seconds": 152.75,
+    "full_rate": 1,
+    "full_ended_observed": true,
+    "action_seconds": 11.75,
+    "action_rate": 1,
+    "action_ended_observed": true
+  },
+  "representative_frames": 162
+}

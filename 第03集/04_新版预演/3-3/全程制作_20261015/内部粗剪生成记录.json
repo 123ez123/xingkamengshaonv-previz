@@ -1,0 +1,15 @@
+{
+  "source": "第03集_3-3_Seedance参考预演_最终_v05.blend",
+  "frames": [
+    1,
+    4326
+  ],
+  "fps": 24,
+  "resolution": [
+    480,
+    270
+  ],
+  "engine": "Workbench",
+  "seconds_render": 344.33545088768005,
+  "limitations": "内部节奏审核；真实景深与透明钟形表面见Eevee工程，不作为正式Seedance参考导出"
+}

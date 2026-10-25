@@ -1,0 +1,25 @@
+# Local agent history and generated reports
+.agent-history/
+.dao/
+__pycache__/
+*.pyc
+*.log
+
+# Large media are added deliberately with Git LFS. This prevents a routine
+# `git add .` from uploading render sequences or every intermediate version.
+*.blend
+*.blend1
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.mp3
+*.mp4
+*.ttc
+*.zip
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key

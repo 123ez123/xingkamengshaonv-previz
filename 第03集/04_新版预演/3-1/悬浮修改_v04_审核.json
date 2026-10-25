@@ -1,0 +1,18 @@
+{
+  "reopened": true,
+  "unchanged_other_animation": true,
+  "hover_foot_height_m": {
+    "水仙花精灵": [
+      0.225,
+      0.275
+    ],
+    "风铃草精灵": [
+      0.225,
+      0.275
+    ]
+  },
+  "period_frames": 96,
+  "fps": 24,
+  "opposite_phase": true,
+  "frames_checked": 1680
+}

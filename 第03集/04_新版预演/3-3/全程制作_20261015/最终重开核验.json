@@ -1,0 +1,18 @@
+{
+  "file": "第03集_3-3_Seedance参考预演_最终_v05.blend",
+  "reopened": true,
+  "start": 1,
+  "end": 4326,
+  "fps": 24,
+  "engine": "BLENDER_EEVEE",
+  "resolution": [
+    1280,
+    720,
+    100
+  ],
+  "camera": "CAM_01_门仍打不开，威胁仍在",
+  "camera_markers": 75,
+  "packed_parseable_sound_strips": 100,
+  "libraries": 0,
+  "sha256": "09df37d74a76497376bb0c3b1a5c7f381a7a6695662fffc283a7f96f20d4aa71"
+}

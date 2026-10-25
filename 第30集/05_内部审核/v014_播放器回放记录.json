@@ -1,0 +1,28 @@
+{
+  "version": "v014",
+  "duration": 152.75,
+  "playbackRate": 1,
+  "muted": false,
+  "ended": true,
+  "error": null,
+  "events": [
+    {
+      "event": "play",
+      "time": 0,
+      "at": "2026-10-23T02:19:33.688Z"
+    },
+    {
+      "event": "playing",
+      "time": 0,
+      "at": "2026-10-23T02:19:33.701Z"
+    },
+    {
+      "event": "ended",
+      "time": 152.75,
+      "at": "2026-10-23T02:22:06.540Z"
+    }
+  ],
+  "observed_frames": "播放器起点与终点画面，另检查全部54镜起中末162张代表帧",
+  "review_limit": "播放器全程正常结束不等于模型逐帧观看或人工听审；当前模型无法实际听见音频",
+  "dialogue_script_check": "21条对白均在去除括号舞台说明后的本集改1原文中逐字出现"
+}

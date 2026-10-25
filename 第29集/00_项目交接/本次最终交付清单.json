@@ -1,0 +1,417 @@
+{
+  "delivery": {
+    "file": "第29集_电影白模预演_最终版.blend",
+    "sha256": "4ded89b116ee9c707321284ab8b76d7a64c169032c6c2980f1371a9f50563b7e",
+    "reopened": true,
+    "active_scene": "第29集_连续预演",
+    "saved_frame": 1,
+    "frame_range": [
+      1,
+      7455
+    ],
+    "fps": 24,
+    "seconds": 310.625,
+    "camera_markers": 97,
+    "ordinary_notes": [],
+    "packed_sound_count": 35,
+    "dialogue_count": 24,
+    "packed_images": 6,
+    "fonts_packed": true,
+    "libraries": 0,
+    "sounds": [
+      {
+        "name": "临时对白_08_严诺一",
+        "start": 194,
+        "end": 294,
+        "packed": true
+      },
+      {
+        "name": "临时对白_10_欧阳雪",
+        "start": 410,
+        "end": 662,
+        "packed": true
+      },
+      {
+        "name": "临时对白_14_欧阳雪",
+        "start": 787,
+        "end": 1132,
+        "packed": true
+      },
+      {
+        "name": "临时对白_15_桃子",
+        "start": 1149,
+        "end": 1262,
+        "packed": true
+      },
+      {
+        "name": "临时对白_17_桃子",
+        "start": 1315,
+        "end": 1450,
+        "packed": true
+      },
+      {
+        "name": "临时对白_18_严诺一",
+        "start": 1467,
+        "end": 1522,
+        "packed": true
+      },
+      {
+        "name": "临时对白_19_桃子",
+        "start": 1539,
+        "end": 1696,
+        "packed": true
+      },
+      {
+        "name": "临时对白_21_欧阳雪",
+        "start": 1737,
+        "end": 1801,
+        "packed": true
+      },
+      {
+        "name": "临时对白_22_严诺一",
+        "start": 1818,
+        "end": 1888,
+        "packed": true
+      },
+      {
+        "name": "临时对白_23_桃子",
+        "start": 1905,
+        "end": 1982,
+        "packed": true
+      },
+      {
+        "name": "临时对白_30_欧阳雪",
+        "start": 2257,
+        "end": 2329,
+        "packed": true
+      },
+      {
+        "name": "临时对白_32_桃子",
+        "start": 2442,
+        "end": 2780,
+        "packed": true
+      },
+      {
+        "name": "临时对白_33_AI精灵",
+        "start": 2796,
+        "end": 2825,
+        "packed": true
+      },
+      {
+        "name": "临时对白_35_欧阳雪",
+        "start": 2938,
+        "end": 3104,
+        "packed": true
+      },
+      {
+        "name": "临时对白_36_信号精灵",
+        "start": 3121,
+        "end": 3324,
+        "packed": true
+      },
+      {
+        "name": "临时对白_37_欧阳雪",
+        "start": 3361,
+        "end": 3488,
+        "packed": true
+      },
+      {
+        "name": "临时对白_39_严诺一",
+        "start": 3601,
+        "end": 3788,
+        "packed": true
+      },
+      {
+        "name": "临时对白_40_热搜精灵",
+        "start": 3804,
+        "end": 3881,
+        "packed": true
+      },
+      {
+        "name": "临时对白_56_桃子OS",
+        "start": 5242,
+        "end": 5496,
+        "packed": true
+      },
+      {
+        "name": "临时对白_65_苍冥夜",
+        "start": 5945,
+        "end": 6046,
+        "packed": true
+      },
+      {
+        "name": "临时对白_69_君子兰精灵",
+        "start": 6177,
+        "end": 6275,
+        "packed": true
+      },
+      {
+        "name": "临时对白_70_冰箭精灵",
+        "start": 6297,
+        "end": 6330,
+        "packed": true
+      },
+      {
+        "name": "临时对白_72_欧阳雪",
+        "start": 6395,
+        "end": 6446,
+        "packed": true
+      },
+      {
+        "name": "临时对白_73_桃子",
+        "start": 6467,
+        "end": 6535,
+        "packed": true
+      },
+      {
+        "name": "仅拍点_无正式歌曲",
+        "start": 2339,
+        "end": 7456,
+        "packed": true
+      },
+      {
+        "name": "占位冲击_06",
+        "start": 133,
+        "end": 144,
+        "packed": true
+      },
+      {
+        "name": "占位冲击_13",
+        "start": 746,
+        "end": 757,
+        "packed": true
+      },
+      {
+        "name": "占位冲击_25",
+        "start": 2040,
+        "end": 2051,
+        "packed": true
+      },
+      {
+        "name": "占位冲击_67",
+        "start": 6086,
+        "end": 6097,
+        "packed": true
+      },
+      {
+        "name": "占位冲击_74",
+        "start": 6544,
+        "end": 6555,
+        "packed": true
+      },
+      {
+        "name": "占位飞行_05",
+        "start": 115,
+        "end": 125,
+        "packed": true
+      },
+      {
+        "name": "占位飞行_12",
+        "start": 732,
+        "end": 742,
+        "packed": true
+      },
+      {
+        "name": "占位飞行_24",
+        "start": 1992,
+        "end": 2002,
+        "packed": true
+      },
+      {
+        "name": "占位飞行_66",
+        "start": 6056,
+        "end": 6066,
+        "packed": true
+      },
+      {
+        "name": "结尾三色星光占位",
+        "start": 7240,
+        "end": 7312,
+        "packed": true
+      }
+    ],
+    "review_movie_relative": "//..\\06_输出\\审核材料\\第29集_最终预演_带声.mp4",
+    "review_movie_exists": true,
+    "review_movie_sha256": "54b5649f43a54895234ff73d452ca3e3a3dd7ccc17748d6c6edf56df1115e439",
+    "render_source_file": "第29集_电影白模预演_v16.blend",
+    "render_source_sha256": "04d731b24e0a9d7d284be05f146df5cebb79b2aba678bca0e544b78e3ae014bd",
+    "scope": "重开、打包、媒体路径、时间轴及音频解码核验；创作判断与播放条件另见三重自审报告"
+  },
+  "video": {
+    "movie": "第29集_最终预演_带声.mp4",
+    "sha256": "54b5649f43a54895234ff73d452ca3e3a3dd7ccc17748d6c6edf56df1115e439",
+    "fps": 24,
+    "source_rendered_frames": 7455,
+    "output_frames": 7455,
+    "seconds": 310.625,
+    "resolution": [
+      480,
+      270
+    ],
+    "media": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270,
+          "r_frame_rate": "24/1",
+          "duration": "310.625000",
+          "nb_frames": "7455"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "24000",
+          "r_frame_rate": "0/0",
+          "duration": "310.625000",
+          "nb_frames": "7282"
+        }
+      ],
+      "format": {
+        "duration": "310.625000",
+        "size": "14136894"
+      }
+    },
+    "full_decode_ok": true,
+    "frame_sources": {
+      "v12_movie": 6917,
+      "v14_movie": 36,
+      "最终后期帧": 36,
+      "v15_movie": 142,
+      "v16_movie": 156,
+      "v13_patch": 168
+    },
+    "render_sources": [
+      {
+        "file": "第29集_电影白模预演_v12.blend",
+        "sha256": "b80ef6e89151f06d12668483fadeeea03fe204f4045f2667f87ec85662ad37f1"
+      },
+      {
+        "file": "第29集_电影白模预演_v13.blend",
+        "sha256": "318810344c170faf9c17253f70ca3cc3e12f7b219a4a812c588ee228b6476899"
+      },
+      {
+        "file": "第29集_电影白模预演_v14.blend",
+        "sha256": "b17de766ff64287bedc11b3ac5326af90c2008f2519a8228e669acf591abf760"
+      },
+      {
+        "file": "第29集_电影白模预演_v15.blend",
+        "sha256": "1a1b62e8258ac2212ab8e76ce2de8d091d54d9d71c02d3714e2643af9c4ebe1e"
+      },
+      {
+        "file": "第29集_电影白模预演_v16.blend",
+        "sha256": "04d731b24e0a9d7d284be05f146df5cebb79b2aba678bca0e544b78e3ae014bd"
+      }
+    ],
+    "patches": "v12全片逐帧底片；v13补61/88镜；v14补20镜；v15补40/41镜；v16补47/68镜。其余角色、摄影、时序与最终工程相同。",
+    "transition": {
+      "start": 3891,
+      "stage_hold_frames": 12,
+      "dissolve_frames": 12,
+      "stage_camera": "CAM_036_三人第一组歌舞队形",
+      "main_3d_note": "三维主切镜为幕墙源；带声审核VSE与本片含舞台叠化，独立源可重新编辑。"
+    },
+    "audio_levels": "[Parsed_volumedetect_0 @ 00000262fe251740] mean_volume: -31.2 dB\n[Parsed_volumedetect_0 @ 00000262fe251740] max_volume: -4.3 dB",
+    "limitations": "Workbench审运动，未模拟EEVEE景深/实际灯光；正式歌曲、角色配音、外观成片和Seedance生成不在本预演完成范围。"
+  },
+  "playback": {
+    "date": "2026-10-22",
+    "method": "本地浏览器视频播放器1倍速带声音播放，读取播放器状态并查看每0.5秒留存的图像；不是人工逐句听审。",
+    "ended": true,
+    "full_playback": {
+      "sha256": "cff5683eb10563992f05486101412aa123005756fab14f2af53ca70f34af90bd",
+      "duration_seconds": 310.625,
+      "ended": true,
+      "playback_rate": 1,
+      "muted": false,
+      "volume": 1,
+      "presented_frames": 7456,
+      "encoded_frames": 7455,
+      "dropped_frames": 0,
+      "history_images": 622,
+      "history_pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "sampling_seconds": 0.5,
+      "time_observations": [
+        {
+          "video": 45.446,
+          "wall": 45.5
+        },
+        {
+          "video": 84.198,
+          "wall": 84.3
+        },
+        {
+          "video": 134.781,
+          "wall": 134.8
+        },
+        {
+          "video": 309.845,
+          "wall": 309.9
+        }
+      ],
+      "note": "presented计入初始海报/展示帧；编码帧数以ffprobe为准。结束后墙钟继续走，不作为影片长度。"
+    },
+    "repair": {
+      "shot": 51,
+      "frames": [
+        3891,
+        3914
+      ],
+      "defect": "舞台取源场景的切镜标记在渲染时重新绑定幕墙机位，造成补渲源为灰底。",
+      "fix": "补渲脚本移除时间轴切镜标记后指定舞台相机；重新补渲24帧、合成并编码；工程重封装、重开。",
+      "other_rendered_source_frames_and_audio_unchanged": true,
+      "black_interval_checked": [
+        2070,
+        2081
+      ],
+      "final_full_movie_sha256": "54b5649f43a54895234ff73d452ca3e3a3dd7ccc17748d6c6edf56df1115e439"
+    },
+    "final_repair_playback": {
+      "source_range_seconds": [
+        158,
+        170
+      ],
+      "clip_sha256": "fee6d286d644ec64ff55fd1cbf754288b7152689943d51f0bd92879bc45b08c5",
+      "duration_seconds": 12,
+      "ended": true,
+      "playback_rate": 1,
+      "muted": false,
+      "volume": 1,
+      "presented_frames": 288,
+      "dropped_frames": 0,
+      "wall_seconds": 12.1,
+      "history_images": 24,
+      "visual_result": "舞台图像正常出现，随后叠化为幕墙视频，继续切入步行街。复核F3908为实际交叠画面。"
+    },
+    "limitations": [
+      "最终哈希文件进行了完整解码和局部12秒回放，未再次全片1倍速播放。",
+      "0.5秒观察图并非逐像素审查；近景射线、群像检查和Eevee代表图作为补充。",
+      "未宣称真人听审、正式配音或正式歌曲验收。"
+    ]
+  },
+  "technical_audit": "04_新版预演/最终技术核验_v16.json",
+  "report": "04_新版预演/最终预演_三重自审报告.md",
+  "original_v07_unchanged": true
+}

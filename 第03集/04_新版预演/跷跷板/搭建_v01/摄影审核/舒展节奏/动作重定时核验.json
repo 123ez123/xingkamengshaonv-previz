@@ -1,0 +1,7 @@
+{
+  "sampled_motion_channels": 21979,
+  "max_value_difference": 0,
+  "trajectory_preserved_at_retimed_original_frames": true,
+  "final_burst_time_slope": 1,
+  "end_frame": 980
+}

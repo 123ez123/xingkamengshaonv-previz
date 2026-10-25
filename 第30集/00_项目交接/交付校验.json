@@ -1,0 +1,21 @@
+{
+  "script_copy_sha256": "705351454a628385411f12355cd4b63b87673495d3ee9ce9da28e873c260343e",
+  "asset_copy_count": 26,
+  "copy_recheck": "all_match",
+  "blend": "04_新版预演/E30_30-1_30-2_v009.blend",
+  "blend_sha256": "3005a5b17ca1c541ff8b73280059649cc4122b2b3457057635cf60b460db4aae",
+  "video": "05_内部审核/E30_v009_内部粗剪_无声.mp4",
+  "review_video_duration_s": 207,
+  "review_frame_rate": 12,
+  "scene_frames": {
+    "30-1": [
+      1,
+      1008
+    ],
+    "30-2": [
+      1,
+      3960
+    ]
+  },
+  "edit_fps": 24
+}

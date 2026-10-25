@@ -1,0 +1,14 @@
+{
+  "saved_blend_opened": true,
+  "result": "PASS",
+  "student_desks": 20,
+  "student_chairs": 20,
+  "packed_original_references": 6,
+  "reusable_mesh_collections": [
+    "ASSET_Chair_0p43m",
+    "ASSET_Desk_0p62m"
+  ],
+  "all_geometry_render_visible": true,
+  "errors": [],
+  "scope": "asset integrity and saved scene construction; not a measured geometry verification"
+}

@@ -1,0 +1,738 @@
+{
+  "verified_blend_files": 6,
+  "all_open_successfully": true,
+  "all_media_packed": true,
+  "no_linked_libraries": true,
+  "files": [
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\03_场景母版\\S01_正常教室\\教室_S01_正常_精校母版.blend",
+      "fps": 24,
+      "frame_end": 250,
+      "camera_markers": 0,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 0
+    },
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\03_场景母版\\S02_打斗之后\\教室_S02_打斗后_后门关闭母版.blend",
+      "fps": 24,
+      "frame_end": 250,
+      "camera_markers": 0,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "S02_POSTFIGHT_REFERENCE",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\references\\S02_reference.png",
+          "packed": true,
+          "exists": true
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 0
+    },
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\03_场景母版\\角色代理与初始站位\\第03集_3-1_人物站位审核_v01.blend",
+      "fps": 24,
+      "frame_end": 96,
+      "camera_markers": 0,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "3-1参考_人物正面参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物正面参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_人物站位参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物站位参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_人物背向参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物背向参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_补充_左右与肩宠",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\补充_左右与肩宠.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 0
+    },
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\05_旧版参考\\3-1\\第03集_3-1_Seedance简化调度版v04.blend",
+      "fps": 24,
+      "frame_end": 1230,
+      "camera_markers": 30,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "3-1参考_人物正面参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物正面参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_人物站位参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物站位参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_人物背向参考",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物背向参考.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "3-1参考_补充_左右与肩宠",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\补充_左右与肩宠.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 0
+    },
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\05_旧版参考\\3-3\\第03集_3-3_人物走位_v06.blend",
+      "fps": 24,
+      "frame_end": 6000,
+      "camera_markers": 0,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "S02_POSTFIGHT_REFERENCE",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\references\\S02_reference.png",
+          "packed": true,
+          "exists": true
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 0
+    },
+    {
+      "file": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\05_旧版参考\\3-3\\第03集_3-3_摄影机预演_临时对白_v17.blend",
+      "fps": 24,
+      "frame_end": 6000,
+      "camera_markers": 46,
+      "linked_libraries": [],
+      "dependencies": [
+        {
+          "kind": "image",
+          "name": "PHOTO_01_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_01.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_02_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_02.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_03_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_03.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_04_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_04.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_05_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_05.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "PHOTO_06_REFERENCE",
+          "historical_path": "//..\\classroom_reference_v02\\references\\photo_06.png",
+          "packed": true,
+          "exists": false
+        },
+        {
+          "kind": "image",
+          "name": "S02_POSTFIGHT_REFERENCE",
+          "historical_path": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\references\\S02_reference.png",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D001.wav",
+          "historical_path": "//临时对白音频_v01\\D001.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D002.wav",
+          "historical_path": "//临时对白音频_v01\\D002.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D003.wav",
+          "historical_path": "//临时对白音频_v01\\D003.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D004.wav",
+          "historical_path": "//临时对白音频_v01\\D004.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D005.wav",
+          "historical_path": "//临时对白音频_v01\\D005.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D006.wav",
+          "historical_path": "//临时对白音频_v01\\D006.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D007.wav",
+          "historical_path": "//临时对白音频_v01\\D007.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D008.wav",
+          "historical_path": "//临时对白音频_v01\\D008.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D009.wav",
+          "historical_path": "//临时对白音频_v01\\D009.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D010.wav",
+          "historical_path": "//临时对白音频_v01\\D010.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D011.wav",
+          "historical_path": "//临时对白音频_v01\\D011.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D012.wav",
+          "historical_path": "//临时对白音频_v01\\D012.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D013.wav",
+          "historical_path": "//临时对白音频_v01\\D013.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D014.wav",
+          "historical_path": "//临时对白音频_v01\\D014.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D015.wav",
+          "historical_path": "//临时对白音频_v01\\D015.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D016.wav",
+          "historical_path": "//临时对白音频_v01\\D016.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D017.wav",
+          "historical_path": "//临时对白音频_v01\\D017.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D018.wav",
+          "historical_path": "//临时对白音频_v01\\D018.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D019.wav",
+          "historical_path": "//临时对白音频_v01\\D019.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D020.wav",
+          "historical_path": "//临时对白音频_v01\\D020.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D021.wav",
+          "historical_path": "//临时对白音频_v01\\D021.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D022.wav",
+          "historical_path": "//临时对白音频_v01\\D022.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D023.wav",
+          "historical_path": "//临时对白音频_v01\\D023.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D024.wav",
+          "historical_path": "//临时对白音频_v01\\D024.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D025.wav",
+          "historical_path": "//临时对白音频_v01\\D025.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D026.wav",
+          "historical_path": "//临时对白音频_v01\\D026.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D027.wav",
+          "historical_path": "//临时对白音频_v01\\D027.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D028.wav",
+          "historical_path": "//临时对白音频_v01\\D028.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D029.wav",
+          "historical_path": "//临时对白音频_v01\\D029.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D030.wav",
+          "historical_path": "//临时对白音频_v01\\D030.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D031.wav",
+          "historical_path": "//临时对白音频_v01\\D031.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D032.wav",
+          "historical_path": "//临时对白音频_v01\\D032.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D033.wav",
+          "historical_path": "//临时对白音频_v01\\D033.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D034.wav",
+          "historical_path": "//临时对白音频_v01\\D034.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D035.wav",
+          "historical_path": "//临时对白音频_v01\\D035.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D036.wav",
+          "historical_path": "//临时对白音频_v01\\D036.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D037.wav",
+          "historical_path": "//临时对白音频_v01\\D037.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D038.wav",
+          "historical_path": "//临时对白音频_v01\\D038.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D039.wav",
+          "historical_path": "//临时对白音频_v01\\D039.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D040.wav",
+          "historical_path": "//临时对白音频_v01\\D040.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D041.wav",
+          "historical_path": "//临时对白音频_v01\\D041.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D042.wav",
+          "historical_path": "//临时对白音频_v01\\D042.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D043.wav",
+          "historical_path": "//临时对白音频_v01\\D043.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D044.wav",
+          "historical_path": "//临时对白音频_v01\\D044.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D045.wav",
+          "historical_path": "//临时对白音频_v01\\D045.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D046.wav",
+          "historical_path": "//临时对白音频_v01\\D046.wav",
+          "packed": true,
+          "exists": true
+        },
+        {
+          "kind": "sound",
+          "name": "D047.wav",
+          "historical_path": "//临时对白音频_v01\\D047.wav",
+          "packed": true,
+          "exists": true
+        }
+      ],
+      "unpacked_dependencies": [],
+      "all_media_packed": true,
+      "sound_strips": 49
+    }
+  ]
+}

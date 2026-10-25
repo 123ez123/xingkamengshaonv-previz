@@ -1,0 +1,8 @@
+00:02.156  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第30集\04_新版预演\E30_30-1_30-2_v009.blend"
+BlenderMCP addon registered
+信息: 已另存为 "E30_30-1_30-2_v010.blend"
+DURATIONS [('30-1_精灵世界', 812, 33.833333333333336), ('30-2_操场夜', 2854, 118.91666666666667)] COVERAGE 54 CURVES 829
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

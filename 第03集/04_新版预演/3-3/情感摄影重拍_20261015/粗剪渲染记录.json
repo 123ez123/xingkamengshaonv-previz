@@ -1,0 +1,15 @@
+{
+  "source": "第03集_3-3_情感摄影重拍_v06.blend",
+  "frames": [
+    1,
+    4326
+  ],
+  "fps": 24,
+  "resolution": [
+    640,
+    360
+  ],
+  "engine": "Workbench",
+  "seconds": 362.6329069137573,
+  "limitations": "内部调度节奏与机位检查，Eevee景深/透明罩面见工程及逐机位截图"
+}

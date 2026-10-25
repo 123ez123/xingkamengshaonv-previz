@@ -1,0 +1,67 @@
+{
+  "stage": "EP03_SC03_BLOCKING_V06",
+  "blend": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\第03集_3-3_人物走位_v06.blend",
+  "s02_base": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\classroom_S02_postfight_v02_rear_door_closed.blend",
+  "s02_sha256": "fded2559a76dcd486d1fae5b32cc72123644eda2795036d78079af5d5b5759e3",
+  "source_3_1": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\第03集_3-1_Seedance简化调度版v04.blend",
+  "fps": 24,
+  "frames": 6000,
+  "seconds": 250,
+  "actor_heights_m": {
+    "桃子": 1.6,
+    "水仙花精灵": 1.55,
+    "风铃草精灵": 1.55,
+    "男生A": 1.7,
+    "男生B": 1.7,
+    "男生C": 1.7,
+    "严诺一": 1.6,
+    "欧阳雪": 1.6,
+    "粉桃": 0.21,
+    "冰果": 0.21,
+    "紫珞": 0.21
+  },
+  "rear_door_closed": true,
+  "front_door_open": true,
+  "bell_captives": {
+    "护花铜铃_A与B": [
+      "男生A",
+      "男生B"
+    ],
+    "护花铜铃_C": [
+      "男生C"
+    ]
+  },
+  "new_human_roots": [
+    "严诺一_整体移动",
+    "欧阳雪_整体移动"
+  ],
+  "pet_roots": [
+    "粉桃_独立飞行根",
+    "冰果_飞行根",
+    "紫珞_飞行根"
+  ],
+  "kept_taizi_props": [
+    "桃子_魔法麦克风",
+    "魔法麦克风_握柄",
+    "魔法麦克风_网罩",
+    "魔法麦克风_装饰环",
+    "桃子_答案之书",
+    "答案之书_书页-1",
+    "答案之书_封面-1",
+    "答案之书_页线-1_0",
+    "答案之书_页线-1_1",
+    "答案之书_页线-1_2",
+    "答案之书_页线-1_3",
+    "答案之书_书页1",
+    "答案之书_封面1",
+    "答案之书_页线1_0",
+    "答案之书_页线1_1",
+    "答案之书_页线1_2",
+    "答案之书_页线1_3",
+    "答案之书_书脊"
+  ],
+  "s02_original_object_count": 1090,
+  "s02_original_transforms_preserved": true,
+  "camera_animation": false,
+  "note": "Shot camera, detailed gesture/face performance and Seedance prompts await later stages."
+}

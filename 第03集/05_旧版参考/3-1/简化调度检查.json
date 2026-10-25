@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "checked_frames": 76,
+  "hidden_non_taizi_limb_meshes": 52,
+  "maximum_root_position_difference_m": 0.0,
+  "maximum_root_yaw_difference_rad": 0.0,
+  "maximum_head_direction_difference_deg": 0.0,
+  "maximum_taizi_matrix_difference": 0.0,
+  "boy_upper_bodies_neutral": true,
+  "boy_crouch_zero": true,
+  "rear_door_closed": true,
+  "fixed_architecture_unchanged": true,
+  "source_v03_unchanged": true
+}

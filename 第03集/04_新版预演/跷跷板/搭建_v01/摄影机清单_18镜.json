@@ -1,0 +1,200 @@
+[
+  {
+    "shot": 1,
+    "camera": "CAM_01_逼近板端小缝",
+    "start": 1,
+    "end": 29,
+    "time_start": 0.0,
+    "time_end": 1.2083333333333333,
+    "lens": 24,
+    "viewpoint": "1号",
+    "content": "逼近板端小缝"
+  },
+  {
+    "shot": 2,
+    "camera": "CAM_02_1号主观_上板失衡",
+    "start": 30,
+    "end": 77,
+    "time_start": 1.2083333333333333,
+    "time_end": 3.2083333333333335,
+    "lens": 20,
+    "viewpoint": "1号POV",
+    "content": "1号主观_上板失衡"
+  },
+  {
+    "shot": 3,
+    "camera": "CAM_03_1号反应_打滑",
+    "start": 78,
+    "end": 110,
+    "time_start": 3.2083333333333335,
+    "time_end": 4.583333333333333,
+    "lens": 50,
+    "viewpoint": "1号",
+    "content": "1号反应_打滑"
+  },
+  {
+    "shot": 4,
+    "camera": "CAM_04_1号肩后_同伴接续",
+    "start": 111,
+    "end": 175,
+    "time_start": 4.583333333333333,
+    "time_end": 7.291666666666667,
+    "lens": 24,
+    "viewpoint": "1号肩后",
+    "content": "1号肩后_同伴接续"
+  },
+  {
+    "shot": 5,
+    "camera": "CAM_05_贴板侧面_紧凑通过",
+    "start": 176,
+    "end": 235,
+    "time_start": 7.291666666666667,
+    "time_end": 9.791666666666666,
+    "lens": 24,
+    "viewpoint": "车队",
+    "content": "贴板侧面_紧凑通过"
+  },
+  {
+    "shot": 6,
+    "camera": "CAM_06_对岸高俯_1号留守",
+    "start": 236,
+    "end": 259,
+    "time_start": 9.791666666666666,
+    "time_end": 10.791666666666666,
+    "lens": 24,
+    "viewpoint": "对岸观察1号",
+    "content": "对岸高俯_1号留守"
+  },
+  {
+    "shot": 7,
+    "camera": "CAM_07_4号反应_回望犹豫",
+    "start": 260,
+    "end": 288,
+    "time_start": 10.791666666666666,
+    "time_end": 12.0,
+    "lens": 65,
+    "viewpoint": "4号",
+    "content": "4号反应_回望犹豫"
+  },
+  {
+    "shot": 8,
+    "camera": "CAM_08_1号反应_让你先走",
+    "start": 289,
+    "end": 317,
+    "time_start": 12.0,
+    "time_end": 13.208333333333334,
+    "lens": 65,
+    "viewpoint": "1号",
+    "content": "1号反应_让你先走"
+  },
+  {
+    "shot": 9,
+    "camera": "CAM_09_4号肩后_决定冲出",
+    "start": 318,
+    "end": 343,
+    "time_start": 13.208333333333334,
+    "time_end": 14.291666666666666,
+    "lens": 35,
+    "viewpoint": "4号肩后",
+    "content": "4号肩后_决定冲出"
+  },
+  {
+    "shot": 10,
+    "camera": "CAM_10_1号主观_尾端下沉",
+    "start": 344,
+    "end": 377,
+    "time_start": 14.291666666666666,
+    "time_end": 15.708333333333334,
+    "lens": 20,
+    "viewpoint": "1号POV",
+    "content": "1号主观_尾端下沉"
+  },
+  {
+    "shot": 11,
+    "camera": "CAM_11_贴身侧面_首次失败",
+    "start": 378,
+    "end": 421,
+    "time_start": 15.708333333333334,
+    "time_end": 17.541666666666668,
+    "lens": 35,
+    "viewpoint": "1号",
+    "content": "贴身侧面_首次失败"
+  },
+  {
+    "shot": 12,
+    "camera": "CAM_12_对岸高俯_再次后溜",
+    "start": 422,
+    "end": 467,
+    "time_start": 17.541666666666668,
+    "time_end": 19.458333333333332,
+    "lens": 35,
+    "viewpoint": "对岸观察1号",
+    "content": "对岸高俯_再次后溜"
+  },
+  {
+    "shot": 13,
+    "camera": "CAM_13_1号特写_最后决心",
+    "start": 468,
+    "end": 492,
+    "time_start": 19.458333333333332,
+    "time_end": 20.5,
+    "lens": 85,
+    "viewpoint": "1号",
+    "content": "1号特写_最后决心"
+  },
+  {
+    "shot": 14,
+    "camera": "CAM_14_1号主观_油门爆发",
+    "start": 493,
+    "end": 520,
+    "time_start": 20.5,
+    "time_end": 21.666666666666668,
+    "lens": 20,
+    "viewpoint": "1号POV",
+    "content": "1号主观_油门爆发"
+  },
+  {
+    "shot": 15,
+    "camera": "CAM_15_低位侧面_冲过支点",
+    "start": 521,
+    "end": 539,
+    "time_start": 21.666666666666668,
+    "time_end": 22.458333333333332,
+    "lens": 24,
+    "viewpoint": "1号",
+    "content": "低位侧面_冲过支点"
+  },
+  {
+    "shot": 16,
+    "camera": "CAM_16_出口低位_完整飞跃",
+    "start": 540,
+    "end": 556,
+    "time_start": 22.458333333333332,
+    "time_end": 23.166666666666668,
+    "lens": 24,
+    "viewpoint": "1号",
+    "content": "出口低位_完整飞跃"
+  },
+  {
+    "shot": 17,
+    "camera": "CAM_17_落地反应_松一口气",
+    "start": 557,
+    "end": 607,
+    "time_start": 23.166666666666668,
+    "time_end": 25.291666666666668,
+    "lens": 50,
+    "viewpoint": "1号",
+    "content": "落地反应_松一口气"
+  },
+  {
+    "shot": 18,
+    "camera": "CAM_18_众人肩后_空板回正",
+    "start": 608,
+    "end": 709,
+    "time_start": 25.291666666666668,
+    "time_end": 29.541666666666668,
+    "lens": 24,
+    "viewpoint": "同伴与1号",
+    "content": "众人肩后_空板回正"
+  }
+]

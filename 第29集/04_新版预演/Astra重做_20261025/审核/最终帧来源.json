@@ -1,0 +1,62 @@
+{
+  "base": "第29集_Astra预演_v06.blend",
+  "all_frames": [
+    1,
+    7392
+  ],
+  "patches": [
+    {
+      "frames": [
+        4705,
+        4824
+      ],
+      "source": "第29集_Astra预演_v07.blend",
+      "reason": "超市举起商品实物"
+    },
+    {
+      "frames": [
+        4129,
+        4176
+      ],
+      "source": "第29集_Astra预演_v08.blend",
+      "reason": "垃圾桶受踢后倒地，保持地面接触"
+    },
+    {
+      "frames": [
+        3961,
+        3972
+      ],
+      "source": "v06舞台续拍 + v06幕墙源",
+      "reason": "0.5秒线性叠化；最终工程审核VSE含此效果，3D主场景保留源镜"
+    },
+    {
+      "frames": [
+        6457,
+        6528
+      ],
+      "source": "第29集_Astra预演_v09.blend",
+      "reason": "放宽补位双人关系镜头"
+    },
+    {
+      "frames": [
+        6529,
+        6600
+      ],
+      "source": "第29集_Astra预演_v10.blend",
+      "reason": "炮仗花与君子兰支撑双人关系"
+    },
+    {
+      "frames": [
+        5929,
+        5976
+      ],
+      "source": "第29集_Astra预演_v11.blend",
+      "reason": "连续回放发现5950/5951整画面遮挡；调整068机位避开近处角色"
+    }
+  ],
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 24
+}

@@ -1,0 +1,1507 @@
+{
+  "file": "第03集_3-3_Seedance参考预演_最终_v05.blend",
+  "scope": "技术与连续帧核验，不等同于Seedance实际生成或人类观众认可",
+  "frames": 4326,
+  "fps": 24,
+  "seconds": 180.25,
+  "camera_markers": 75,
+  "libraries": [],
+  "sounds": [
+    {
+      "name": "1_桃子",
+      "start": 28,
+      "end": 80,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "2_风铃草精灵",
+      "start": 89,
+      "end": 223,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "3_桃子",
+      "start": 233,
+      "end": 285,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "4_桃子",
+      "start": 344,
+      "end": 374,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "5_男生C",
+      "start": 395,
+      "end": 438,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "6_男生A和B",
+      "start": 448,
+      "end": 542,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "7_男生C",
+      "start": 549,
+      "end": 631,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "8_桃子",
+      "start": 638,
+      "end": 739,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "9_桃子",
+      "start": 746,
+      "end": 836,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "10_桃子",
+      "start": 842,
+      "end": 869,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "11_严诺一",
+      "start": 856,
+      "end": 877,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "12_欧阳雪",
+      "start": 865,
+      "end": 886,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "13_严诺一",
+      "start": 957,
+      "end": 993,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "14_严诺一",
+      "start": 1002,
+      "end": 1140,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "15_欧阳雪",
+      "start": 1148,
+      "end": 1235,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "16_严诺一·幻听",
+      "start": 1260,
+      "end": 1341,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "17_欧阳雪·幻听",
+      "start": 1343,
+      "end": 1424,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "18_桃子",
+      "start": 1426,
+      "end": 1542,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "19_严诺一",
+      "start": 1549,
+      "end": 1637,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "20_桃子",
+      "start": 1645,
+      "end": 1707,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "21_桃子",
+      "start": 1713,
+      "end": 1763,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "22_水仙花精灵",
+      "start": 1769,
+      "end": 1798,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "23_桃子",
+      "start": 1807,
+      "end": 1827,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "24_严诺一",
+      "start": 1890,
+      "end": 1935,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "25_桃子",
+      "start": 1941,
+      "end": 2008,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "26_严诺一",
+      "start": 2059,
+      "end": 2120,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "27_严诺一",
+      "start": 2152,
+      "end": 2304,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "28_桃子",
+      "start": 2311,
+      "end": 2349,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "29_严诺一",
+      "start": 2355,
+      "end": 2406,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "30_桃子",
+      "start": 2412,
+      "end": 2465,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "31_严诺一·心声",
+      "start": 2473,
+      "end": 2558,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "32_严诺一·心声",
+      "start": 2599,
+      "end": 2655,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "33_桃子",
+      "start": 2664,
+      "end": 2706,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "34_桃子·心声",
+      "start": 2809,
+      "end": 2854,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "35_桃子",
+      "start": 2910,
+      "end": 2954,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "36_严诺一",
+      "start": 2966,
+      "end": 3029,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "37_桃子",
+      "start": 3075,
+      "end": 3140,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "38_严诺一",
+      "start": 3149,
+      "end": 3223,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "39_桃子",
+      "start": 3232,
+      "end": 3352,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "40_严诺一",
+      "start": 3363,
+      "end": 3432,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "41_严诺一",
+      "start": 3442,
+      "end": 3525,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "42_严诺一",
+      "start": 3539,
+      "end": 3760,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "43_桃子·心声",
+      "start": 3772,
+      "end": 3880,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "44_桃子",
+      "start": 3923,
+      "end": 4040,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "45_男生A",
+      "start": 4049,
+      "end": 4123,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "46_男生B",
+      "start": 4129,
+      "end": 4191,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "47_男生C",
+      "start": 4197,
+      "end": 4283,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX00_铃罩落地",
+      "start": 303,
+      "end": 312,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX01_铃罩落地",
+      "start": 324,
+      "end": 333,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX02_铜铃碰撞音波",
+      "start": 377,
+      "end": 386,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX03_铜铃碰撞音波",
+      "start": 382,
+      "end": 391,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX04_铜铃碰撞音波",
+      "start": 387,
+      "end": 396,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX05_铜铃碰撞音波",
+      "start": 840,
+      "end": 849,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX06_铜铃碰撞音波",
+      "start": 845,
+      "end": 854,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX07_铜铃碰撞音波",
+      "start": 850,
+      "end": 859,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX08_铜铃碰撞音波",
+      "start": 855,
+      "end": 864,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX09_铜铃碰撞音波",
+      "start": 860,
+      "end": 869,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX10_铜铃碰撞音波",
+      "start": 865,
+      "end": 874,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX11_铜铃碰撞音波",
+      "start": 870,
+      "end": 879,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX12_铜铃碰撞音波",
+      "start": 875,
+      "end": 884,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX13_铜铃碰撞音波",
+      "start": 880,
+      "end": 889,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX14_铜铃碰撞音波",
+      "start": 885,
+      "end": 894,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX15_急促脚步",
+      "start": 895,
+      "end": 899,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX16_急促脚步",
+      "start": 902,
+      "end": 906,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX17_急促脚步",
+      "start": 909,
+      "end": 913,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX18_急促脚步",
+      "start": 916,
+      "end": 920,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX19_急促脚步",
+      "start": 923,
+      "end": 927,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX20_急促脚步",
+      "start": 1344,
+      "end": 1348,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX21_急促脚步",
+      "start": 1351,
+      "end": 1355,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX22_急促脚步",
+      "start": 1358,
+      "end": 1362,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX23_急促脚步",
+      "start": 1365,
+      "end": 1369,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX24_急促脚步",
+      "start": 1372,
+      "end": 1376,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX25_急促脚步",
+      "start": 1379,
+      "end": 1383,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX26_急促脚步",
+      "start": 1386,
+      "end": 1390,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX27_急促脚步",
+      "start": 1393,
+      "end": 1397,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX28_急促脚步",
+      "start": 1400,
+      "end": 1404,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX29_急促脚步",
+      "start": 1407,
+      "end": 1411,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX30_急促脚步",
+      "start": 1414,
+      "end": 1418,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX31_急促脚步",
+      "start": 1421,
+      "end": 1425,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX32_急促脚步",
+      "start": 2666,
+      "end": 2670,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX33_急促脚步",
+      "start": 2673,
+      "end": 2677,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX34_球茎掠过",
+      "start": 1829,
+      "end": 1834,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX35_球茎掠过",
+      "start": 1843,
+      "end": 1848,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX36_球茎掠过",
+      "start": 1859,
+      "end": 1864,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX37_球茎掠过",
+      "start": 1870,
+      "end": 1875,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX38_球茎掠过",
+      "start": 2011,
+      "end": 2016,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX39_球茎掠过",
+      "start": 2026,
+      "end": 2031,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX40_球茎掠过",
+      "start": 2041,
+      "end": 2046,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX41_球茎掠过",
+      "start": 2131,
+      "end": 2136,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX42_球茎掠过",
+      "start": 2565,
+      "end": 2570,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX43_球茎掠过",
+      "start": 2580,
+      "end": 2585,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX44_球茎掠过",
+      "start": 2676,
+      "end": 2681,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX45_球茎掠过",
+      "start": 2687,
+      "end": 2692,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX46_身体命中节奏",
+      "start": 2016,
+      "end": 2021,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX47_身体命中节奏",
+      "start": 2031,
+      "end": 2036,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX48_身体命中节奏",
+      "start": 2046,
+      "end": 2051,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX49_紫珞焦急拟声占位",
+      "start": 1872,
+      "end": 1882,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX50_紫珞焦急拟声占位",
+      "start": 2582,
+      "end": 2592,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX51_短闪变身",
+      "start": 2122,
+      "end": 2130,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    },
+    {
+      "name": "FX52_拥抱接触",
+      "start": 2718,
+      "end": 2726,
+      "packed": true,
+      "wave_parsed": true,
+      "relative": true,
+      "external_exists": true,
+      "mute": false,
+      "inside": true
+    }
+  ],
+  "furniture": {
+    "desk": 20,
+    "chair": 20
+  },
+  "packed_images": [
+    {
+      "name": "PHOTO_01_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "PHOTO_02_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "PHOTO_03_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "PHOTO_04_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "PHOTO_05_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "PHOTO_06_REFERENCE",
+      "packed": true
+    },
+    {
+      "name": "S02_POSTFIGHT_REFERENCE",
+      "packed": true
+    }
+  ],
+  "space": {
+    "constraint_violations": [],
+    "rear_door_max_matrix_delta": 0,
+    "fairy_root_hover": {
+      "水仙花精灵": [
+        0.20999999344348907,
+        0.28999999165534973
+      ],
+      "风铃草精灵": [
+        0.20999999344348907,
+        0.28999999165534973
+      ]
+    },
+    "visible_door_crossings": [
+      {
+        "frame": 902,
+        "actor": "严诺一",
+        "x": 1.4199999570846558,
+        "direction": "enter"
+      },
+      {
+        "frame": 903,
+        "actor": "粉桃",
+        "x": 1.4200000762939453,
+        "direction": "enter"
+      },
+      {
+        "frame": 905,
+        "actor": "紫珞",
+        "x": 1.4199999570846558,
+        "direction": "enter"
+      },
+      {
+        "frame": 926,
+        "actor": "欧阳雪",
+        "x": 1.4199999570846558,
+        "direction": "enter"
+      },
+      {
+        "frame": 929,
+        "actor": "冰果",
+        "x": 1.4199999570846558,
+        "direction": "enter"
+      },
+      {
+        "frame": 1400,
+        "actor": "冰果",
+        "x": 1.4199999570846558,
+        "direction": "exit"
+      },
+      {
+        "frame": 1408,
+        "actor": "欧阳雪",
+        "x": 1.4430768489837646,
+        "direction": "exit"
+      }
+    ]
+  },
+  "framing_candidates": [],
+  "projectile_conservative_candidates": [],
+  "charge_mesh_overlaps": [],
+  "nuo_peak_speed_m_s": 2.571441622683919,
+  "charge_speed_m_s": [
+    [
+      2662,
+      0.0
+    ],
+    [
+      2663,
+      0.0
+    ],
+    [
+      2664,
+      0.0
+    ],
+    [
+      2665,
+      0.0
+    ],
+    [
+      2666,
+      0.0
+    ],
+    [
+      2667,
+      0.0
+    ],
+    [
+      2668,
+      0.0
+    ],
+    [
+      2669,
+      0.0
+    ],
+    [
+      2670,
+      0.0
+    ],
+    [
+      2671,
+      0.0
+    ],
+    [
+      2672,
+      0.0
+    ],
+    [
+      2673,
+      0.0
+    ],
+    [
+      2674,
+      1.6322325082496953
+    ],
+    [
+      2675,
+      1.6399743969956968
+    ],
+    [
+      2676,
+      1.6476510960808968
+    ],
+    [
+      2677,
+      1.6552308608799358
+    ],
+    [
+      2678,
+      1.6626406693461195
+    ],
+    [
+      2679,
+      1.66982895442033
+    ],
+    [
+      2680,
+      1.6767461772997125
+    ],
+    [
+      2681,
+      1.6833400712216746
+    ],
+    [
+      2682,
+      1.6895911452523982
+    ],
+    [
+      2683,
+      1.6954321006038966
+    ],
+    [
+      2684,
+      1.7008521023642524
+    ],
+    [
+      2685,
+      1.7058181336669453
+    ],
+    [
+      2686,
+      1.7102770249060981
+    ],
+    [
+      2687,
+      1.693436195188598
+    ],
+    [
+      2688,
+      1.6969794415109265
+    ],
+    [
+      2689,
+      1.6999864751263765
+    ],
+    [
+      2690,
+      1.70240527002901
+    ],
+    [
+      2691,
+      1.7042188543926655
+    ],
+    [
+      2692,
+      1.7054464984443491
+    ],
+    [
+      2693,
+      1.706059910592096
+    ],
+    [
+      2694,
+      1.7060485516565012
+    ],
+    [
+      2695,
+      1.7054464984443491
+    ],
+    [
+      2696,
+      1.7042266450025645
+    ],
+    [
+      2697,
+      1.7024010554520683
+    ],
+    [
+      2698,
+      1.475168705643106
+    ],
+    [
+      2699,
+      1.473145208968682
+    ],
+    [
+      2700,
+      1.4707507471528167
+    ],
+    [
+      2701,
+      1.468004037251235
+    ],
+    [
+      2702,
+      1.4649472009368616
+    ],
+    [
+      2703,
+      1.4616085260691625
+    ],
+    [
+      2704,
+      1.4580095090556
+    ],
+    [
+      2705,
+      1.4541961851774263
+    ],
+    [
+      2706,
+      1.4502054618711484
+    ],
+    [
+      2707,
+      1.4461023659658108
+    ],
+    [
+      2708,
+      1.4419129225465164
+    ],
+    [
+      2709,
+      1.437706234121796
+    ],
+    [
+      2710,
+      1.4335455197736777
+    ],
+    [
+      2711,
+      1.4294998913539252
+    ],
+    [
+      2712,
+      1.425627301670827
+    ],
+    [
+      2713,
+      1.4220130559949635
+    ],
+    [
+      2714,
+      0.0
+    ],
+    [
+      2715,
+      0.0
+    ],
+    [
+      2716,
+      0.0
+    ],
+    [
+      2717,
+      0.0
+    ],
+    [
+      2718,
+      0.0
+    ],
+    [
+      2719,
+      0.0
+    ],
+    [
+      2720,
+      0.0
+    ],
+    [
+      2721,
+      0.0
+    ],
+    [
+      2722,
+      0.0
+    ],
+    [
+      2723,
+      0.0
+    ],
+    [
+      2724,
+      0.0
+    ],
+    [
+      2725,
+      0.0
+    ],
+    [
+      2726,
+      0.0
+    ],
+    [
+      2727,
+      0.0
+    ],
+    [
+      2728,
+      0.0
+    ],
+    [
+      2729,
+      0.0
+    ],
+    [
+      2730,
+      0.0
+    ],
+    [
+      2731,
+      0.0
+    ],
+    [
+      2732,
+      0.0
+    ],
+    [
+      2733,
+      0.0
+    ],
+    [
+      2734,
+      0.0
+    ]
+  ],
+  "findings": [],
+  "notes": [
+    "射线/碰撞与构图阈值是技术证据，非剧情合格证明。",
+    "球茎检查以椭球膨胀作保守筛查，候选需判别误报；严诺一的三处命中及两处擦过是剧本有意事件。",
+    "正常速度播放材料另行生成；本脚本不声称人类已完整观看。"
+  ]
+}

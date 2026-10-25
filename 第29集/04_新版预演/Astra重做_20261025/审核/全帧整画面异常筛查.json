@@ -1,0 +1,530 @@
+[
+  {
+    "frame": 1993,
+    "seconds": 83.0,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1994,
+    "seconds": 83.04166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1995,
+    "seconds": 83.08333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1996,
+    "seconds": 83.125,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1997,
+    "seconds": 83.16666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1998,
+    "seconds": 83.20833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 1999,
+    "seconds": 83.25,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2000,
+    "seconds": 83.29166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2001,
+    "seconds": 83.33333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2002,
+    "seconds": 83.375,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2003,
+    "seconds": 83.41666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2004,
+    "seconds": 83.45833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2005,
+    "seconds": 83.5,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2006,
+    "seconds": 83.54166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2007,
+    "seconds": 83.58333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2008,
+    "seconds": 83.625,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2009,
+    "seconds": 83.66666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2010,
+    "seconds": 83.70833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2011,
+    "seconds": 83.75,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2012,
+    "seconds": 83.79166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2013,
+    "seconds": 83.83333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2014,
+    "seconds": 83.875,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2015,
+    "seconds": 83.91666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2016,
+    "seconds": 83.95833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2017,
+    "seconds": 84.0,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2018,
+    "seconds": 84.04166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2019,
+    "seconds": 84.08333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2020,
+    "seconds": 84.125,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2021,
+    "seconds": 84.16666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2022,
+    "seconds": 84.20833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2023,
+    "seconds": 84.25,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2024,
+    "seconds": 84.29166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2025,
+    "seconds": 84.33333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2026,
+    "seconds": 84.375,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2027,
+    "seconds": 84.41666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2028,
+    "seconds": 84.45833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2029,
+    "seconds": 84.5,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2030,
+    "seconds": 84.54166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2031,
+    "seconds": 84.58333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2032,
+    "seconds": 84.625,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2033,
+    "seconds": 84.66666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2034,
+    "seconds": 84.70833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2035,
+    "seconds": 84.75,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2036,
+    "seconds": 84.79166666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2037,
+    "seconds": 84.83333333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2038,
+    "seconds": 84.875,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2039,
+    "seconds": 84.91666666666667,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  },
+  {
+    "frame": 2040,
+    "seconds": 84.95833333333333,
+    "channel_std_max": 0.0,
+    "mean_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expected_blackout": true
+  }
+]

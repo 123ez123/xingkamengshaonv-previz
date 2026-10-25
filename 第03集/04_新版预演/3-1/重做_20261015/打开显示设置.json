@@ -1,0 +1,8 @@
+{
+  "frame": 1,
+  "view": "RENDERED camera",
+  "camera_zoom": 8,
+  "overlays": false,
+  "change_scope": "仅保存打开时的摄影机大画面和真实景深显示；不改动作、镜头关键帧、声音",
+  "reopened": true
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "frame": 553,
+    "rate": 0,
+    "text": "水仙花精灵，发动技能……",
+    "file": "临时对白_新版/01_桃子.wav",
+    "role": "桃子",
+    "id": "01",
+    "voice": "Microsoft Yaoyao"
+  },
+  {
+    "frame": 673,
+    "rate": 0,
+    "text": "桃子，花语力量不能拿来报复。",
+    "file": "临时对白_新版/02_水仙花精灵.wav",
+    "role": "水仙花精灵",
+    "id": "02",
+    "voice": "Microsoft Huihui"
+  },
+  {
+    "frame": 793,
+    "rate": 0,
+    "text": "听我的命令！",
+    "file": "临时对白_新版/03_桃子.wav",
+    "role": "桃子",
+    "id": "03",
+    "voice": "Microsoft Yaoyao"
+  },
+  {
+    "frame": 859,
+    "rate": 0,
+    "text": "……是。",
+    "file": "临时对白_新版/04_水仙花精灵.wav",
+    "role": "水仙花精灵",
+    "id": "04",
+    "voice": "Microsoft Huihui"
+  },
+  {
+    "frame": 1081,
+    "rate": 0,
+    "text": "你、你是什么东西？",
+    "file": "临时对白_新版/05_男生A.wav",
+    "role": "男生A",
+    "id": "05",
+    "voice": "Microsoft Kangkang"
+  },
+  {
+    "frame": 1153,
+    "rate": 0,
+    "text": "我不是东西！",
+    "file": "临时对白_新版/06_桃子.wav",
+    "role": "桃子",
+    "id": "06",
+    "voice": "Microsoft Yaoyao"
+  },
+  {
+    "frame": 1201,
+    "rate": 0,
+    "text": "这是个狠人，连自己都骂。",
+    "file": "临时对白_新版/07_男生B.wav",
+    "role": "男生B",
+    "id": "07",
+    "voice": "Microsoft Kangkang"
+  },
+  {
+    "frame": 1321,
+    "rate": 0,
+    "text": "快跑。",
+    "file": "临时对白_新版/08_男生C.wav",
+    "role": "男生C",
+    "id": "08",
+    "voice": "Microsoft Kangkang"
+  }
+]

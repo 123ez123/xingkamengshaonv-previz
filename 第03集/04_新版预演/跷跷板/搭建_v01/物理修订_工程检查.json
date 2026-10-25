@@ -1,0 +1,12 @@
+{
+  "max_angle_error": 0.0023411325709291916,
+  "max_pose_error": 0,
+  "min_bank_gap": 0.1997203826904297,
+  "frames": 745,
+  "camera_count": 0,
+  "convoy_window_seconds": [
+    6.0,
+    15.708333333333332
+  ],
+  "convoy_empty_frames": 0
+}

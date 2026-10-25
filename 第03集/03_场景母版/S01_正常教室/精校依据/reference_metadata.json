@@ -1,0 +1,48 @@
+[
+  {
+    "file": "photo_01.png",
+    "pixels": [
+      4900,
+      3268
+    ],
+    "exif": {},
+    "metadata_keys": [
+      "icc_profile",
+      "dpi"
+    ]
+  },
+  {
+    "file": "photo_02.png",
+    "pixels": [
+      4900,
+      3268
+    ],
+    "exif": {},
+    "metadata_keys": [
+      "dpi"
+    ]
+  },
+  {
+    "file": "photo_03.png",
+    "pixels": [
+      4900,
+      3268
+    ],
+    "exif": {},
+    "metadata_keys": [
+      "dpi"
+    ]
+  },
+  {
+    "file": "photo_04.png",
+    "pixels": [
+      4900,
+      3268
+    ],
+    "exif": {},
+    "metadata_keys": [
+      "icc_profile",
+      "dpi"
+    ]
+  }
+]

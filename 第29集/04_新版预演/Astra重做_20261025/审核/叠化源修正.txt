@@ -1,0 +1,19 @@
+00:03.235  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v10.blend"
+00:16.860  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003961.jpg'
+00:17.781  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003962.jpg'
+00:18.766  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003963.jpg'
+00:19.641  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003964.jpg'
+00:20.469  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003965.jpg'
+00:21.297  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003966.jpg'
+00:22.125  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003967.jpg'
+00:23.141  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003968.jpg'
+00:24.203  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003969.jpg'
+00:25.078  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003970.jpg'
+00:25.875  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003971.jpg'
+00:26.719  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\叠化舞台续拍_已核\003972.jpg'
+BlenderMCP addon registered
+DISSOLVE_HANDLE_DONE
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

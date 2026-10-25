@@ -1,0 +1,25 @@
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:14: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  S.world=bpy.data.worlds.new('夜色_有层次');S.world.use_nodes=True
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+BAKE 0 / 1451
+BAKE 200 / 1451
+BAKE 400 / 1451
+BAKE 600 / 1451
+BAKE 800 / 1451
+BAKE 1000 / 1451
+BAKE 1200 / 1451
+BAKE 1400 / 1451
+MASTER BAKED 1451
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\build_previz.py:424: DeprecationWarning: 'SoundStrip.frame_final_end' is expected to be removed in Blender 6.0
+  music.frame_final_end=S.frame_end
+Info: Saved as "第29集_Astra调度_v01.blend"
+Info: Saved as "第29集_Astra预演_v01.blend"
+Info: Total files 230 | Changed 85 | Failed 0
+Info: Saved as "第29集_Astra预演_v01.blend"
+SAVED V01 85 shots 308 seconds
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

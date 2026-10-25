@@ -1,0 +1,1198 @@
+{
+  "segment": 11,
+  "global_frame_range": [
+    5866,
+    6543
+  ],
+  "duration_seconds": 28.25,
+  "fps": 24,
+  "dialogue": [
+    {
+      "local_start_seconds": 3.2916666666666665,
+      "local_end_seconds": 7.5,
+      "global_start_frame": 5945,
+      "global_end_frame_exclusive": 6046,
+      "speaker": "苍冥夜",
+      "text": "可恶的星卡师！竟然截断我能量。"
+    },
+    {
+      "local_start_seconds": 12.958333333333334,
+      "local_end_seconds": 17.041666666666668,
+      "global_start_frame": 6177,
+      "global_end_frame_exclusive": 6275,
+      "speaker": "君子兰精灵",
+      "text": "我即使消散也不会让你越过去伤害桃子！"
+    },
+    {
+      "local_start_seconds": 17.958333333333332,
+      "local_end_seconds": 19.333333333333332,
+      "global_start_frame": 6297,
+      "global_end_frame_exclusive": 6330,
+      "speaker": "冰箭精灵",
+      "text": "我也是。"
+    },
+    {
+      "local_start_seconds": 22.041666666666668,
+      "local_end_seconds": 24.166666666666668,
+      "global_start_frame": 6395,
+      "global_end_frame_exclusive": 6446,
+      "speaker": "欧阳雪",
+      "text": "它的能量在衰退！"
+    },
+    {
+      "local_start_seconds": 25.041666666666668,
+      "local_end_seconds": 27.875,
+      "global_start_frame": 6467,
+      "global_end_frame_exclusive": 6535,
+      "speaker": "桃子",
+      "text": "继续唱！不要停！"
+    }
+  ],
+  "shots": [
+    {
+      "shot": 76,
+      "local_start_seconds": 0.0,
+      "local_end_seconds": 3.0,
+      "title": "天台云团翻涌失去供给",
+      "view": "苍冥夜",
+      "camera": "CAM_076_天台云团翻涌失去供给",
+      "lens_mm": 28,
+      "motive": "承接前一刺激，天台云团翻涌失去供给；按原剧情提供必要信息"
+    },
+    {
+      "shot": 77,
+      "local_start_seconds": 3.0,
+      "local_end_seconds": 7.916666666666667,
+      "title": "苍冥夜发现能量被截断",
+      "view": "苍冥夜",
+      "camera": "CAM_077_苍冥夜发现能量被截断",
+      "lens_mm": 55,
+      "motive": "承接前一刺激，苍冥夜发现能量被截断；按原剧情提供必要信息"
+    },
+    {
+      "shot": 78,
+      "local_start_seconds": 7.916666666666667,
+      "local_end_seconds": 9.166666666666666,
+      "title": "黑团高速俯冲",
+      "view": "桃子",
+      "camera": "CAM_078_黑团高速俯冲",
+      "lens_mm": 24,
+      "motive": "随俯冲逼近地面防线，保持运动方向"
+    },
+    {
+      "shot": 79,
+      "local_start_seconds": 9.166666666666666,
+      "local_end_seconds": 10.666666666666666,
+      "title": "六精灵截住冲击",
+      "view": "君子兰精灵",
+      "camera": "CAM_079_六精灵截住冲击",
+      "lens_mm": 32,
+      "motive": "守护者受冲击后退，后方舞台成为风险"
+    },
+    {
+      "shot": 80,
+      "local_start_seconds": 10.666666666666666,
+      "local_end_seconds": 12.666666666666666,
+      "title": "桃子被迫继续表演",
+      "view": "桃子",
+      "camera": "CAM_080_桃子被迫继续表演",
+      "lens_mm": 60,
+      "motive": "桃子视线被受伤同伴拉走，动作短暂收紧"
+    },
+    {
+      "shot": 81,
+      "local_start_seconds": 12.666666666666666,
+      "local_end_seconds": 16.125,
+      "title": "君子兰举剑立誓",
+      "view": "君子兰精灵",
+      "camera": "CAM_081_君子兰举剑立誓",
+      "lens_mm": 60,
+      "motive": "承压中重新举剑，誓言是行动后的选择"
+    },
+    {
+      "shot": 82,
+      "local_start_seconds": 16.125,
+      "local_end_seconds": 17.666666666666668,
+      "title": "桃子听见守护者誓言",
+      "view": "桃子",
+      "camera": "CAM_082_桃子听见守护者誓言",
+      "lens_mm": 65,
+      "motive": "誓言后半句落在被保护的人身上"
+    },
+    {
+      "shot": 83,
+      "local_start_seconds": 17.666666666666668,
+      "local_end_seconds": 19.75,
+      "title": "冰箭精灵拉弓回应",
+      "view": "冰箭精灵",
+      "camera": "CAM_083_冰箭精灵拉弓回应",
+      "lens_mm": 55,
+      "motive": "冰箭看向君子兰后再次拉弓"
+    },
+    {
+      "shot": 84,
+      "local_start_seconds": 19.75,
+      "local_end_seconds": 21.75,
+      "title": "幽冥横起中式黑缨枪",
+      "view": "幽冥精灵",
+      "camera": "CAM_084_幽冥横起中式黑缨枪",
+      "lens_mm": 42.0,
+      "motive": "枪尖进入抵抗方向，保留中式黑缨枪轮廓"
+    },
+    {
+      "shot": 85,
+      "local_start_seconds": 21.75,
+      "local_end_seconds": 24.75,
+      "title": "雪发现敌人衰退",
+      "view": "欧阳雪",
+      "camera": "CAM_085_雪发现敌人衰退",
+      "lens_mm": 60,
+      "motive": "雪从防线读出衰退，把判断传给桃子"
+    },
+    {
+      "shot": 86,
+      "local_start_seconds": 24.75,
+      "local_end_seconds": 28.25,
+      "title": "桃子坚持不要停",
+      "view": "桃子",
+      "camera": "CAM_086_桃子坚持不要停",
+      "lens_mm": 65,
+      "motive": "桃子转回歌唱方向，主动维持而非机械循环"
+    }
+  ],
+  "coordinates_note": "Blender世界坐标，米；不是画面左右。face_forward_xyz为头部局部-Y转换到世界的朝向。投影只说明头部中心位置，不等于无遮挡证明。",
+  "start": {
+    "frame": 5866,
+    "shot": 76,
+    "source_shot": 64,
+    "camera": "CAM_076_天台云团翻涌失去供给",
+    "camera_xyz": [
+      7.0,
+      9.0,
+      10.0
+    ],
+    "actors": {
+      "桃子": {
+        "root_xyz_m": [
+          1.5513,
+          -1.0483,
+          0.0
+        ],
+        "face_forward_xyz": [
+          -0.0999,
+          -0.9945,
+          0.0301
+        ],
+        "head_screen_xy": [
+          2.4111,
+          3.354
+        ],
+        "head_in_frame": false
+      },
+      "欧阳雪": {
+        "root_xyz_m": [
+          -2.026,
+          -0.1744,
+          0.0
+        ],
+        "face_forward_xyz": [
+          -0.063,
+          -0.9977,
+          0.0256
+        ],
+        "head_screen_xy": [
+          7.6374,
+          9.1633
+        ],
+        "head_in_frame": false
+      },
+      "严诺一": {
+        "root_xyz_m": [
+          -0.7215,
+          -0.1744,
+          0.0
+        ],
+        "face_forward_xyz": [
+          -0.1155,
+          -0.9929,
+          0.03
+        ],
+        "head_screen_xy": [
+          4.6601,
+          6.0121
+        ],
+        "head_in_frame": false
+      },
+      "炮仗花精灵": {
+        "root_xyz_m": [
+          -4.25,
+          3.2,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -3.2424,
+          -3.9589
+        ],
+        "head_in_frame": false
+      },
+      "君子兰精灵": {
+        "root_xyz_m": [
+          -2.9,
+          4.1,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -2.9118,
+          -4.1749
+        ],
+        "head_in_frame": false
+      },
+      "冰箭精灵": {
+        "root_xyz_m": [
+          -1.25,
+          4.9,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -2.8667,
+          -5.0372
+        ],
+        "head_in_frame": false
+      },
+      "冰麒麟": {
+        "root_xyz_m": [
+          1.28,
+          4.6,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -18.4161,
+          -38.6829
+        ],
+        "head_in_frame": false
+      },
+      "幽冥精灵": {
+        "root_xyz_m": [
+          2.9,
+          3.9,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          4.463,
+          9.856
+        ],
+        "head_in_frame": false
+      },
+      "玄舞精灵": {
+        "root_xyz_m": [
+          4.25,
+          3.0,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          2.1331,
+          4.7168
+        ],
+        "head_in_frame": false
+      },
+      "AI精灵": {
+        "root_xyz_m": [
+          -1.8,
+          -3.3,
+          0.3
+        ],
+        "face_forward_xyz": [
+          0.8297,
+          0.5581,
+          0.0
+        ],
+        "head_screen_xy": [
+          3.2868,
+          3.419
+        ],
+        "head_in_frame": false
+      },
+      "热搜精灵": {
+        "root_xyz_m": [
+          3.6,
+          -2.4,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.8896,
+          0.4567,
+          0.0
+        ],
+        "head_screen_xy": [
+          1.6325,
+          2.2927
+        ],
+        "head_in_frame": false
+      },
+      "信号精灵": {
+        "root_xyz_m": [
+          4.0,
+          -1.3,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.9831,
+          0.1833,
+          -0.0
+        ],
+        "head_screen_xy": [
+          1.6216,
+          2.4735
+        ],
+        "head_in_frame": false
+      },
+      "粉桃": {
+        "root_xyz_m": [
+          1.1984,
+          -0.9008,
+          1.3992
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          2.5719,
+          3.4684
+        ],
+        "head_in_frame": false
+      },
+      "冰果": {
+        "root_xyz_m": [
+          -2.3671,
+          -0.0666,
+          1.3952
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          9.2072,
+          10.6612
+        ],
+        "head_in_frame": false
+      },
+      "紫珞": {
+        "root_xyz_m": [
+          -1.0528,
+          -0.0165,
+          1.3841
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          5.3085,
+          6.6399
+        ],
+        "head_in_frame": false
+      }
+    },
+    "props": {
+      "桃子_右手话筒": {
+        "xyz_m": [
+          1.6931,
+          -1.2994,
+          1.1503
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "君子兰_剑柄": {
+        "xyz_m": [
+          -3.0563,
+          4.5793,
+          1.2393
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "冰箭_弓": {
+        "xyz_m": [
+          -1.094,
+          5.3693,
+          1.2386
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "幽冥_中式黑缨枪": {
+        "xyz_m": [
+          2.7448,
+          4.3394,
+          1.2364
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "AI精灵_手机握持": {
+        "xyz_m": [
+          -1.513,
+          -2.8329,
+          1.3431
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "热搜精灵_手机握持": {
+        "xyz_m": [
+          3.0524,
+          -2.3745,
+          1.3431
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "信号_设备握持": {
+        "xyz_m": [
+          3.4866,
+          -1.425,
+          1.357
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "苍冥夜_云团根": {
+        "xyz_m": [
+          0.0,
+          18.0,
+          9.5
+        ],
+        "world_scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "被踢翻的垃圾桶": {
+        "xyz_m": [
+          84.0,
+          1.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "被推倒的单车": {
+        "xyz_m": [
+          75.0,
+          -2.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人01_整体移动": {
+        "xyz_m": [
+          78.0,
+          -1.0,
+          -0.23
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人02_整体移动": {
+        "xyz_m": [
+          78.16,
+          -0.2,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人03_整体移动": {
+        "xyz_m": [
+          82.0,
+          -0.5,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人04_整体移动": {
+        "xyz_m": [
+          84.0,
+          2.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人05_整体移动": {
+        "xyz_m": [
+          76.0,
+          3.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人06_整体移动": {
+        "xyz_m": [
+          80.0,
+          3.6,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人07_整体移动": {
+        "xyz_m": [
+          83.0,
+          -3.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人08_整体移动": {
+        "xyz_m": [
+          77.0,
+          -4.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "超市路人_整体移动": {
+        "xyz_m": [
+          105.0,
+          0.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "天桥路人_整体移动": {
+        "xyz_m": [
+          119.0,
+          0.0,
+          3.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "active_collection_prefixes": [
+      "01",
+      "02",
+      "03",
+      "07"
+    ]
+  },
+  "end": {
+    "frame": 6543,
+    "shot": 86,
+    "source_shot": 73,
+    "camera": "CAM_086_桃子坚持不要停",
+    "camera_xyz": [
+      2.5054,
+      -3.5412,
+      1.2969
+    ],
+    "actors": {
+      "桃子": {
+        "root_xyz_m": [
+          1.9552,
+          -1.1541,
+          0.0
+        ],
+        "face_forward_xyz": [
+          0.0807,
+          -0.9965,
+          0.0207
+        ],
+        "head_screen_xy": [
+          0.5,
+          0.6298
+        ],
+        "head_in_frame": true
+      },
+      "欧阳雪": {
+        "root_xyz_m": [
+          -2.43,
+          -0.3371,
+          0.0
+        ],
+        "face_forward_xyz": [
+          0.042,
+          -0.9988,
+          0.0252
+        ],
+        "head_screen_xy": [
+          -1.1828,
+          0.6193
+        ],
+        "head_in_frame": false
+      },
+      "严诺一": {
+        "root_xyz_m": [
+          -0.3175,
+          -0.3371,
+          0.0
+        ],
+        "face_forward_xyz": [
+          0.1029,
+          -0.9945,
+          0.0184
+        ],
+        "head_screen_xy": [
+          -0.4498,
+          0.6208
+        ],
+        "head_in_frame": false
+      },
+      "炮仗花精灵": {
+        "root_xyz_m": [
+          -4.1424,
+          2.5877,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -0.6876,
+          0.7271
+        ],
+        "head_in_frame": false
+      },
+      "君子兰精灵": {
+        "root_xyz_m": [
+          -2.7441,
+          3.338,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          -0.2793,
+          0.721
+        ],
+        "head_in_frame": false
+      },
+      "冰箭精灵": {
+        "root_xyz_m": [
+          -1.7845,
+          4.157,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          0.0123,
+          0.7133
+        ],
+        "head_in_frame": true
+      },
+      "冰麒麟": {
+        "root_xyz_m": [
+          1.7663,
+          3.9203,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          0.7664,
+          0.7294
+        ],
+        "head_in_frame": true
+      },
+      "幽冥精灵": {
+        "root_xyz_m": [
+          2.8819,
+          3.2372,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          1.0605,
+          0.7475
+        ],
+        "head_in_frame": false
+      },
+      "玄舞精灵": {
+        "root_xyz_m": [
+          4.1758,
+          2.1933,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "head_screen_xy": [
+          1.5565,
+          0.7845
+        ],
+        "head_in_frame": false
+      },
+      "AI精灵": {
+        "root_xyz_m": [
+          -1.8,
+          -3.3,
+          0.3
+        ],
+        "face_forward_xyz": [
+          0.8682,
+          0.4962,
+          0.0
+        ],
+        "head_screen_xy": [
+          -5.3632,
+          1.3372
+        ],
+        "head_in_frame": false
+      },
+      "热搜精灵": {
+        "root_xyz_m": [
+          3.6,
+          -2.4,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.8847,
+          0.4661,
+          0.0
+        ],
+        "head_screen_xy": [
+          3.4056,
+          1.7219
+        ],
+        "head_in_frame": false
+      },
+      "信号精灵": {
+        "root_xyz_m": [
+          4.0,
+          -1.3,
+          0.3
+        ],
+        "face_forward_xyz": [
+          -0.989,
+          0.1482,
+          -0.0
+        ],
+        "head_screen_xy": [
+          2.498,
+          1.1201
+        ],
+        "head_in_frame": false
+      },
+      "粉桃": {
+        "root_xyz_m": [
+          1.5912,
+          -1.1274,
+          1.3742
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          0.2827,
+          0.8661
+        ],
+        "head_in_frame": true
+      },
+      "冰果": {
+        "root_xyz_m": [
+          -2.7722,
+          -0.2668,
+          1.374
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          -1.2643,
+          0.7539
+        ],
+        "head_in_frame": false
+      },
+      "紫珞": {
+        "root_xyz_m": [
+          -0.6774,
+          -0.3333,
+          1.3724
+        ],
+        "face_forward_xyz": [
+          0.0,
+          -0.9993,
+          -0.0372
+        ],
+        "head_screen_xy": [
+          -0.5826,
+          0.7748
+        ],
+        "head_in_frame": false
+      }
+    },
+    "props": {
+      "桃子_右手话筒": {
+        "xyz_m": [
+          2.1742,
+          -1.343,
+          1.141
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "君子兰_剑柄": {
+        "xyz_m": [
+          -2.9005,
+          3.8172,
+          1.2393
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "冰箭_弓": {
+        "xyz_m": [
+          -1.6285,
+          4.6263,
+          1.2386
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "幽冥_中式黑缨枪": {
+        "xyz_m": [
+          2.7266,
+          3.6766,
+          1.2364
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "AI精灵_手机握持": {
+        "xyz_m": [
+          -1.4798,
+          -2.855,
+          1.3431
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "热搜精灵_手机握持": {
+        "xyz_m": [
+          3.0527,
+          -2.3687,
+          1.3431
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "信号_设备握持": {
+        "xyz_m": [
+          3.4914,
+          -1.4432,
+          1.357
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "苍冥夜_云团根": {
+        "xyz_m": [
+          0.0,
+          6.7,
+          2.6
+        ],
+        "world_scale": [
+          1.0524,
+          0.9024,
+          0.9524
+        ]
+      },
+      "被踢翻的垃圾桶": {
+        "xyz_m": [
+          84.0,
+          1.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "被推倒的单车": {
+        "xyz_m": [
+          75.0,
+          -2.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人01_整体移动": {
+        "xyz_m": [
+          78.0,
+          -1.0,
+          -0.23
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人02_整体移动": {
+        "xyz_m": [
+          78.16,
+          -0.2,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人03_整体移动": {
+        "xyz_m": [
+          82.0,
+          -0.5,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人04_整体移动": {
+        "xyz_m": [
+          84.0,
+          2.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人05_整体移动": {
+        "xyz_m": [
+          76.0,
+          3.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人06_整体移动": {
+        "xyz_m": [
+          80.0,
+          3.6,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人07_整体移动": {
+        "xyz_m": [
+          83.0,
+          -3.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "路人08_整体移动": {
+        "xyz_m": [
+          77.0,
+          -4.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "超市路人_整体移动": {
+        "xyz_m": [
+          105.0,
+          0.0,
+          0.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "天桥路人_整体移动": {
+        "xyz_m": [
+          119.0,
+          0.0,
+          3.0
+        ],
+        "world_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "active_collection_prefixes": [
+      "01",
+      "02",
+      "03",
+      "07"
+    ]
+  },
+  "continuity": "无重复帧；上一段尾帧仅作连戏参考。场景切换时不把操场角色坐标套到路人/城市场景。手机、剑、弓、枪、录音机持物位置见props。",
+  "cast_inventory_method": "段内起中末头中心投影候选加说话/主观角色；包含背景群像备用，不宣称逐像素可见性。正式图只复制当前段候选身份；屏幕匿名舞者用三主角服饰风格。"
+}

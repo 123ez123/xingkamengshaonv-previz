@@ -1,0 +1,1511 @@
+{
+  "file": "D:\\KIMI\\星卡梦少女真人剧\\第29集\\04_新版预演\\Astra重做_20261025\\第29集_Astra预演_v04.blend",
+  "note": "仅技术投影和射线筛查，不能替代实际构图或导演判断",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frames": [
+    1,
+    7392
+  ],
+  "libraries": [],
+  "images": [],
+  "sounds": [
+    {
+      "name": "D08.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D08.wav"
+    },
+    {
+      "name": "D10.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D10.wav"
+    },
+    {
+      "name": "D14.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D14.wav"
+    },
+    {
+      "name": "D15.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D15.wav"
+    },
+    {
+      "name": "D17.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D17.wav"
+    },
+    {
+      "name": "D18.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D18.wav"
+    },
+    {
+      "name": "D19.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D19.wav"
+    },
+    {
+      "name": "D21.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D21.wav"
+    },
+    {
+      "name": "D22.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D22.wav"
+    },
+    {
+      "name": "D23.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D23.wav"
+    },
+    {
+      "name": "D30.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D30.wav"
+    },
+    {
+      "name": "D32.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D32.wav"
+    },
+    {
+      "name": "D33.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D33.wav"
+    },
+    {
+      "name": "D35.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D35.wav"
+    },
+    {
+      "name": "D36.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D36.wav"
+    },
+    {
+      "name": "D37.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D37.wav"
+    },
+    {
+      "name": "D39.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D39.wav"
+    },
+    {
+      "name": "D40.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D40.wav"
+    },
+    {
+      "name": "D56.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D56.wav"
+    },
+    {
+      "name": "D65.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D65.wav"
+    },
+    {
+      "name": "D69.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D69.wav"
+    },
+    {
+      "name": "D70.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D70.wav"
+    },
+    {
+      "name": "D72.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D72.wav"
+    },
+    {
+      "name": "D73.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D73.wav"
+    },
+    {
+      "name": "临时120BPM节拍_无歌词.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时120BPM节拍_无歌词.wav"
+    },
+    {
+      "name": "临时冲击.wav",
+      "packed": true,
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav"
+    }
+  ],
+  "face_samples": [
+    {
+      "镜号": "001",
+      "frame": 1,
+      "name": "桃子",
+      "face_front_dot": -0.853,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "001",
+      "frame": 30,
+      "name": "桃子",
+      "face_front_dot": -0.853,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "001",
+      "frame": 60,
+      "name": "桃子",
+      "face_front_dot": -0.846,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "003",
+      "frame": 109,
+      "name": "桃子",
+      "face_front_dot": 0.966,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "003",
+      "frame": 120,
+      "name": "桃子",
+      "face_front_dot": 0.969,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "003",
+      "frame": 132,
+      "name": "桃子",
+      "face_front_dot": 0.973,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "005",
+      "frame": 169,
+      "name": "严诺一",
+      "face_front_dot": 1.0,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "005",
+      "frame": 228,
+      "name": "严诺一",
+      "face_front_dot": 0.913,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "005",
+      "frame": 288,
+      "name": "严诺一",
+      "face_front_dot": 0.863,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "006",
+      "frame": 289,
+      "name": "路人01",
+      "face_front_dot": 0.75,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "006",
+      "frame": 336,
+      "name": "路人01",
+      "face_front_dot": 0.745,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "006",
+      "frame": 384,
+      "name": "路人01",
+      "face_front_dot": 0.737,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "007",
+      "frame": 385,
+      "name": "欧阳雪",
+      "face_front_dot": 0.996,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "007",
+      "frame": 444,
+      "name": "欧阳雪",
+      "face_front_dot": 0.993,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "007",
+      "frame": 504,
+      "name": "欧阳雪",
+      "face_front_dot": 0.987,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "008",
+      "frame": 505,
+      "name": "桃子",
+      "face_front_dot": 0.968,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "008",
+      "frame": 540,
+      "name": "桃子",
+      "face_front_dot": 0.931,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "008",
+      "frame": 576,
+      "name": "桃子",
+      "face_front_dot": 0.932,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "012",
+      "frame": 745,
+      "name": "欧阳雪",
+      "face_front_dot": 0.989,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "012",
+      "frame": 816,
+      "name": "欧阳雪",
+      "face_front_dot": 0.986,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "012",
+      "frame": 888,
+      "name": "欧阳雪",
+      "face_front_dot": 0.98,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "013",
+      "frame": 889,
+      "name": "桃子",
+      "face_front_dot": 0.987,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "013",
+      "frame": 936,
+      "name": "桃子",
+      "face_front_dot": 0.986,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "013",
+      "frame": 984,
+      "name": "桃子",
+      "face_front_dot": 0.985,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "015",
+      "frame": 1105,
+      "name": "桃子",
+      "face_front_dot": 0.977,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "015",
+      "frame": 1176,
+      "name": "桃子",
+      "face_front_dot": 0.958,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "015",
+      "frame": 1248,
+      "name": "桃子",
+      "face_front_dot": 0.613,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "017",
+      "frame": 1297,
+      "name": "桃子",
+      "face_front_dot": 0.997,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "017",
+      "frame": 1368,
+      "name": "桃子",
+      "face_front_dot": 0.922,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "017",
+      "frame": 1440,
+      "name": "桃子",
+      "face_front_dot": 0.896,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "018",
+      "frame": 1441,
+      "name": "严诺一",
+      "face_front_dot": 0.716,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "018",
+      "frame": 1476,
+      "name": "严诺一",
+      "face_front_dot": 0.716,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "018",
+      "frame": 1512,
+      "name": "严诺一",
+      "face_front_dot": 0.717,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "019",
+      "frame": 1513,
+      "name": "桃子",
+      "face_front_dot": 0.993,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "019",
+      "frame": 1560,
+      "name": "桃子",
+      "face_front_dot": 0.995,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "019",
+      "frame": 1608,
+      "name": "桃子",
+      "face_front_dot": 0.979,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "021",
+      "frame": 1705,
+      "name": "欧阳雪",
+      "face_front_dot": 0.982,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "021",
+      "frame": 1740,
+      "name": "欧阳雪",
+      "face_front_dot": 0.983,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "021",
+      "frame": 1776,
+      "name": "欧阳雪",
+      "face_front_dot": 0.983,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "022",
+      "frame": 1777,
+      "name": "严诺一",
+      "face_front_dot": 0.938,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "022",
+      "frame": 1812,
+      "name": "严诺一",
+      "face_front_dot": 0.939,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "022",
+      "frame": 1848,
+      "name": "严诺一",
+      "face_front_dot": 0.94,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "023",
+      "frame": 1849,
+      "name": "桃子",
+      "face_front_dot": 0.96,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "023",
+      "frame": 1896,
+      "name": "桃子",
+      "face_front_dot": 0.967,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "023",
+      "frame": 1944,
+      "name": "桃子",
+      "face_front_dot": 0.974,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "028",
+      "frame": 2101,
+      "name": "桃子",
+      "face_front_dot": 0.871,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "028",
+      "frame": 2130,
+      "name": "桃子",
+      "face_front_dot": 0.781,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "028",
+      "frame": 2160,
+      "name": "桃子",
+      "face_front_dot": 0.735,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "029",
+      "frame": 2161,
+      "name": "欧阳雪",
+      "face_front_dot": 0.96,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "029",
+      "frame": 2208,
+      "name": "欧阳雪",
+      "face_front_dot": 0.96,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "029",
+      "frame": 2256,
+      "name": "欧阳雪",
+      "face_front_dot": 0.986,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "031",
+      "frame": 2401,
+      "name": "桃子",
+      "face_front_dot": 0.873,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "031",
+      "frame": 2472,
+      "name": "桃子",
+      "face_front_dot": 0.975,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "031",
+      "frame": 2544,
+      "name": "桃子",
+      "face_front_dot": 0.88,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "032",
+      "frame": 2545,
+      "name": "AI精灵",
+      "face_front_dot": 0.939,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "032",
+      "frame": 2592,
+      "name": "AI精灵",
+      "face_front_dot": 0.94,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "032",
+      "frame": 2640,
+      "name": "AI精灵",
+      "face_front_dot": 0.942,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "033",
+      "frame": 2641,
+      "name": "桃子",
+      "face_front_dot": 0.98,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "033",
+      "frame": 2694,
+      "name": "桃子",
+      "face_front_dot": 0.98,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "033",
+      "frame": 2748,
+      "name": "桃子",
+      "face_front_dot": 0.876,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "034",
+      "frame": 2749,
+      "name": "AI精灵",
+      "face_front_dot": 0.929,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "034",
+      "frame": 2778,
+      "name": "AI精灵",
+      "face_front_dot": 0.929,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "034",
+      "frame": 2808,
+      "name": "AI精灵",
+      "face_front_dot": 0.929,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "036",
+      "frame": 2929,
+      "name": "欧阳雪",
+      "face_front_dot": 0.414,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "036",
+      "frame": 3018,
+      "name": "欧阳雪",
+      "face_front_dot": 0.433,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "036",
+      "frame": 3108,
+      "name": "欧阳雪",
+      "face_front_dot": 0.706,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "037",
+      "frame": 3109,
+      "name": "信号精灵",
+      "face_front_dot": 0.99,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "037",
+      "frame": 3168,
+      "name": "信号精灵",
+      "face_front_dot": 0.99,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "037",
+      "frame": 3228,
+      "name": "信号精灵",
+      "face_front_dot": 0.991,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "039",
+      "frame": 3337,
+      "name": "欧阳雪",
+      "face_front_dot": 0.469,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "039",
+      "frame": 3408,
+      "name": "欧阳雪",
+      "face_front_dot": 0.681,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "039",
+      "frame": 3480,
+      "name": "欧阳雪",
+      "face_front_dot": 0.718,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "041",
+      "frame": 3601,
+      "name": "严诺一",
+      "face_front_dot": 0.414,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "041",
+      "frame": 3660,
+      "name": "严诺一",
+      "face_front_dot": 0.419,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "041",
+      "frame": 3720,
+      "name": "严诺一",
+      "face_front_dot": 0.683,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "042",
+      "frame": 3721,
+      "name": "热搜精灵",
+      "face_front_dot": 0.879,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "042",
+      "frame": 3762,
+      "name": "热搜精灵",
+      "face_front_dot": 0.879,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "042",
+      "frame": 3804,
+      "name": "热搜精灵",
+      "face_front_dot": 0.879,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "043",
+      "frame": 3805,
+      "name": "热搜精灵",
+      "face_front_dot": 0.882,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "043",
+      "frame": 3852,
+      "name": "热搜精灵",
+      "face_front_dot": 0.885,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "043",
+      "frame": 3900,
+      "name": "热搜精灵",
+      "face_front_dot": 0.888,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "046",
+      "frame": 4009,
+      "name": "路人01",
+      "face_front_dot": 0.734,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "046",
+      "frame": 4044,
+      "name": "路人01",
+      "face_front_dot": 0.731,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "046",
+      "frame": 4080,
+      "name": "路人01",
+      "face_front_dot": 0.731,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "049",
+      "frame": 4177,
+      "name": "路人01",
+      "face_front_dot": 0.688,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "049",
+      "frame": 4224,
+      "name": "路人01",
+      "face_front_dot": 0.692,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "049",
+      "frame": 4272,
+      "name": "路人01",
+      "face_front_dot": 0.689,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "050",
+      "frame": 4273,
+      "name": "路人02",
+      "face_front_dot": 0.641,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "050",
+      "frame": 4308,
+      "name": "路人02",
+      "face_front_dot": -0.419,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "050",
+      "frame": 4344,
+      "name": "路人02",
+      "face_front_dot": -0.822,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "052",
+      "frame": 4417,
+      "name": "桃子",
+      "face_front_dot": 0.993,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "052",
+      "frame": 4440,
+      "name": "桃子",
+      "face_front_dot": 0.994,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "052",
+      "frame": 4464,
+      "name": "桃子",
+      "face_front_dot": 0.941,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "053",
+      "frame": 4465,
+      "name": "路人01",
+      "face_front_dot": 0.766,
+      "face_inside": true,
+      "nonself_blocking_rays": 1,
+      "blocking_objects": [
+        "主观剥雾金光_19"
+      ]
+    },
+    {
+      "镜号": "053",
+      "frame": 4512,
+      "name": "路人01",
+      "face_front_dot": 0.768,
+      "face_inside": true,
+      "nonself_blocking_rays": 1,
+      "blocking_objects": [
+        "主观剥雾金光_3"
+      ]
+    },
+    {
+      "镜号": "053",
+      "frame": 4560,
+      "name": "路人01",
+      "face_front_dot": 0.77,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "054",
+      "frame": 4561,
+      "name": "路人01",
+      "face_front_dot": 0.772,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "054",
+      "frame": 4632,
+      "name": "路人01",
+      "face_front_dot": 0.93,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "054",
+      "frame": 4704,
+      "name": "路人01",
+      "face_front_dot": 0.872,
+      "face_inside": true,
+      "nonself_blocking_rays": 1,
+      "blocking_objects": [
+        "路人02_前臂-1"
+      ]
+    },
+    {
+      "镜号": "055",
+      "frame": 4705,
+      "name": "超市路人",
+      "face_front_dot": 0.905,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "055",
+      "frame": 4764,
+      "name": "超市路人",
+      "face_front_dot": 0.913,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "055",
+      "frame": 4824,
+      "name": "超市路人",
+      "face_front_dot": 0.68,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "056",
+      "frame": 4825,
+      "name": "天桥路人",
+      "face_front_dot": 0.928,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "056",
+      "frame": 4872,
+      "name": "天桥路人",
+      "face_front_dot": 0.958,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "056",
+      "frame": 4920,
+      "name": "天桥路人",
+      "face_front_dot": 0.997,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "058",
+      "frame": 5041,
+      "name": "AI精灵",
+      "face_front_dot": 0.965,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "058",
+      "frame": 5076,
+      "name": "AI精灵",
+      "face_front_dot": 0.97,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "058",
+      "frame": 5112,
+      "name": "AI精灵",
+      "face_front_dot": 0.976,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "059",
+      "frame": 5113,
+      "name": "信号精灵",
+      "face_front_dot": 0.959,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "059",
+      "frame": 5148,
+      "name": "信号精灵",
+      "face_front_dot": 0.963,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "059",
+      "frame": 5184,
+      "name": "信号精灵",
+      "face_front_dot": 0.967,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "060",
+      "frame": 5185,
+      "name": "热搜精灵",
+      "face_front_dot": 0.882,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "060",
+      "frame": 5202,
+      "name": "热搜精灵",
+      "face_front_dot": 0.886,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "060",
+      "frame": 5220,
+      "name": "热搜精灵",
+      "face_front_dot": 0.891,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "062",
+      "frame": 5257,
+      "name": "桃子",
+      "face_front_dot": 0.899,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "062",
+      "frame": 5328,
+      "name": "桃子",
+      "face_front_dot": 0.983,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "062",
+      "frame": 5400,
+      "name": "桃子",
+      "face_front_dot": 0.992,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "063",
+      "frame": 5401,
+      "name": "桃子",
+      "face_front_dot": 0.995,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "063",
+      "frame": 5472,
+      "name": "桃子",
+      "face_front_dot": 0.921,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "063",
+      "frame": 5544,
+      "name": "桃子",
+      "face_front_dot": 0.996,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "068",
+      "frame": 5929,
+      "name": "桃子",
+      "face_front_dot": 0.42,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "068",
+      "frame": 5952,
+      "name": "桃子",
+      "face_front_dot": 0.843,
+      "face_inside": true,
+      "nonself_blocking_rays": 2,
+      "blocking_objects": [
+        "粉桃_头",
+        "粉桃_眼1"
+      ]
+    },
+    {
+      "镜号": "068",
+      "frame": 5976,
+      "name": "桃子",
+      "face_front_dot": 0.819,
+      "face_inside": true,
+      "nonself_blocking_rays": 2,
+      "blocking_objects": [
+        "粉桃_头",
+        "粉桃_眼1"
+      ]
+    },
+    {
+      "镜号": "070",
+      "frame": 6025,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.669,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "070",
+      "frame": 6060,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.668,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "070",
+      "frame": 6096,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.667,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "071",
+      "frame": 6097,
+      "name": "桃子",
+      "face_front_dot": 0.992,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "071",
+      "frame": 6120,
+      "name": "桃子",
+      "face_front_dot": 0.991,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "071",
+      "frame": 6144,
+      "name": "桃子",
+      "face_front_dot": 0.994,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "072",
+      "frame": 6145,
+      "name": "冰箭精灵",
+      "face_front_dot": 0.459,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "072",
+      "frame": 6180,
+      "name": "冰箭精灵",
+      "face_front_dot": 0.467,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "072",
+      "frame": 6216,
+      "name": "冰箭精灵",
+      "face_front_dot": 0.476,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "073",
+      "frame": 6217,
+      "name": "幽冥精灵",
+      "face_front_dot": 0.954,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "073",
+      "frame": 6252,
+      "name": "幽冥精灵",
+      "face_front_dot": 0.963,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "073",
+      "frame": 6288,
+      "name": "幽冥精灵",
+      "face_front_dot": 0.973,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "074",
+      "frame": 6289,
+      "name": "欧阳雪",
+      "face_front_dot": 0.993,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "074",
+      "frame": 6324,
+      "name": "欧阳雪",
+      "face_front_dot": 0.997,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "074",
+      "frame": 6360,
+      "name": "欧阳雪",
+      "face_front_dot": 0.985,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "075",
+      "frame": 6361,
+      "name": "桃子",
+      "face_front_dot": 0.993,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "075",
+      "frame": 6408,
+      "name": "桃子",
+      "face_front_dot": 0.925,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "075",
+      "frame": 6456,
+      "name": "桃子",
+      "face_front_dot": 0.934,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "076",
+      "frame": 6457,
+      "name": "冰麒麟",
+      "face_front_dot": 0.479,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "076",
+      "frame": 6492,
+      "name": "冰麒麟",
+      "face_front_dot": 0.486,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "076",
+      "frame": 6528,
+      "name": "冰麒麟",
+      "face_front_dot": 0.495,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "077",
+      "frame": 6529,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.668,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "077",
+      "frame": 6564,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.668,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "077",
+      "frame": 6600,
+      "name": "君子兰精灵",
+      "face_front_dot": 0.667,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "079",
+      "frame": 6649,
+      "name": "桃子",
+      "face_front_dot": 0.918,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "079",
+      "frame": 6708,
+      "name": "桃子",
+      "face_front_dot": 0.995,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    },
+    {
+      "镜号": "079",
+      "frame": 6768,
+      "name": "桃子",
+      "face_front_dot": 0.945,
+      "face_inside": true,
+      "nonself_blocking_rays": 0,
+      "blocking_objects": []
+    }
+  ]
+}

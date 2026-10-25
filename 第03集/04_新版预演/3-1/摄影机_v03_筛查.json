@@ -1,0 +1,88 @@
+{
+  "version": "v03",
+  "shot_count": 34,
+  "frames": 1488,
+  "reopened": true,
+  "issues": [
+    {
+      "shot": 14,
+      "frame": 433,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 14,
+      "frame": 434,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    },
+    {
+      "shot": 14,
+      "frame": 435,
+      "actor": "粉桃",
+      "issue": "head_center_occlusion",
+      "occluder": "桃子_头"
+    }
+  ],
+  "audio": [
+    {
+      "name": "临时对白_01_桃子",
+      "start": 553.0,
+      "end": 624,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_02_水仙花精灵",
+      "start": 673.0,
+      "end": 762,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_03_桃子",
+      "start": 793.0,
+      "end": 836,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_04_水仙花精灵",
+      "start": 859.0,
+      "end": 888,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_05_男生A",
+      "start": 1081.0,
+      "end": 1141,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_06_桃子",
+      "start": 1153.0,
+      "end": 1196,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_07_男生B",
+      "start": 1201.0,
+      "end": 1273,
+      "mute": false,
+      "packed": true
+    },
+    {
+      "name": "临时对白_08_男生C",
+      "start": 1321.0,
+      "end": 1353,
+      "mute": false,
+      "packed": true
+    }
+  ],
+  "limits": "逐帧主脸中心投影和中心射线只是筛查，须结合起中末及关键动作图判断。"
+}

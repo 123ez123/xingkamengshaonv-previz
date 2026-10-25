@@ -1,0 +1,258 @@
+[
+  {
+    "shot": 3,
+    "subject": "风铃草精灵",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 4,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 8,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 10,
+    "subject": "男生C",
+    "adjustment": [
+      35,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 12,
+    "subject": "男生C",
+    "adjustment": [
+      35,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 21,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 24,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 26,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 28,
+    "subject": "水仙花精灵",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 29,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 30,
+    "subject": "水仙花精灵",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 34,
+    "subject": "严诺一",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 35,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 39,
+    "subject": "严诺一",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 41,
+    "subject": "严诺一",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 42,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 43,
+    "subject": "严诺一",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 44,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 45,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 48,
+    "subject": "严诺一",
+    "adjustment": [
+      35,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 54,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 55,
+    "subject": "严诺一",
+    "adjustment": [
+      -50,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 56,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 57,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 59,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 60,
+    "subject": "严诺一",
+    "adjustment": [
+      -50,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 62,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 63,
+    "subject": "严诺一",
+    "adjustment": [
+      -50,
+      1.65
+    ],
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 64,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 67,
+    "subject": "严诺一",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 69,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 71,
+    "subject": "桃子",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 72,
+    "subject": "男生A",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  },
+  {
+    "shot": 73,
+    "subject": "男生B",
+    "adjustment": null,
+    "visible_samples": 9,
+    "total_samples": 9
+  }
+]

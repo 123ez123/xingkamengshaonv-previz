@@ -1,0 +1,8 @@
+00:02.125  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第30集\04_新版预演\E30_30-1_30-2_v011.blend"
+BlenderMCP addon registered
+信息: 已另存为 "E30_30-1_30-2_v012.blend"
+SAVED_FLOAT_PETS_SOUND 13 layers 26 packed sounds
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

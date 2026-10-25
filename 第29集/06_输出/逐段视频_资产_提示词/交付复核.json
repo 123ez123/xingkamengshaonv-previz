@@ -1,0 +1,103 @@
+{
+  "segments_verified": 13,
+  "formal_image_copies_verified": 75,
+  "unique_formal_images_verified": 6,
+  "dialogue_lines_verified": 24,
+  "max_segment_seconds": 30.0,
+  "video_validation": "逐段视频与上一轮完整解码过的视频SHA-256一致，无重新编码；不重复宣称平台生成验证。",
+  "prompt_review": "逐段本地时间连续、全部24条原文已分配；段7额外舞台叠化来源、段13闭眼预备连戏已专门复核。",
+  "missing_formal_assets_remain": true,
+  "checks": [
+    {
+      "segment": 1,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 2,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 3,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 4,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 5,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 6,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 7,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 8,
+      "formal_images": 3,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 9,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 10,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 11,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 12,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    },
+    {
+      "segment": 13,
+      "formal_images": 6,
+      "video_hash_matches": true,
+      "local_timeline_contiguous": true,
+      "all_asset_paths_local_and_present": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "fps": 24,
+  "style": "真人风格；此文件为流程验证示例，不是任何一集获准的新分镜。",
+  "platform": {"verified": false},
+  "actors": [
+    {"id": "lead", "name": "主角", "height_m": 1.6, "color": [0.8, 0.3, 0.4], "initial_position": [-1.2,0,0], "assets": ["lead_ref"]},
+    {"id": "npc", "name": "路人", "height_m": 1.7, "color": [0.3, 0.6, 0.8], "initial_position": [0.4,0,0], "assets": ["npc_ref"]},
+    {"id": "extra", "name": "背景同伴", "height_m": 1.6, "color": [0.5, 0.7, 0.3], "initial_position": [2,0,0], "assets": ["extra_ref"]}
+  ],
+  "assets": [
+    {"id": "lead_ref", "status": "missing", "purpose": "主角身份外观", "path": null},
+    {"id": "npc_ref", "status": "missing", "purpose": "路人身份外观", "path": null},
+    {"id": "extra_ref", "status": "missing", "purpose": "背景同伴身份外观", "path": null}
+  ],
+  "shots": [
+    {
+      "id": "S01", "frames": [1, 48], "pov": "lead",
+      "intent": "主角听见门边声音，注意从前方转向路人。",
+      "camera_lock": "主角侧前近景，保留她与门边路人的视线关系；随注意变化短推后落稳。",
+      "events": ["notice"], "assets": [],
+      "actors": {
+        "lead": {"profile": "reaction", "visible": true, "reason": "承担发现与判断",
+          "controls": {"head_rotation": {"reason": "头转向门边，锁定注意转移方向与时机", "events": ["notice"]}},
+          "generate": "先被声音吸引，再确认来处；眼神、呼吸和肩颈自然联动。"},
+        "npc": {"profile": "background", "visible": true, "reason": "交代声音来自门边", "controls": {},
+          "generate": "维持门边位置，自然站立，不抢主角注意。"},
+        "extra": {"profile": "background", "visible": true, "reason": "维持同伴空间关系", "controls": {},
+          "generate": "自然旁观，避免额外大动作。"}
+      }
+    },
+    {
+      "id": "S02", "frames": [49, 96], "pov": "lead",
+      "intent": "看清路人先碰门柄、停住，再松开。",
+      "camera_lock": "手与门柄关系近景；保留接近、接触与离开的方向，不遮住接触点。",
+      "events": ["handle"], "assets": [],
+      "actors": {
+        "lead": {"profile": "background", "visible": false, "reason": "保持画外主角位置", "controls": {},
+          "generate": "画外，不新增可见表演。"},
+        "npc": {"profile": "contact", "visible": true, "reason": "门柄接触是本镜关键因果",
+          "controls": {"right_hand": {"reason": "右手接近门柄、接触后松开；保留接触点和结果", "events": ["handle"]}},
+          "generate": "手指包握和松开的细节、手腕衔接自然完成，保持接触结果。"},
+        "extra": {"profile": "background", "visible": false, "reason": "在画外保持连续位置", "controls": {},
+          "generate": "画外，不新增可见表演。"}
+      }
+    },
+    {
+      "id": "S03", "frames": [97, 144], "pov": "lead",
+      "intent": "后段信号出现，主角决定转向出口。",
+      "camera_lock": "中景保留出口在画面右侧；注意沿主角转头转移。",
+      "events": ["later_signal"], "assets": [],
+      "actors": {
+        "lead": {"profile": "reaction", "visible": true, "reason": "承担新决定",
+          "controls": {"head_rotation": {"reason": "信号出现后看向出口", "events": ["later_signal"]}},
+          "generate": "先确认信号，再下决定；表情和自然呼吸由生成补全。"},
+        "npc": {"profile": "background", "visible": false, "reason": "维持画外连续性", "controls": {},
+          "generate": "画外，不新增可见表演。"},
+        "extra": {"profile": "background", "visible": false, "reason": "保持画外站位", "controls": {},
+          "generate": "画外，不新增可见表演。"}
+      }
+    }
+  ],
+  "events": [
+    {"id": "notice", "kind": "reaction", "frames": [1, 48], "actors": ["lead"],
+      "source": "示例创作需求：主角听见门边响动。", "cause": "门边传来响动",
+      "action": "主角转头确认", "result": "视线落到门边路人", "anchors": [
+        {"frame": 1, "actor": "lead", "channel": "head_rotation", "value": [0, 0, 0], "phase": "approach"},
+        {"frame": 48, "actor": "lead", "channel": "head_rotation", "value": [0, 0, -0.5], "phase": "result"}
+      ]},
+    {"id": "handle", "kind": "contact", "frames": [49, 96], "actors": ["npc"],
+      "source": "示例关键动作：先碰门柄、停住，再松手。", "cause": "路人准备开门",
+      "action": "右手接近并碰到门柄，短停后松开", "result": "手离开门柄，门保持原状态",
+      "contact_point": "右手掌与门柄外侧，接触后松开，门保持原状态。",
+      "anchors": [
+        {"frame": 49, "actor": "npc", "channel": "right_hand", "value": [0.323, -0.0425, -0.068], "phase": "approach"},
+        {"frame": 72, "actor": "npc", "channel": "right_hand", "value": [0.30, -0.25, 0.10], "phase": "contact"},
+        {"frame": 96, "actor": "npc", "channel": "right_hand", "value": [0.323, -0.0425, -0.068], "phase": "result"}
+      ]},
+    {"id": "later_signal", "kind": "reaction", "frames": [97, 144], "actors": ["lead"],
+      "source": "示例后段独立事件，不应进入P01提示词。", "cause": "后段信号亮起",
+      "action": "主角转头看向出口", "result": "明确下一步离开方向", "anchors": [
+        {"frame": 97, "actor": "lead", "channel": "head_rotation", "value": [0, 0, -0.5], "phase": "approach"},
+        {"frame": 144, "actor": "lead", "channel": "head_rotation", "value": [0, 0, 0.6], "phase": "result"}
+      ]}
+  ],
+  "segments": [{"id": "P01", "frames": [1, 96]}, {"id": "P02", "frames": [97, 144]}],
+  "dialogue": [{"id": "D01", "speaker": "lead", "frames": [25, 45], "text": "等一下。"}]
+}

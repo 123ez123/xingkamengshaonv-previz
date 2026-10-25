@@ -1,0 +1,405 @@
+{
+  "faces": [
+    {
+      "shot": 3,
+      "subject": "风铃草精灵",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 4,
+      "subject": "桃子",
+      "angle": -25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 8,
+      "subject": "桃子",
+      "angle": -25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 10,
+      "subject": "男生C",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 12,
+      "subject": "男生C",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 14,
+      "subject": "桃子",
+      "angle": -20,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 15,
+      "subject": "男生C",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 16,
+      "subject": "桃子",
+      "angle": -18,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 18,
+      "subject": "桃子",
+      "angle": 22,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 22,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 23,
+      "subject": "严诺一",
+      "angle": 28,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 24,
+      "subject": "桃子",
+      "angle": -16,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 25,
+      "subject": "严诺一",
+      "angle": 28,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 26,
+      "subject": "欧阳雪",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 27,
+      "subject": "桃子",
+      "angle": -25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 28,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 29,
+      "subject": "欧阳雪",
+      "angle": 0,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 30,
+      "subject": "桃子",
+      "angle": -13,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 31,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 32,
+      "subject": "桃子",
+      "angle": -10,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 33,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 34,
+      "subject": "桃子",
+      "angle": -15,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 35,
+      "subject": "桃子",
+      "angle": -25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 37,
+      "subject": "水仙花精灵",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 38,
+      "subject": "桃子",
+      "angle": -13,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 43,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 44,
+      "subject": "桃子",
+      "angle": -6,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 45,
+      "subject": "严诺一",
+      "angle": 28,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 51,
+      "subject": "严诺一",
+      "angle": 30,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 52,
+      "subject": "桃子",
+      "angle": -8,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 53,
+      "subject": "严诺一",
+      "angle": 20,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 54,
+      "subject": "桃子",
+      "angle": -37,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 55,
+      "subject": "严诺一",
+      "angle": 20,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 56,
+      "subject": "桃子",
+      "angle": -8,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 57,
+      "subject": "桃子",
+      "angle": 0,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 58,
+      "subject": "严诺一",
+      "angle": 12,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 59,
+      "subject": "桃子",
+      "angle": -5,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 60,
+      "subject": "严诺一",
+      "angle": 12,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 63,
+      "subject": "严诺一",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 67,
+      "subject": "桃子",
+      "angle": -50,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 70,
+      "subject": "桃子",
+      "angle": 55,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 72,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 73,
+      "subject": "严诺一",
+      "angle": -45,
+      "visible": 25,
+      "total": 27
+    },
+    {
+      "shot": 74,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 75,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 76,
+      "subject": "严诺一",
+      "angle": -45,
+      "visible": 9,
+      "total": 27
+    },
+    {
+      "shot": 77,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 79,
+      "subject": "严诺一",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 80,
+      "subject": "严诺一",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 81,
+      "subject": "严诺一",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 82,
+      "subject": "桃子",
+      "angle": 55,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 83,
+      "subject": "严诺一",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 84,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 85,
+      "subject": "桃子",
+      "angle": 46,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 87,
+      "subject": "桃子",
+      "angle": -25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 88,
+      "subject": "男生A",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    },
+    {
+      "shot": 89,
+      "subject": "男生B",
+      "angle": 25,
+      "visible": 27,
+      "total": 27
+    }
+  ],
+  "hidden_mid_rings": [],
+  "focus": "实际脸面/眼睛，不在头部内部"
+}

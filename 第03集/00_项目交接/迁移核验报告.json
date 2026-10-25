@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-13",
+  "target": "D:\\KIMI\\星卡梦少女真人剧",
+  "copied_files": 153,
+  "total_bytes": 1077779251,
+  "all_source_destination_sha256_match": true,
+  "old_project_modified": false,
+  "new_previs_created": false,
+  "missing_known_character_images": [
+    [
+      "严诺一",
+      "校服",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\严诺一\\严诺一模卡.png"
+    ],
+    [
+      "严诺一",
+      "变身",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\严诺一变身装\\严诺一变身动作.png"
+    ],
+    [
+      "欧阳雪",
+      "校服",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\欧阳雪\\欧阳雪模卡.png"
+    ],
+    [
+      "欧阳雪",
+      "变身",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\欧阳雪变身装\\欧阳雪动作.png"
+    ],
+    [
+      "冰果",
+      "萌宠",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\吉卜星愿狐冰果\\吉卜星愿狐冰果_发光.png"
+    ],
+    [
+      "紫珞",
+      "萌宠",
+      "V:\\TG真人剧\\资产清单\\集数资产\\第3集\\角色\\吉卜星愿狐紫珞\\吉卜星愿狐紫珞_发光.png"
+    ]
+  ],
+  "note": "Copies only saved files. V drive images not available; listed in asset inventory.",
+  "independent_blend_files_verified": 6,
+  "inventory_status_updated_after_copy": true
+}

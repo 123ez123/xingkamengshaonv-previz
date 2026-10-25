@@ -1,0 +1,204 @@
+{
+  "segments": [
+    {
+      "编号": "P01",
+      "duration": 27,
+      "frames": 648,
+      "assets": 20,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "27.000000",
+        "nb_frames": "648"
+      },
+      "hash": "998ce44f4801b88e463622f8b768227f14448369a945b118aaedb361a145c964"
+    },
+    {
+      "编号": "P02",
+      "duration": 25,
+      "frames": 600,
+      "assets": 19,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "25.000000",
+        "nb_frames": "600"
+      },
+      "hash": "4805ec84985733c8ead69edcc07c0ab4938154521343b3ab376e73bed2e9932f"
+    },
+    {
+      "编号": "P03",
+      "duration": 19,
+      "frames": 456,
+      "assets": 16,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "19.000000",
+        "nb_frames": "456"
+      },
+      "hash": "53c4fc007fa6735b70c6102865e85ca6ab576fd42f5dcd68464b48d425775e61"
+    },
+    {
+      "编号": "P04",
+      "duration": 23,
+      "frames": 552,
+      "assets": 19,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "23.000000",
+        "nb_frames": "552"
+      },
+      "hash": "a8603d8e1b6d11a1798a22293c0302cfcacbc311d7e7b6ea5c67a90757e107d9"
+    },
+    {
+      "编号": "P05",
+      "duration": 23,
+      "frames": 552,
+      "assets": 17,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "23.000000",
+        "nb_frames": "552"
+      },
+      "hash": "6ff1cb2ea88a3ae00e7562c9e686dbe973470bf29b1fbbfaac70182e24eb6d09"
+    },
+    {
+      "编号": "P06",
+      "duration": 28,
+      "frames": 672,
+      "assets": 17,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "28.000000",
+        "nb_frames": "672"
+      },
+      "hash": "24061b4b14e95b4edc44beea50260ff6af5383d5f5fd4cffcb03a6305251d717"
+    },
+    {
+      "编号": "P07",
+      "duration": 22,
+      "frames": 528,
+      "assets": 17,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "22.000000",
+        "nb_frames": "528"
+      },
+      "hash": "735dde4c41894fc426c7aba7f48d48f05fc8d651fd0b4687b597080f8a5459ac"
+    },
+    {
+      "编号": "P08",
+      "duration": 23,
+      "frames": 552,
+      "assets": 8,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "23.000000",
+        "nb_frames": "552"
+      },
+      "hash": "f50fd18b2e08dc99de207c071a9625e67f1d2e779cc1762aa64b603ead306ecb"
+    },
+    {
+      "编号": "P09",
+      "duration": 20,
+      "frames": 480,
+      "assets": 5,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "20.000000",
+        "nb_frames": "480"
+      },
+      "hash": "66fa839d80e21fa78a7a2520f78733f04508958e862bff64f7fb8e8c6818389d"
+    },
+    {
+      "编号": "P10",
+      "duration": 21,
+      "frames": 504,
+      "assets": 17,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "21.000000",
+        "nb_frames": "504"
+      },
+      "hash": "89ec8626dce7e5bc9d0a3bbfac3637908003de78bf118b527b43699e0b3a1950"
+    },
+    {
+      "编号": "P11",
+      "duration": 16,
+      "frames": 384,
+      "assets": 20,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "16.000000",
+        "nb_frames": "384"
+      },
+      "hash": "1d78f1955fd8ada3437680ed4fdec91bcf72464bb1155f0a112539d56dfd5d61"
+    },
+    {
+      "编号": "P12",
+      "duration": 22,
+      "frames": 528,
+      "assets": 20,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "22.000000",
+        "nb_frames": "528"
+      },
+      "hash": "bb1db2fbd8f1c2dc217982386047cb7edb1afe19a802e7f52e487cae4f709141"
+    },
+    {
+      "编号": "P13",
+      "duration": 19,
+      "frames": 456,
+      "assets": 20,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "19.000000",
+        "nb_frames": "456"
+      },
+      "hash": "20a85c2d40905cc80f7096f138f2baacd1fd0df79e353f08e4f03c240483eee2"
+    },
+    {
+      "编号": "P14",
+      "duration": 20,
+      "frames": 480,
+      "assets": 20,
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "20.000000",
+        "nb_frames": "480"
+      },
+      "hash": "715df6270ee518ffa0d362c465bf46e31cf063c2ffcce96287dc9842ba9044b3"
+    }
+  ],
+  "dialogue_unique_count": 24,
+  "total_duration": 308,
+  "uploaded": false,
+  "platform_bound": false
+}

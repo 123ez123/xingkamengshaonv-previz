@@ -1,0 +1,25 @@
+00:02.484  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v03.blend"
+00:05.265  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\001129.png'
+00:05.922  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\002071.png'
+00:06.547  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\002131.png'
+00:07.172  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\002593.png'
+00:07.797  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\003169.png'
+00:08.422  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\003283.png'
+00:09.109  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\003763.png'
+00:09.734  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\004117.png'
+00:10.375  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\004159.png'
+00:11.015  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\004513.png'
+00:11.640  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\004633.png'
+00:12.281  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\005737.png'
+00:12.984  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\006001.png'
+00:13.672  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\006061.png'
+00:14.344  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\006181.png'
+00:14.969  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\006493.png'
+00:15.640  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\006565.png'
+00:16.312  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\007081.png'
+00:16.937  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\v03_frames\007165.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

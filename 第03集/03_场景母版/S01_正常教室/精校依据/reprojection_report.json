@@ -1,0 +1,89 @@
+{
+  "method": "manual landmark joint least squares, fixed architecture and 0.74m table plane",
+  "views": [
+    {
+      "photo": 1,
+      "landmarks": 28,
+      "median_error_px": 6.08,
+      "rms_error_px": 9.18,
+      "max_error_px": 21.98,
+      "lens_mm": 16.061,
+      "location_m": [
+        1.249,
+        0.665,
+        1.332
+      ]
+    },
+    {
+      "photo": 2,
+      "landmarks": 28,
+      "median_error_px": 6.7,
+      "rms_error_px": 11.82,
+      "max_error_px": 41.49,
+      "lens_mm": 15.192,
+      "location_m": [
+        7.336,
+        6.375,
+        1.437
+      ]
+    },
+    {
+      "photo": 3,
+      "landmarks": 4,
+      "median_error_px": 2.3,
+      "rms_error_px": 2.29,
+      "max_error_px": 2.82,
+      "lens_mm": 18.487,
+      "location_m": [
+        4.085,
+        0.36,
+        1.151
+      ]
+    },
+    {
+      "photo": 4,
+      "landmarks": 8,
+      "median_error_px": 11.78,
+      "rms_error_px": 12.96,
+      "max_error_px": 19.66,
+      "lens_mm": 14.496,
+      "location_m": [
+        3.857,
+        6.325,
+        1.412
+      ]
+    },
+    {
+      "photo": 5,
+      "landmarks": 20,
+      "median_error_px": 4.42,
+      "rms_error_px": 6.15,
+      "max_error_px": 13.0,
+      "lens_mm": 16.528,
+      "location_m": [
+        7.242,
+        3.463,
+        1.506
+      ]
+    },
+    {
+      "photo": 6,
+      "landmarks": 22,
+      "median_error_px": 4.95,
+      "rms_error_px": 11.15,
+      "max_error_px": 37.45,
+      "lens_mm": 16.173,
+      "location_m": [
+        1.616,
+        3.563,
+        1.18
+      ]
+    }
+  ],
+  "limitations": [
+    "manual image landmarks, not automatic measured photogrammetry",
+    "8.2x7m interior remains an assumption",
+    "desk height 0.74m anchor; original focal length not available",
+    "desk centres fitted; individual yaw and chair spacing not yet edge calibrated"
+  ]
+}

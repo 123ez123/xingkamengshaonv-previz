@@ -1,0 +1,226 @@
+{
+  "old_frames": 7599,
+  "new_frames": 7455,
+  "old_seconds": 316.625,
+  "new_seconds": 310.625,
+  "retimed_shots": {
+    "1": 42,
+    "2": 30,
+    "61": 40,
+    "62": 40,
+    "63": 40
+  },
+  "sounds": [
+    {
+      "name": "临时对白_08_严诺一",
+      "old_start": 242.0,
+      "new_start": 194.0,
+      "end": 294
+    },
+    {
+      "name": "临时对白_10_欧阳雪",
+      "old_start": 458.0,
+      "new_start": 410.0,
+      "end": 662
+    },
+    {
+      "name": "临时对白_14_欧阳雪",
+      "old_start": 835.0,
+      "new_start": 787.0,
+      "end": 1132
+    },
+    {
+      "name": "临时对白_15_桃子",
+      "old_start": 1197.0,
+      "new_start": 1149.0,
+      "end": 1262
+    },
+    {
+      "name": "临时对白_17_桃子",
+      "old_start": 1363.0,
+      "new_start": 1315.0,
+      "end": 1450
+    },
+    {
+      "name": "临时对白_18_严诺一",
+      "old_start": 1515.0,
+      "new_start": 1467.0,
+      "end": 1522
+    },
+    {
+      "name": "临时对白_19_桃子",
+      "old_start": 1587.0,
+      "new_start": 1539.0,
+      "end": 1696
+    },
+    {
+      "name": "临时对白_21_欧阳雪",
+      "old_start": 1785.0,
+      "new_start": 1737.0,
+      "end": 1801
+    },
+    {
+      "name": "临时对白_22_严诺一",
+      "old_start": 1866.0,
+      "new_start": 1818.0,
+      "end": 1888
+    },
+    {
+      "name": "临时对白_23_桃子",
+      "old_start": 1953.0,
+      "new_start": 1905.0,
+      "end": 1982
+    },
+    {
+      "name": "临时对白_30_欧阳雪",
+      "old_start": 2305.0,
+      "new_start": 2257.0,
+      "end": 2329
+    },
+    {
+      "name": "临时对白_32_桃子",
+      "old_start": 2490.0,
+      "new_start": 2442.0,
+      "end": 2780
+    },
+    {
+      "name": "临时对白_33_AI精灵",
+      "old_start": 2844.0,
+      "new_start": 2796.0,
+      "end": 2825
+    },
+    {
+      "name": "临时对白_35_欧阳雪",
+      "old_start": 2986.0,
+      "new_start": 2938.0,
+      "end": 3104
+    },
+    {
+      "name": "临时对白_36_信号精灵",
+      "old_start": 3169.0,
+      "new_start": 3121.0,
+      "end": 3324
+    },
+    {
+      "name": "临时对白_37_欧阳雪",
+      "old_start": 3409.0,
+      "new_start": 3361.0,
+      "end": 3488
+    },
+    {
+      "name": "临时对白_39_严诺一",
+      "old_start": 3649.0,
+      "new_start": 3601.0,
+      "end": 3788
+    },
+    {
+      "name": "临时对白_40_热搜精灵",
+      "old_start": 3852.0,
+      "new_start": 3804.0,
+      "end": 3881
+    },
+    {
+      "name": "临时对白_56_桃子OS",
+      "old_start": 5290.0,
+      "new_start": 5242.0,
+      "end": 5496
+    },
+    {
+      "name": "临时对白_65_苍冥夜",
+      "old_start": 6089.0,
+      "new_start": 5945.0,
+      "end": 6046
+    },
+    {
+      "name": "临时对白_69_君子兰精灵",
+      "old_start": 6321.0,
+      "new_start": 6177.0,
+      "end": 6275
+    },
+    {
+      "name": "临时对白_70_冰箭精灵",
+      "old_start": 6441.0,
+      "new_start": 6297.0,
+      "end": 6330
+    },
+    {
+      "name": "临时对白_72_欧阳雪",
+      "old_start": 6539.0,
+      "new_start": 6395.0,
+      "end": 6446
+    },
+    {
+      "name": "临时对白_73_桃子",
+      "old_start": 6611.0,
+      "new_start": 6467.0,
+      "end": 6535
+    },
+    {
+      "name": "仅拍点_无正式歌曲",
+      "old_start": 2387.0,
+      "new_start": 2339.0,
+      "end": 7456
+    },
+    {
+      "name": "占位冲击_06",
+      "old_start": 181.0,
+      "new_start": 133.0,
+      "end": 144
+    },
+    {
+      "name": "占位冲击_13",
+      "old_start": 794.0,
+      "new_start": 746.0,
+      "end": 757
+    },
+    {
+      "name": "占位冲击_25",
+      "old_start": 2088.0,
+      "new_start": 2040.0,
+      "end": 2051
+    },
+    {
+      "name": "占位冲击_67",
+      "old_start": 6230.0,
+      "new_start": 6086.0,
+      "end": 6097
+    },
+    {
+      "name": "占位冲击_74",
+      "old_start": 6688.0,
+      "new_start": 6544.0,
+      "end": 6555
+    },
+    {
+      "name": "占位飞行_05",
+      "old_start": 163.0,
+      "new_start": 115.0,
+      "end": 125
+    },
+    {
+      "name": "占位飞行_12",
+      "old_start": 780.0,
+      "new_start": 732.0,
+      "end": 742
+    },
+    {
+      "name": "占位飞行_24",
+      "old_start": 2040.0,
+      "new_start": 1992.0,
+      "end": 2002
+    },
+    {
+      "name": "占位飞行_66",
+      "old_start": 6200.0,
+      "new_start": 6056.0,
+      "end": 6066
+    },
+    {
+      "name": "结尾三色星光占位",
+      "old_start": 7384.0,
+      "new_start": 7240.0,
+      "end": 7312
+    }
+  ],
+  "unchanged": "24条原文对白、人物比例、场景建筑及正式参考不变；未重建现有工程"
+}

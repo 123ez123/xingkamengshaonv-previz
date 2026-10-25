@@ -1,0 +1,4 @@
+interface:
+  display_name: "白模镜头预演"
+  short_description: "逐镜控制角色简化与关键动作，锁定摄影和因果，让Seedance完成自然表演"
+  default_prompt: "请使用 $blockout-previz，读取交接与已有授权，确定角色视角和逐镜控制清单，按角色作用简化预演、保留关键动作，再自审并按需交付Seedance参考。"

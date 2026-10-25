@@ -1,0 +1,12 @@
+{
+  "rendered_frames": 709,
+  "fps": 24,
+  "duration_seconds": 29.541666666666668,
+  "camera_count": 18,
+  "camera_marker_consistency": true,
+  "approved_motion_hash": "ba912e58589784cb4bcd372f70cd08d760d7f944126fc6c5f429bced40e56035",
+  "approved_motion_unchanged": true,
+  "closeup_head_out_of_frame": [],
+  "full_flight_and_touchdown_shot": 16,
+  "frame_556_car1_z": null
+}

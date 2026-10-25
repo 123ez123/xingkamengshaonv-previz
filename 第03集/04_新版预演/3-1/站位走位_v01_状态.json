@@ -1,0 +1,218 @@
+{
+  "source": "03_场景母版\\角色代理与初始站位\\第03集_3-1_人物站位审核_v01.blend",
+  "output": "第03集_3-1_极简站位走位_v01.blend",
+  "stage": "blocking",
+  "fps": 24,
+  "frames": [
+    1,
+    1680
+  ],
+  "seconds": 70,
+  "furniture": [
+    "Chair_R01_C01",
+    "Chair_R01_C02",
+    "Chair_R01_C03",
+    "Chair_R01_C04",
+    "Chair_R01_C05",
+    "Chair_R02_C01",
+    "Chair_R02_C02",
+    "Chair_R02_C03",
+    "Chair_R02_C04",
+    "Chair_R02_C05",
+    "Chair_R03_C01",
+    "Chair_R03_C02",
+    "Chair_R03_C03",
+    "Chair_R03_C05",
+    "Chair_R04_C01",
+    "Chair_R04_C02",
+    "Chair_R04_C03",
+    "Desk_R01_C01",
+    "Desk_R01_C02",
+    "Desk_R01_C03",
+    "Desk_R01_C04",
+    "Desk_R01_C05",
+    "Desk_R02_C01",
+    "Desk_R02_C02",
+    "Desk_R02_C03",
+    "Desk_R02_C04",
+    "Desk_R02_C05",
+    "Desk_R03_C01",
+    "Desk_R03_C02",
+    "Desk_R03_C03",
+    "Desk_R03_C05",
+    "Desk_R04_C01",
+    "Desk_R04_C02"
+  ],
+  "environment_transforms_unchanged": true,
+  "actors": {
+    "桃子": {
+      "height": 1.6,
+      "color": [
+        0.94,
+        0.2,
+        0.46
+      ]
+    },
+    "水仙花精灵": {
+      "height": 1.55,
+      "color": [
+        0.24,
+        0.72,
+        0.26
+      ]
+    },
+    "风铃草精灵": {
+      "height": 1.55,
+      "color": [
+        0.52,
+        0.17,
+        0.73
+      ]
+    },
+    "男生A": {
+      "height": 1.7,
+      "color": [
+        0.1,
+        0.28,
+        0.8
+      ]
+    },
+    "男生B": {
+      "height": 1.7,
+      "color": [
+        0.91,
+        0.6,
+        0.08
+      ]
+    },
+    "男生C": {
+      "height": 1.7,
+      "color": [
+        0.04,
+        0.65,
+        0.7
+      ]
+    },
+    "粉桃": {
+      "height": null,
+      "color": [
+        1,
+        0.32,
+        0.055
+      ]
+    }
+  },
+  "cues": [
+    {
+      "frame": 1,
+      "seconds": 0.0,
+      "content": "开始_桃子挣扎_特写与旁人反应"
+    },
+    {
+      "frame": 145,
+      "seconds": 6.0,
+      "content": "粉桃阻止_桃子看见粉桃"
+    },
+    {
+      "frame": 265,
+      "seconds": 11.0,
+      "content": "短暂恢复_麦克风下压"
+    },
+    {
+      "frame": 337,
+      "seconds": 14.0,
+      "content": "水仙看见桃子动摇"
+    },
+    {
+      "frame": 385,
+      "seconds": 16.0,
+      "content": "失控回返_桃子特写"
+    },
+    {
+      "frame": 457,
+      "seconds": 19.0,
+      "content": "风铃草与男生看到变化"
+    },
+    {
+      "frame": 553,
+      "seconds": 23.0,
+      "content": "粉桃决定求援"
+    },
+    {
+      "frame": 601,
+      "seconds": 25.0,
+      "content": "粉桃快速飞向前门"
+    },
+    {
+      "frame": 673,
+      "seconds": 28.0,
+      "content": "男生看出口再看桃子"
+    },
+    {
+      "frame": 745,
+      "seconds": 31.0,
+      "content": "桃子_水仙花精灵发动技能"
+    },
+    {
+      "frame": 865,
+      "seconds": 36.0,
+      "content": "水仙_花语力量不能拿来报复"
+    },
+    {
+      "frame": 985,
+      "seconds": 41.0,
+      "content": "桃子_听我的命令"
+    },
+    {
+      "frame": 1033,
+      "seconds": 43.0,
+      "content": "水仙迟疑后服从"
+    },
+    {
+      "frame": 1129,
+      "seconds": 47.0,
+      "content": "球茎高速发射_男生散开"
+    },
+    {
+      "frame": 1273,
+      "seconds": 53.0,
+      "content": "男A_你你是什么东西"
+    },
+    {
+      "frame": 1345,
+      "seconds": 56.0,
+      "content": "桃子_我不是东西"
+    },
+    {
+      "frame": 1393,
+      "seconds": 58.0,
+      "content": "男B_这是个狠人连自己都骂"
+    },
+    {
+      "frame": 1513,
+      "seconds": 63.0,
+      "content": "男C_快跑"
+    },
+    {
+      "frame": 1537,
+      "seconds": 64.0,
+      "content": "男C奔向后门"
+    },
+    {
+      "frame": 1573,
+      "seconds": 65.5,
+      "content": "后门拉不开_提示词表演"
+    },
+    {
+      "frame": 1633,
+      "seconds": 68.0,
+      "content": "男C回头_结尾反应余量"
+    }
+  ],
+  "limits": [
+    "无剧情摄影机",
+    "暂无临时对白，时长未锁定",
+    "球茎仅少量轨迹指示，正式密集攻击和家具损坏待生成/后续连续性处理",
+    "四肢和面部均由提示词完成"
+  ]
+}

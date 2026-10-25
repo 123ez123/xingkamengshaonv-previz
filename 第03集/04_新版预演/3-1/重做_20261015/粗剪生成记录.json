@@ -1,0 +1,15 @@
+{
+  "source": "第03集_3-1_Seedance参考预演_重做_v04.blend",
+  "frames": [
+    1,
+    1344
+  ],
+  "fps": 24,
+  "resolution": [
+    480,
+    270
+  ],
+  "engine": "Workbench",
+  "seconds_render": 74.8198652267456,
+  "limits": "内部真实速度粗剪；无真实景深，景深另用Eevee关键帧核对；未作为最终视频交付或Seedance试生成"
+}

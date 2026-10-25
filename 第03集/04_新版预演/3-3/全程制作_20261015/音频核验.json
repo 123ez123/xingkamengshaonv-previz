@@ -1,0 +1,12 @@
+{
+  "rate": 22050,
+  "frames": 4326,
+  "seconds": 180.25,
+  "tracks": 100,
+  "dialogue": 47,
+  "effects": 53,
+  "peak_before": 0.5823257446289062,
+  "mix_gain": 1,
+  "peak_after": 0.5823257446289062,
+  "temporary": true
+}

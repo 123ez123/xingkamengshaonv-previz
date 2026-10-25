@@ -1,0 +1,1323 @@
+{
+  "target": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\第03集_3-1_Seedance参考预演_重做_v04.blend",
+  "scope": "只读技术核验；通过不代表导演、表演、摄影、剪辑或艺术质量合格。",
+  "timeline": {
+    "fps": 24,
+    "fps_base": 1.0,
+    "start": 1,
+    "end": 1344,
+    "duration_seconds": 56.0
+  },
+  "external_libraries": [],
+  "sounds": [
+    {
+      "name": "粉桃_劝阻_人声拟声占位",
+      "filepath": "//声音\\09_粉桃_劝阻拟声.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\09_粉桃_劝阻拟声.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.6200000047683716,
+      "start": 145,
+      "end_exclusive": 203,
+      "inside_scene": true,
+      "channel": 1,
+      "packed_wav_parsed": {
+        "bytes": 106208,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 2.4073015873015873,
+        "sha256": "6322a649b31e9fadc452c850986d30faf3f9594e5a067c2b202a0137cf6de6e3"
+      },
+      "expected_start": 145,
+      "start_matches_table": true
+    },
+    {
+      "name": "桃子_发动技能",
+      "filepath": "//声音\\01_桃子.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\01_桃子.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 469,
+      "end_exclusive": 540,
+      "inside_scene": true,
+      "channel": 2,
+      "packed_wav_parsed": {
+        "bytes": 131252,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 2.9751927437641723,
+        "sha256": "7d532e7ef25734e8c06ccd53fa1b6cc9f123151eb644f16b7b0e615fadfee97b"
+      },
+      "expected_start": 469,
+      "start_matches_table": true
+    },
+    {
+      "name": "水仙_拒绝报复",
+      "filepath": "//声音\\02_水仙花精灵.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\02_水仙花精灵.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 565,
+      "end_exclusive": 654,
+      "inside_scene": true,
+      "channel": 3,
+      "packed_wav_parsed": {
+        "bytes": 164458,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 3.7281632653061223,
+        "sha256": "cfc7060960eaf4db1dab4c5e1d4623d3f71a9cc58818204879a9739435526858"
+      },
+      "expected_start": 565,
+      "start_matches_table": true
+    },
+    {
+      "name": "桃子_强令",
+      "filepath": "//声音\\03_桃子.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\03_桃子.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 665,
+      "end_exclusive": 708,
+      "inside_scene": true,
+      "channel": 4,
+      "packed_wav_parsed": {
+        "bytes": 79196,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 1.7947845804988662,
+        "sha256": "e3ca89d46a5763cb551bed338428c15b46328fc9ed86d70280b21162b02f4bb0"
+      },
+      "expected_start": 665,
+      "start_matches_table": true
+    },
+    {
+      "name": "水仙_服从",
+      "filepath": "//声音\\04_水仙花精灵.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\04_水仙花精灵.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 1.0,
+      "start": 737,
+      "end_exclusive": 766,
+      "inside_scene": true,
+      "channel": 5,
+      "packed_wav_parsed": {
+        "bytes": 52496,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 1.189342403628118,
+        "sha256": "597ed906ad2f697fe4bc9c03460c961501749883cc89331581cca95c60be1f8e"
+      },
+      "expected_start": 737,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_01",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 793,
+      "end_exclusive": 800,
+      "inside_scene": true,
+      "channel": 6,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 793,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_01",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.25,
+      "start": 800,
+      "end_exclusive": 807,
+      "inside_scene": true,
+      "channel": 7,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 800,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_02",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 800,
+      "end_exclusive": 807,
+      "inside_scene": true,
+      "channel": 8,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 800,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_01",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 800,
+      "end_exclusive": 804,
+      "inside_scene": true,
+      "channel": 9,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 800,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_02",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.30000001192092896,
+      "start": 807,
+      "end_exclusive": 814,
+      "inside_scene": true,
+      "channel": 10,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 807,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_03",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 807,
+      "end_exclusive": 814,
+      "inside_scene": true,
+      "channel": 11,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 807,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_02",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 811,
+      "end_exclusive": 815,
+      "inside_scene": true,
+      "channel": 12,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 811,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_03",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.25,
+      "start": 814,
+      "end_exclusive": 821,
+      "inside_scene": true,
+      "channel": 1,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 814,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_04",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 814,
+      "end_exclusive": 821,
+      "inside_scene": true,
+      "channel": 2,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 814,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_04",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.30000001192092896,
+      "start": 821,
+      "end_exclusive": 828,
+      "inside_scene": true,
+      "channel": 3,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 821,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_05",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 821,
+      "end_exclusive": 828,
+      "inside_scene": true,
+      "channel": 4,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 821,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_03",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 824,
+      "end_exclusive": 828,
+      "inside_scene": true,
+      "channel": 5,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 824,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_05",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.25,
+      "start": 828,
+      "end_exclusive": 835,
+      "inside_scene": true,
+      "channel": 6,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 828,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_06",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 828,
+      "end_exclusive": 835,
+      "inside_scene": true,
+      "channel": 7,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 828,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_06",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.30000001192092896,
+      "start": 835,
+      "end_exclusive": 842,
+      "inside_scene": true,
+      "channel": 8,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 835,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_07",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 835,
+      "end_exclusive": 842,
+      "inside_scene": true,
+      "channel": 9,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 835,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_04",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 838,
+      "end_exclusive": 842,
+      "inside_scene": true,
+      "channel": 10,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 838,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_07",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.25,
+      "start": 842,
+      "end_exclusive": 849,
+      "inside_scene": true,
+      "channel": 11,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 842,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸掠过_08",
+      "filepath": "//声音\\FX_弹丸掠过_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸掠过_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3199999928474426,
+      "start": 842,
+      "end_exclusive": 849,
+      "inside_scene": true,
+      "channel": 12,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "08e6574091e63940b4e3f3d9c6947406aac473eb681c4cdb3a3cafbe311e2a17"
+      },
+      "expected_start": 842,
+      "start_matches_table": true
+    },
+    {
+      "name": "弹丸撞击_08",
+      "filepath": "//声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_弹丸撞墙桌_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.30000001192092896,
+      "start": 849,
+      "end_exclusive": 856,
+      "inside_scene": true,
+      "channel": 1,
+      "packed_wav_parsed": {
+        "bytes": 12392,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.28,
+        "sha256": "dd8478ab6edf93d79a838d0c2cfd8d47bfa65563a6e99f6720938c68064c74ee"
+      },
+      "expected_start": 849,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_05",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 850,
+      "end_exclusive": 854,
+      "inside_scene": true,
+      "channel": 2,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 850,
+      "start_matches_table": true
+    },
+    {
+      "name": "三人躲闪脚步_06",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.23999999463558197,
+      "start": 864,
+      "end_exclusive": 868,
+      "inside_scene": true,
+      "channel": 3,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 864,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生A_惊问",
+      "filepath": "//声音\\05_男生A.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\05_男生A.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 913,
+      "end_exclusive": 973,
+      "inside_scene": true,
+      "channel": 4,
+      "packed_wav_parsed": {
+        "bytes": 110110,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 2.49578231292517,
+        "sha256": "e15d20d961b1ef1840a56e790614614e0e883f2c4bcb3183fe584d166c76b79e"
+      },
+      "expected_start": 913,
+      "start_matches_table": true
+    },
+    {
+      "name": "桃子_回应",
+      "filepath": "//声音\\06_桃子.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\06_桃子.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 989,
+      "end_exclusive": 1032,
+      "inside_scene": true,
+      "channel": 5,
+      "packed_wav_parsed": {
+        "bytes": 79582,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 1.8035374149659864,
+        "sha256": "ca37cf8793872f8c481e0173a00262ec083cdae634f76da73b63fe27de5b83b8"
+      },
+      "expected_start": 989,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生B_嘀咕",
+      "filepath": "//声音\\07_男生B.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\07_男生B.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 1049,
+      "end_exclusive": 1121,
+      "inside_scene": true,
+      "channel": 6,
+      "packed_wav_parsed": {
+        "bytes": 133252,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 3.0205442176870747,
+        "sha256": "efe93650ddbb1407dcc0961441f4764a24659c60697fe18f4004d4b2c2869ab2"
+      },
+      "expected_start": 1049,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C_逃跑",
+      "filepath": "//声音\\08_男生C.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\08_男生C.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.8999999761581421,
+      "start": 1153,
+      "end_exclusive": 1185,
+      "inside_scene": true,
+      "channel": 7,
+      "packed_wav_parsed": {
+        "bytes": 58952,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 1.335736961451247,
+        "sha256": "bd47910567e33472df7351545fad33675eb41376cd16987a56ae83eef11e2b3b"
+      },
+      "expected_start": 1153,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C跑向后门脚步_01",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.28999999165534973,
+      "start": 1183,
+      "end_exclusive": 1187,
+      "inside_scene": true,
+      "channel": 8,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 1183,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C跑向后门脚步_02",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.28999999165534973,
+      "start": 1192,
+      "end_exclusive": 1196,
+      "inside_scene": true,
+      "channel": 9,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 1192,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C跑向后门脚步_03",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.28999999165534973,
+      "start": 1201,
+      "end_exclusive": 1205,
+      "inside_scene": true,
+      "channel": 10,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 1201,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C跑向后门脚步_04",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.28999999165534973,
+      "start": 1210,
+      "end_exclusive": 1214,
+      "inside_scene": true,
+      "channel": 11,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 1210,
+      "start_matches_table": true
+    },
+    {
+      "name": "男生C跑向后门脚步_05",
+      "filepath": "//声音\\FX_轻脚步_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_轻脚步_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.28999999165534973,
+      "start": 1219,
+      "end_exclusive": 1223,
+      "inside_scene": true,
+      "channel": 12,
+      "packed_wav_parsed": {
+        "bytes": 7982,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.18,
+        "sha256": "43a046cfb65867bac0136e5277cc54b8f1398342d559790dbd887e02fe6e6326"
+      },
+      "expected_start": 1219,
+      "start_matches_table": true
+    },
+    {
+      "name": "后门第1次拉动受阻",
+      "filepath": "//声音\\FX_门把拉动受阻_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_门把拉动受阻_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3799999952316284,
+      "start": 1227,
+      "end_exclusive": 1242,
+      "inside_scene": true,
+      "channel": 1,
+      "packed_wav_parsed": {
+        "bytes": 28268,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.64,
+        "sha256": "07a2afe06b90cd9f0b4e58e42a8ac34e2013658688c4cc981311213a4de95c4b"
+      },
+      "expected_start": 1227,
+      "start_matches_table": true
+    },
+    {
+      "name": "后门第2次拉动受阻",
+      "filepath": "//声音\\FX_门把拉动受阻_审核占位.wav",
+      "relative_path": true,
+      "resolved_filepath": "D:\\KIMI\\星卡梦少女真人剧\\第03集\\04_新版预演\\3-1\\重做_20261015\\声音\\FX_门把拉动受阻_审核占位.wav",
+      "external_file_exists": true,
+      "packed": true,
+      "mute": false,
+      "volume": 0.3799999952316284,
+      "start": 1252,
+      "end_exclusive": 1267,
+      "inside_scene": true,
+      "channel": 2,
+      "packed_wav_parsed": {
+        "bytes": 28268,
+        "channels": 1,
+        "sample_width": 2,
+        "sample_rate": 22050,
+        "duration_seconds": 0.64,
+        "sha256": "07a2afe06b90cd9f0b4e58e42a8ac34e2013658688c4cc981311213a4de95c4b"
+      },
+      "expected_start": 1252,
+      "start_matches_table": true
+    }
+  ],
+  "sound_summary": {
+    "count": 38,
+    "all_packed": true,
+    "all_relative": true,
+    "all_unmuted": true,
+    "all_inside": true,
+    "all_starts_match_audio_table": true,
+    "all_packed_wav_parseable": true,
+    "scene_audio_volume": 1.0,
+    "scene_use_audio": true
+  },
+  "furniture_instances": [
+    {
+      "name": "Desk_R01_C01",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R01_C01",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R01_C02",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R01_C02",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R01_C03",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R01_C03",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R01_C04",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R01_C04",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R01_C05",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R01_C05",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R02_C01",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R02_C01",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R02_C02",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R02_C02",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R02_C03",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R02_C03",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R02_C04",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R02_C04",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R02_C05",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R02_C05",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R03_C01",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R03_C01",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R03_C02",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R03_C02",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R03_C03",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R03_C03",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R03_C05",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R03_C05",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R04_C01",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R04_C01",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Desk_R04_C02",
+      "collection": "ASSET_Desk_0p62m"
+    },
+    {
+      "name": "Chair_R04_C02",
+      "collection": "ASSET_Chair_0p43m"
+    },
+    {
+      "name": "Chair_R04_C03",
+      "collection": "ASSET_Chair_0p43m"
+    }
+  ],
+  "furniture_counts": {
+    "desk": 16,
+    "chair": 17
+  },
+  "door_targets": [
+    "Open door leaf 2"
+  ],
+  "rear_door": {
+    "max_world_matrix_change": {
+      "Open door leaf 2": 0.0
+    },
+    "change_frames": [],
+    "closed_static_baseline": [
+      {
+        "name": "Open door leaf 2",
+        "location": [
+          0.4625000059604645,
+          0.0,
+          1.0149999856948853
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "fairy_hover": {
+    "水仙花精灵": {
+      "root_foot_min": 0.20999999344348907,
+      "root_foot_max": 0.28999999165534973,
+      "visible_mesh_bottom_min": 0.22453124821186066,
+      "visible_mesh_bottom_max": 0.3045312464237213
+    },
+    "风铃草精灵": {
+      "root_foot_min": 0.20999999344348907,
+      "root_foot_max": 0.28999999165534973,
+      "visible_mesh_bottom_min": 0.22453124821186066,
+      "visible_mesh_bottom_max": 0.3045312464237213
+    }
+  },
+  "fairy_head_neck_connection": {
+    "水仙花精灵": {
+      "minimum_world_z_overlap_m": 0.10645008087158203,
+      "minimum_overlap_frame": 455,
+      "minimum_axis_support_overlap_m": 0.1065320990873092,
+      "disconnected_frames": []
+    },
+    "风铃草精灵": {
+      "minimum_world_z_overlap_m": 0.10647141933441162,
+      "minimum_overlap_frame": 311,
+      "minimum_axis_support_overlap_m": 0.10653786001240104,
+      "disconnected_frames": []
+    }
+  },
+  "dialogue_start_alignment": [
+    {
+      "name": "粉桃_劝阻_人声拟声占位",
+      "actual_start": 145,
+      "expected_start": 145,
+      "matches": true
+    },
+    {
+      "name": "桃子_发动技能",
+      "actual_start": 469,
+      "expected_start": 469,
+      "matches": true
+    },
+    {
+      "name": "水仙_拒绝报复",
+      "actual_start": 565,
+      "expected_start": 565,
+      "matches": true
+    },
+    {
+      "name": "桃子_强令",
+      "actual_start": 665,
+      "expected_start": 665,
+      "matches": true
+    },
+    {
+      "name": "水仙_服从",
+      "actual_start": 737,
+      "expected_start": 737,
+      "matches": true
+    },
+    {
+      "name": "男生A_惊问",
+      "actual_start": 913,
+      "expected_start": 913,
+      "matches": true
+    },
+    {
+      "name": "桃子_回应",
+      "actual_start": 989,
+      "expected_start": 989,
+      "matches": true
+    },
+    {
+      "name": "男生B_嘀咕",
+      "actual_start": 1049,
+      "expected_start": 1049,
+      "matches": true
+    },
+    {
+      "name": "男生C_逃跑",
+      "actual_start": 1153,
+      "expected_start": 1153,
+      "matches": true
+    }
+  ],
+  "microphone_tip": {
+    "frame1_world_z": 1.0800000429153442,
+    "lowest_world_z": 0.7834490537643433,
+    "lowest_frames": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313
+    ],
+    "frame216_world_z": 0.7834490537643433,
+    "frame313_world_z": 0.7834490537643433,
+    "frame354_world_z": 1.0800000429153442,
+    "frame1344_world_z": 1.0800000429153442,
+    "actual_down_and_up": true
+  },
+  "fox_exit": {
+    "outward_crossings_y7": [
+      {
+        "frame": 450,
+        "position": [
+          1.4199999570846558,
+          7.025000095367432,
+          1.4500000476837158
+        ],
+        "front_door_x_0_77_to_1_75": true
+      }
+    ],
+    "last_visible_frame": 456,
+    "rear_door_crossings": [],
+    "all_exit_crossings_at_front": true,
+    "never_reappears": true
+  },
+  "projectile_collision": {
+    "method": "Every integer frame; ball world radius conservatively bounded; head/torso mesh world-matrix inverse gives unit ellipsoid. Broad phase inflates unit ellipsoid by radius/min_axis. Report exact Euclidean sphere/ellipsoid intersection separately to identify broad-phase false positives.",
+    "projectiles": 10,
+    "parts": 6,
+    "frames_checked": 1344,
+    "conservative_candidates": [],
+    "actual_sphere_ellipsoid_intersections": []
+  },
+  "findings": [],
+  "notes": [
+    "精灵root脚面与可见proxy下肢最低点分别报告；proxy初始底面局部z=.015米。",
+    "保守球面/椭球相交检测是几何核验，不判定叙事、演员调度、构图或剪辑质量。",
+    "工程打开后只在内存逐帧求值；未调用任何blend保存。"
+  ]
+}

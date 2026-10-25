@@ -1,0 +1,80 @@
+{
+  "lines": [
+    {
+      "id": "01",
+      "role": "桃子",
+      "text": "水仙花精灵，发动技能……",
+      "duration_seconds": 2.9751927437641723,
+      "rms": 2643.8788803747098,
+      "non_silent": true,
+      "timeline_seconds": 23.0
+    },
+    {
+      "id": "02",
+      "role": "水仙花精灵",
+      "text": "桃子，花语力量不能拿来报复。",
+      "duration_seconds": 3.7281632653061223,
+      "rms": 2687.3056118083405,
+      "non_silent": true,
+      "timeline_seconds": 28.0
+    },
+    {
+      "id": "03",
+      "role": "桃子",
+      "text": "听我的命令！",
+      "duration_seconds": 1.7947845804988662,
+      "rms": 2357.3016208632644,
+      "non_silent": true,
+      "timeline_seconds": 33.0
+    },
+    {
+      "id": "04",
+      "role": "水仙花精灵",
+      "text": "……是。",
+      "duration_seconds": 1.189342403628118,
+      "rms": 600.4909879872937,
+      "non_silent": true,
+      "timeline_seconds": 35.75
+    },
+    {
+      "id": "05",
+      "role": "男生A",
+      "text": "你、你是什么东西？",
+      "duration_seconds": 2.49578231292517,
+      "rms": 2012.7152511072054,
+      "non_silent": true,
+      "timeline_seconds": 45.0
+    },
+    {
+      "id": "06",
+      "role": "桃子",
+      "text": "我不是东西！",
+      "duration_seconds": 1.8035374149659864,
+      "rms": 2199.3767013512697,
+      "non_silent": true,
+      "timeline_seconds": 48.0
+    },
+    {
+      "id": "07",
+      "role": "男生B",
+      "text": "这是个狠人，连自己都骂。",
+      "duration_seconds": 3.0205442176870747,
+      "rms": 2199.5288673264745,
+      "non_silent": true,
+      "timeline_seconds": 50.0
+    },
+    {
+      "id": "08",
+      "role": "男生C",
+      "text": "快跑。",
+      "duration_seconds": 1.335736961451247,
+      "rms": 1600.7742507128085,
+      "non_silent": true,
+      "timeline_seconds": 55.0
+    }
+  ],
+  "mix_duration": 62,
+  "peak": 27729.9,
+  "clipped": false,
+  "note": "技术核验非真人表演评价；与v02音轨位置及增益一致"
+}

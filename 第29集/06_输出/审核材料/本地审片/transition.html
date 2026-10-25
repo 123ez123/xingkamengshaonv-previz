@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>第29集预演｜连续审片</title>
+<style>body{margin:10px;background:#171a20;color:#eee;font:14px system-ui;display:grid;grid-template-columns:900px 300px;gap:10px}h1{grid-column:1/3;grid-row:1;font-size:20px;margin:0}video{grid-column:2;grid-row:2;width:300px;align-self:start}button,input{font:inherit;margin:4px;padding:6px;max-width:100px}body>div:first-of-type{grid-column:2;grid-row:2;align-self:start;margin-top:185px}#state{grid-column:2;grid-row:2;align-self:start;margin-top:390px;white-space:pre-wrap;font-size:13px}canvas{grid-column:1;grid-row:2;display:block;width:900px;height:650px;margin:0}</style>
+<h1>第29集 · 连续审片</h1><video id="v" controls preload="auto" src="transition.mp4"></video>
+<div><button id="play">从头正常速度播放</button><button id="pause">暂停</button><label>跳至秒 <input id="time" type="number" min="0" value="0"></label><button id="seek">定位</button><p><button id="prev">上一观察页</button><button id="next">下一观察页</button><button id="follow">跟随播放</button></p></div>
+<div id="state">待载入</div><canvas id="strip" width="1440" height="1040"></canvas>
+<script>
+const v=document.getElementById('v'),ctx=document.getElementById('strip').getContext('2d'),state=document.getElementById('state');
+let seen=[],last=-1,started=0,presented=0,events=[],page=0,following=true;
+function draw(){ctx.fillStyle='#101216';ctx.fillRect(0,0,1440,1040);seen.slice(page*36,page*36+36).forEach(([t,im],i)=>{let x=i%6*240,y=Math.floor(i/6)*173;ctx.drawImage(im,x,y+28);ctx.fillStyle='white';ctx.font='18px sans-serif';ctx.fillText(t.toFixed(2)+'秒',x+6,y+21);});}
+function status(){state.textContent='视频 '+v.currentTime.toFixed(3)+' / '+v.duration.toFixed(3)+'秒\n速度 '+v.playbackRate+' | '+(v.paused?'暂停':'播放中')+'\npresented '+presented+' | dropped '+(v.getVideoPlaybackQuality?v.getVideoPlaybackQuality().droppedVideoFrames:'未知')+'\nwall '+((performance.now()-started)/1000).toFixed(1)+'秒\n音轨 muted='+v.muted+' volume='+v.volume+'\n观察页 '+(page+1)+'/'+Math.ceil(seen.length/36)+'，每0.5秒一张\nended='+v.ended+'，记录 '+seen.length+' 张。';}
+document.getElementById('play').onclick=()=>{v.currentTime=0;v.playbackRate=1;v.muted=false;seen=[];page=0;following=true;events=[];started=performance.now();last=-1;v.play();};
+document.getElementById('pause').onclick=()=>v.pause();document.getElementById('seek').onclick=()=>{v.currentTime=Number(document.getElementById('time').value);last=-1;};
+document.getElementById('prev').onclick=()=>{following=false;page=Math.max(0,page-1);draw();status();};document.getElementById('next').onclick=()=>{following=false;page=Math.min(Math.floor((seen.length-1)/36),page+1);draw();status();};document.getElementById('follow').onclick=()=>{following=true;page=Math.floor((seen.length-1)/36);draw();status();};v.addEventListener('ended',status);
+v.addEventListener('waiting',()=>events.push(['waiting',v.currentTime]));v.addEventListener('error',()=>events.push(['error',v.error&&v.error.message]));
+function capture(now,meta){presented=meta.presentedFrames;
+ if(Math.floor(v.currentTime*2)!==last){last=Math.floor(v.currentTime*2);let c=document.createElement('canvas');c.width=240;c.height=135;c.getContext('2d').drawImage(v,0,0,240,135);seen.push([v.currentTime,c]);if(following)page=Math.floor((seen.length-1)/36);draw();}status();
+ v.requestVideoFrameCallback(capture);
+}v.requestVideoFrameCallback(capture);
+</script>
+

@@ -1,0 +1,12 @@
+00:03.063  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v01.blend"
+00:07.344  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\000193.png'
+00:08.047  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\000457.png'
+00:08.703  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\001129.png'
+00:09.375  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\002473.png'
+00:10.031  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\006025.png'
+00:10.641  render           | Saved: 'D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\审核\frames\007057.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

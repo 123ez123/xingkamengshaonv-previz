@@ -1,0 +1,15 @@
+{
+  "source_hash": "6db1385caef122531cc2db143eeeef857d77a36b1fa63a90d31c7b40853ae331",
+  "segments": 7,
+  "frames": 4326,
+  "seconds": 180.25,
+  "dialogue_count": 47,
+  "no_dialogue_split": true,
+  "no_overlap_frames": true,
+  "assumed_planning_cap_seconds": 30,
+  "platform_limit_verified": false,
+  "formal_asset_bindings_complete": false,
+  "core_asset_files_locally_available": 16,
+  "new_copied_verified_files": 19,
+  "binding_status": "本地文件映射已建，未平台上传/点选"
+}

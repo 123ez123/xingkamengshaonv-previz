@@ -1,0 +1,745 @@
+{
+  "source_movie": "06_输出\\审核材料\\第29集_最终预演_带声.mp4",
+  "source_sha256": "54b5649f43a54895234ff73d452ca3e3a3dd7ccc17748d6c6edf56df1115e439",
+  "fps": 24,
+  "resolution": [
+    480,
+    270
+  ],
+  "scope": "带声审核分段，沿用最终Workbench预览原生480×270；未放大或冒充720p Eevee参考。保留画内剧情AI声明，无新增文字/水印/UI。",
+  "audio": "原最终版临时混音，逐段从未压缩WAV按全局时间截取；AAC编码。",
+  "no_overlap": true,
+  "no_gap": true,
+  "total_frames": 7455,
+  "total_seconds": 310.625,
+  "segments": [
+    {
+      "segment": 1,
+      "title": "受击与识别能量循环",
+      "file": "第29集_最终版_分段01_受击与识别能量循环.mp4",
+      "start_frame": 1,
+      "end_frame": 671,
+      "frames": 671,
+      "seconds": 27.958333333333332,
+      "shot_range": [
+        1,
+        12
+      ],
+      "global_timecode_start": "00:00:00:00",
+      "global_timecode_end_exclusive": "00:00:27:23",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:27:23",
+      "first_shot": "桃子发现散雾逆流",
+      "last_shot": "雪警戒着说完判断",
+      "sha256": "c50687d3cd4ac97037e1d29bbb781cf689f36f721d129b0e8152466a329104f2",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "27.958333",
+            "nb_frames": "671"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "27.958333",
+            "nb_frames": "657"
+          }
+        ],
+        "format": {
+          "duration": "27.958333"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 1,
+          "source_mean_absolute_error": 0.654
+        },
+        {
+          "local_frame_0based": 670,
+          "global_frame": 671,
+          "source_mean_absolute_error": 1.04
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "title": "再次躲闪与净化任务",
+      "file": "第29集_最终版_分段02_再次躲闪与净化任务.mp4",
+      "start_frame": 672,
+      "end_frame": 1141,
+      "frames": 470,
+      "seconds": 19.583333333333332,
+      "shot_range": [
+        13,
+        18
+      ],
+      "global_timecode_start": "00:00:27:23",
+      "global_timecode_end_exclusive": "00:00:47:13",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:19:14",
+      "first_shot": "更大的云团睁开竖瞳",
+      "last_shot": "雪与桃子交换目光",
+      "sha256": "2ad386b6bc3d9719e3e025cf0ea38c88971731fc1640129f67942f10fcb36bc1",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "19.583333",
+            "nb_frames": "470"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "19.583333",
+            "nb_frames": "460"
+          }
+        ],
+        "format": {
+          "duration": "19.583333"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 672,
+          "source_mean_absolute_error": 1.172
+        },
+        {
+          "local_frame_0based": 469,
+          "global_frame": 1141,
+          "source_mean_absolute_error": 1.321
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "title": "发现传播办法并达成共识",
+      "file": "第29集_最终版_分段03_发现传播办法并达成共识.mp4",
+      "start_frame": 1142,
+      "end_frame": 1729,
+      "frames": 588,
+      "seconds": 24.5,
+      "shot_range": [
+        19,
+        25
+      ],
+      "global_timecode_start": "00:00:47:13",
+      "global_timecode_end_exclusive": "00:01:12:01",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:24:12",
+      "first_shot": "桃子面对无从着手的任务",
+      "last_shot": "雪与诺一交换眼神",
+      "sha256": "df87fdb8a06c0aa4ca91db2b2ba340c391feb0723371c6b95a75f9fc8829e04f",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "24.500000",
+            "nb_frames": "588"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "24.500000",
+            "nb_frames": "576"
+          }
+        ],
+        "format": {
+          "duration": "24.500000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 1142,
+          "source_mean_absolute_error": 0.851
+        },
+        {
+          "local_frame_0based": 587,
+          "global_frame": 1729,
+          "source_mean_absolute_error": 0.663
+        }
+      ]
+    },
+    {
+      "segment": 4,
+      "title": "合击争取时差与歌舞开场",
+      "file": "第29集_最终版_分段04_合击争取时差与歌舞开场.mp4",
+      "start_frame": 1730,
+      "end_frame": 2434,
+      "frames": 705,
+      "seconds": 29.375,
+      "shot_range": [
+        26,
+        36
+      ],
+      "global_timecode_start": "00:01:12:01",
+      "global_timecode_end_exclusive": "00:01:41:10",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:29:09",
+      "first_shot": "雪呼唤冰系伙伴",
+      "last_shot": "三人第一组歌舞队形",
+      "sha256": "54117f57fd6d9bb2f1665c7b2ffa0198ffb1a2dd087463979ba7d233c99421b5",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "29.375000",
+            "nb_frames": "705"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "29.375000",
+            "nb_frames": "690"
+          }
+        ],
+        "format": {
+          "duration": "29.375000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 1730,
+          "source_mean_absolute_error": 0.952
+        },
+        {
+          "local_frame_0based": 704,
+          "global_frame": 2434,
+          "source_mean_absolute_error": 1.885
+        }
+      ]
+    },
+    {
+      "segment": 5,
+      "title": "AI接令与直播准备",
+      "file": "第29集_最终版_分段05_AI接令与直播准备.mp4",
+      "start_frame": 2435,
+      "end_frame": 2930,
+      "frames": 496,
+      "seconds": 20.666666666666668,
+      "shot_range": [
+        37,
+        41
+      ],
+      "global_timecode_start": "00:01:41:10",
+      "global_timecode_end_exclusive": "00:02:02:02",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:20:16",
+      "first_shot": "桃子交代直播保护身份",
+      "last_shot": "侧跟三人歌舞",
+      "sha256": "f7fac325c41e22fba0871d3a0678d154f1b7f3327b7fd3bda5de1fbf17d7f2dc",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "20.666667",
+            "nb_frames": "496"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "20.666667",
+            "nb_frames": "486"
+          }
+        ],
+        "format": {
+          "duration": "20.666667"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 2435,
+          "source_mean_absolute_error": 1.245
+        },
+        {
+          "local_frame_0based": 495,
+          "global_frame": 2930,
+          "source_mean_absolute_error": 1.963
+        }
+      ]
+    },
+    {
+      "segment": 6,
+      "title": "信号接令与伙伴配合",
+      "file": "第29集_最终版_分段06_信号接令与伙伴配合.mp4",
+      "start_frame": 2931,
+      "end_frame": 3593,
+      "frames": 663,
+      "seconds": 27.625,
+      "shot_range": [
+        42,
+        47
+      ],
+      "global_timecode_start": "00:02:02:02",
+      "global_timecode_end_exclusive": "00:02:29:17",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:27:15",
+      "first_shot": "雪限定公开传播入口",
+      "last_shot": "回到三人的配合",
+      "sha256": "18b12c28a12628d4e64055b06e7a32221471ec8a25ea4e5993189df1a9cfedc9",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "27.625000",
+            "nb_frames": "663"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "27.625000",
+            "nb_frames": "649"
+          }
+        ],
+        "format": {
+          "duration": "27.625000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 2931,
+          "source_mean_absolute_error": 1.511
+        },
+        {
+          "local_frame_0based": 662,
+          "global_frame": 3593,
+          "source_mean_absolute_error": 1.713
+        }
+      ]
+    },
+    {
+      "segment": 7,
+      "title": "热搜接令与幕墙衔接",
+      "file": "第29集_最终版_分段07_热搜接令与幕墙衔接.mp4",
+      "start_frame": 3594,
+      "end_frame": 4010,
+      "frames": 417,
+      "seconds": 17.375,
+      "shot_range": [
+        48,
+        51
+      ],
+      "global_timecode_start": "00:02:29:17",
+      "global_timecode_end_exclusive": "00:02:47:02",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:17:09",
+      "first_shot": "诺一让入口抵达主动搜索者",
+      "last_shot": "歌舞与幕墙屏衔接",
+      "sha256": "fa59f1f187f5ee4e751e9da48f9b86b6f5ccaab3020c9c069d521a1ae7cf92e2",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "17.375000",
+            "nb_frames": "417"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "17.375000",
+            "nb_frames": "409"
+          }
+        ],
+        "format": {
+          "duration": "17.375000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 3594,
+          "source_mean_absolute_error": 1.57
+        },
+        {
+          "local_frame_0based": 416,
+          "global_frame": 4010,
+          "source_mean_absolute_error": 1.448
+        }
+      ]
+    },
+    {
+      "segment": 8,
+      "title": "街头情绪松动与净化感知",
+      "file": "第29集_最终版_分段08_街头情绪松动与净化感知.mp4",
+      "start_frame": 4011,
+      "end_frame": 4514,
+      "frames": 504,
+      "seconds": 21.0,
+      "shot_range": [
+        52,
+        56
+      ],
+      "global_timecode_start": "00:02:47:02",
+      "global_timecode_end_exclusive": "00:03:08:02",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:21:00",
+      "first_shot": "步行街推搡与泄愤",
+      "last_shot": "三位星卡师感知金光剥离黑雾",
+      "sha256": "6a79f6d30c332a024ddbb1780adb340569eabe243d81e2d3ae1c6c1e252b4749",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "21.000000",
+            "nb_frames": "504"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "21.000000",
+            "nb_frames": "494"
+          }
+        ],
+        "format": {
+          "duration": "21.000000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 4011,
+          "source_mean_absolute_error": 1.208
+        },
+        {
+          "local_frame_0based": 503,
+          "global_frame": 4514,
+          "source_mean_absolute_error": 1.632
+        }
+      ]
+    },
+    {
+      "segment": 9,
+      "title": "路人恢复与直播执行",
+      "file": "第29集_最终版_分段09_路人恢复与直播执行.mp4",
+      "start_frame": 4515,
+      "end_frame": 5234,
+      "frames": 720,
+      "seconds": 30.0,
+      "shot_range": [
+        57,
+        65
+      ],
+      "global_timecode_start": "00:03:08:02",
+      "global_timecode_end_exclusive": "00:03:38:02",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:30:00",
+      "first_shot": "路人蹲下掩面哭泣",
+      "last_shot": "桃子持续歌舞",
+      "sha256": "992af1808578abf31d34a7d91e37111eef10c98aa7974e0d9f683391951293c7",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "30.000000",
+            "nb_frames": "720"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "30.000000",
+            "nb_frames": "705"
+          }
+        ],
+        "format": {
+          "duration": "30.000000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 4515,
+          "source_mean_absolute_error": 0.754
+        },
+        {
+          "local_frame_0based": 719,
+          "global_frame": 5234,
+          "source_mean_absolute_error": 2.152
+        }
+      ]
+    },
+    {
+      "segment": 10,
+      "title": "净化融入歌声并扩散全城",
+      "file": "第29集_最终版_分段10_净化融入歌声并扩散全城.mp4",
+      "start_frame": 5235,
+      "end_frame": 5865,
+      "frames": 631,
+      "seconds": 26.291666666666668,
+      "shot_range": [
+        66,
+        75
+      ],
+      "global_timecode_start": "00:03:38:02",
+      "global_timecode_end_exclusive": "00:04:04:09",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:26:07",
+      "first_shot": "桃子心声启动净化",
+      "last_shot": "网络汇成净化光面",
+      "sha256": "a4da7c15d089c9276e0fb1edc4f68d7633844382b7606dfeac9576027390adb3",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "26.291667",
+            "nb_frames": "631"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "26.291667",
+            "nb_frames": "618"
+          }
+        ],
+        "format": {
+          "duration": "26.291667"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 5235,
+          "source_mean_absolute_error": 1.41
+        },
+        {
+          "local_frame_0based": 630,
+          "global_frame": 5865,
+          "source_mean_absolute_error": 1.814
+        }
+      ]
+    },
+    {
+      "segment": 11,
+      "title": "断供反扑与守护者阻挡",
+      "file": "第29集_最终版_分段11_断供反扑与守护者阻挡.mp4",
+      "start_frame": 5866,
+      "end_frame": 6543,
+      "frames": 678,
+      "seconds": 28.25,
+      "shot_range": [
+        76,
+        86
+      ],
+      "global_timecode_start": "00:04:04:09",
+      "global_timecode_end_exclusive": "00:04:32:15",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:28:06",
+      "first_shot": "天台云团翻涌失去供给",
+      "last_shot": "桃子坚持不要停",
+      "sha256": "6c3e04e67e747d3fceaf5933d34a57f66103bbf19c22de3d5c375a0a81cffeea",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "28.250000",
+            "nb_frames": "678"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "28.250000",
+            "nb_frames": "664"
+          }
+        ],
+        "format": {
+          "duration": "28.250000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 5866,
+          "source_mean_absolute_error": 0.622
+        },
+        {
+          "local_frame_0based": 677,
+          "global_frame": 6543,
+          "source_mean_absolute_error": 2.032
+        }
+      ]
+    },
+    {
+      "segment": 12,
+      "title": "防线承压与粉桃想到办法",
+      "file": "第29集_最终版_分段12_防线承压与粉桃想到办法.mp4",
+      "start_frame": 6544,
+      "end_frame": 6999,
+      "frames": 456,
+      "seconds": 19.0,
+      "shot_range": [
+        87,
+        92
+      ],
+      "global_timecode_start": "00:04:32:15",
+      "global_timecode_end_exclusive": "00:04:51:15",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:19:00",
+      "first_shot": "守护线连续受击",
+      "last_shot": "粉桃突然想到办法",
+      "sha256": "87594cec5df1020e3ad7fdf84c35df012784821a9ea2167ce4011a05cc33bc82",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "19.000000",
+            "nb_frames": "456"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "19.000000",
+            "nb_frames": "447"
+          }
+        ],
+        "format": {
+          "duration": "19.000000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 6544,
+          "source_mean_absolute_error": 1.179
+        },
+        {
+          "local_frame_0based": 455,
+          "global_frame": 6999,
+          "source_mean_absolute_error": 1.136
+        }
+      ]
+    },
+    {
+      "segment": 13,
+      "title": "三宠相抵与星光升空",
+      "file": "第29集_最终版_分段13_三宠相抵与星光升空.mp4",
+      "start_frame": 7000,
+      "end_frame": 7455,
+      "frames": 456,
+      "seconds": 19.0,
+      "shot_range": [
+        93,
+        97
+      ],
+      "global_timecode_start": "00:04:51:15",
+      "global_timecode_end_exclusive": "00:05:10:15",
+      "local_timecode_start": "00:00:00:00",
+      "local_timecode_end_exclusive": "00:00:19:00",
+      "first_shot": "冰果紫珞凑近",
+      "last_shot": "星光飞向夜空待续",
+      "sha256": "23576cf8c2b2680368380a100df7c7e89eb272f788fed9faa1266f2477c6e396",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "19.000000",
+            "nb_frames": "456"
+          },
+          {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "19.000000",
+            "nb_frames": "447"
+          }
+        ],
+        "format": {
+          "duration": "19.000000"
+        }
+      },
+      "full_decode_ok": true,
+      "edge_checks": [
+        {
+          "local_frame_0based": 0,
+          "global_frame": 7000,
+          "source_mean_absolute_error": 1.768
+        },
+        {
+          "local_frame_0based": 455,
+          "global_frame": 7455,
+          "source_mean_absolute_error": 0.275
+        }
+      ]
+    }
+  ]
+}

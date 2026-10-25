@@ -1,0 +1,515 @@
+[
+  {
+    "shot": 3,
+    "title": "风铃草迟疑拒绝，贴近角色脸部",
+    "subject": "风铃草精灵",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 4,
+    "title": "桃子强令，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 8,
+    "title": "释放拂风流音，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 10,
+    "title": "C蜷缩眩晕，贴近角色脸部",
+    "subject": "男生C",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 12,
+    "title": "C拍罩求救，贴近角色脸部",
+    "subject": "男生C",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 14,
+    "title": "我熬夜刻苦：失控近景逐渐逼近",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -20,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 15,
+    "title": "听见她说努力融入，C恐惧而无言",
+    "subject": "男生C",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 16,
+    "title": "而你们呢：委屈变成指责的大特写",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -18,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 18,
+    "title": "拖后腿：被偏见刺中的眼神",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 22,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 22,
+    "title": "严诺一喝止，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 23,
+    "title": "身份禁忌：压低声音仍急切的近景",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 28,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 24,
+    "title": "听见禁忌却误读关心的反应",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -16,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 25,
+    "title": "被人知道怎么办：忧虑落到桃子身上",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 28,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 26,
+    "title": "欧阳雪决定去拿卷轴，贴近角色脸部",
+    "subject": "欧阳雪",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 27,
+    "title": "桃子把关心听成嫌弃，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 28,
+    "title": "误听诺一疏远自己，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 29,
+    "title": "误听雪抛下自己，贴近角色脸部",
+    "subject": "欧阳雪",
+    "kind": "cu",
+    "angle": 0,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 30,
+    "title": "我就知道：被抛弃的恐惧近景",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -13,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 31,
+    "title": "诺一听出误解，真实困惑反应",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 32,
+    "title": "不想扯上关系：失控大特写",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -10,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 33,
+    "title": "认真看我：重新寻找眼神连接",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 34,
+    "title": "她没有听见解释，仍拒绝对视",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -15,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 35,
+    "title": "桃子坚信误听，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 37,
+    "title": "水仙看见受攻击的是朋友，贴近角色脸部",
+    "subject": "水仙花精灵",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 38,
+    "title": "攻击命令压过迟疑，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -13,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 43,
+    "title": "躲闪中仍尝试解释，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 44,
+    "title": "我不听：痛苦防御的大特写",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -6,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 45,
+    "title": "诺一受拒绝却仍不放弃",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 28,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 51,
+    "title": "别胡思乱想：受伤后的焦急劝说",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 30,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 52,
+    "title": "她把关心听成累赘，情绪越陷越深",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -8,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 53,
+    "title": "从没觉得拖累：真诚解释的大特写",
+    "subject": "严诺一",
+    "kind": "ecu",
+    "angle": 20,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 54,
+    "title": "桃子再次误解，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -37,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 55,
+    "title": "从来不是负担：诺一眼神坚持",
+    "subject": "严诺一",
+    "kind": "ecu",
+    "angle": 20,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 56,
+    "title": "语言仍无法抵达她：反应大特写",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -8,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 57,
+    "title": "后悔认识我：泪眼与崩溃",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 0,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 58,
+    "title": "诺一的目光突然停住：察觉异常",
+    "subject": "严诺一",
+    "kind": "ecu",
+    "angle": 12,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 59,
+    "title": "诺一主观：桃子眼里极细黑雾",
+    "subject": "桃子",
+    "kind": "eyes",
+    "angle": -5,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 60,
+    "title": "认出黑雾：担心转为寻找办法",
+    "subject": "严诺一",
+    "kind": "ecu",
+    "angle": 12,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 63,
+    "title": "诺一下定决心，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "ecu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 67,
+    "title": "桃子把靠近当作攻击，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": -50,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 70,
+    "title": "温暖落进眼里，黑雾随泪离开",
+    "subject": "桃子",
+    "kind": "eyes",
+    "angle": 55,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 72,
+    "title": "桃子认出朋友的伤，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 73,
+    "title": "诺一松开看她，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 18,
+    "visible": 7,
+    "total": 15
+  },
+  {
+    "shot": 74,
+    "title": "重新埋肩：脸部贴近而非远处旁观",
+    "subject": "桃子",
+    "kind": "cu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 75,
+    "title": "说出误听的恐惧，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 76,
+    "title": "朋友永远不会那样说，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 58,
+    "visible": 0,
+    "total": 15
+  },
+  {
+    "shot": 77,
+    "title": "越害怕越听见赶走自己，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 79,
+    "title": "你只要记住一件事：近景真诚托付",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 80,
+    "title": "承诺永远在身边，贴近角色脸部",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 81,
+    "title": "解释黑灵力，语气安稳下来",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 82,
+    "title": "桃子清澈的眼睛听进去，恢复信任",
+    "subject": "桃子",
+    "kind": "eyes",
+    "angle": 55,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 83,
+    "title": "真心共鸣：温柔确认她已经没事",
+    "subject": "严诺一",
+    "kind": "cu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 84,
+    "title": "桃子听见真心与共鸣，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 85,
+    "title": "看见自己伤害了朋友，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": 46,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 87,
+    "title": "身份暴露后的恐惧，贴近角色脸部",
+    "subject": "桃子",
+    "kind": "ecu",
+    "angle": -25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 88,
+    "title": "男A求饶，贴近角色脸部",
+    "subject": "男生A",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  },
+  {
+    "shot": 89,
+    "title": "男B连声道歉，贴近角色脸部",
+    "subject": "男生B",
+    "kind": "cu",
+    "angle": 25,
+    "visible": 15,
+    "total": 15
+  }
+]

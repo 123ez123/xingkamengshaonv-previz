@@ -1,0 +1,37 @@
+{
+  "source_blend": "第29集_电影白模预演_v07.blend",
+  "source_blend_sha256": "fa019d95151c39b41eaaadb36a2db639d74d1cb0acb0ee9de02ab93c4766ef2f",
+  "provenance": "v06全场底片；29/32/35/39镜按v07完整补渲受影响的采样帧；其他三维摄影/调度/对白与v06不变。",
+  "source_sampled_images": 4148,
+  "output_frames": 7599,
+  "seconds": 316.625,
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 384,
+        "height": 216,
+        "r_frame_rate": "24/1",
+        "nb_frames": "7599"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "22050",
+        "r_frame_rate": "0/0",
+        "nb_frames": "6819"
+      }
+    ],
+    "format": {
+      "duration": "316.625000"
+    }
+  },
+  "sha256": "163bd59de4151100a63b2afdf1f6e5f3d643bb3a8a1e97389f6f9c0608cbc04e",
+  "whole_file_decode_ok": true,
+  "sampling": "常规段每2帧采样（12fps源），全部切镜边界及指定攻击/接触/翻跟斗区间保留实际24fps帧点；按原时间输出24fps，不放慢动作。",
+  "post_transition": "41镜开头12帧：同工程歌舞机位与幕墙画面的0.5秒叠化；三维相机切镜本身为硬切。",
+  "limitations": "Workbench低清384x216，无真实Eevee景深/投光；仅临时对白与拍点，非正式歌曲、成片或最终Seedance参考。完整解码不等于人类整片实时观看听音验收。"
+}

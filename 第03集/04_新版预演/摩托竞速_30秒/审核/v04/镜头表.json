@@ -1,0 +1,142 @@
+[
+  {
+    "shot": 1,
+    "name": "穿越机俯冲追入",
+    "start_frame": 1,
+    "end_frame": 72,
+    "duration": 3,
+    "lens_mm": 22,
+    "pov": "红车",
+    "intent": "从后上方俯冲到贴地侧后，建立两车并跑与高速"
+  },
+  {
+    "shot": 2,
+    "name": "贴地前轮抢位",
+    "start_frame": 73,
+    "end_frame": 120,
+    "duration": 2,
+    "lens_mm": 24,
+    "pov": "红车",
+    "intent": "0.18米机位跟前轮，路面快速擦过，读出抢位"
+  },
+  {
+    "shot": 3,
+    "name": "红车肩后看对手",
+    "start_frame": 121,
+    "end_frame": 180,
+    "duration": 2.5,
+    "lens_mm": 25,
+    "pov": "红车",
+    "intent": "肩后近跟，看蓝车向前压过，制造追赶压力"
+  },
+  {
+    "shot": 4,
+    "name": "低位双车迎面",
+    "start_frame": 181,
+    "end_frame": 240,
+    "duration": 2.5,
+    "lens_mm": 32,
+    "pov": "红车",
+    "intent": "低位正面偏左，压缩两车距离，蓝车领先"
+  },
+  {
+    "shot": 5,
+    "name": "穿越机钻入车缝",
+    "start_frame": 241,
+    "end_frame": 300,
+    "duration": 2.5,
+    "lens_mm": 20.0,
+    "pov": "红车",
+    "intent": "由两车后上方俯冲钻入间隙，向前看窄通道"
+  },
+  {
+    "shot": 6,
+    "name": "贴地护栏险距",
+    "start_frame": 301,
+    "end_frame": 336,
+    "duration": 1.5,
+    "lens_mm": 20.0,
+    "pov": "红车",
+    "intent": "护栏与红车之间的贴地窄缝，前景墙面及红车车轮夹住画面"
+  },
+  {
+    "shot": 7,
+    "name": "车手受压反应",
+    "start_frame": 337,
+    "end_frame": 384,
+    "duration": 2,
+    "lens_mm": 38,
+    "pov": "红车",
+    "intent": "前侧近景看头盔和肩部，短暂摆动后稳住"
+  },
+  {
+    "shot": 8,
+    "name": "低位车身修正",
+    "start_frame": 385,
+    "end_frame": 444,
+    "duration": 2.5,
+    "lens_mm": 21.0,
+    "pov": "红车",
+    "intent": "赛道内侧低位侧后跟拍，完整读出红车倾斜回正，离开路肩"
+  },
+  {
+    "shot": 9,
+    "name": "穿越机看突围线",
+    "start_frame": 445,
+    "end_frame": 504,
+    "duration": 2.5,
+    "lens_mm": 24,
+    "pov": "红车",
+    "intent": "从上方斜后压低，看红车转向空隙及蓝车领先"
+  },
+  {
+    "shot": 10,
+    "name": "压低身体最后蓄力",
+    "start_frame": 505,
+    "end_frame": 564,
+    "duration": 2.5,
+    "lens_mm": 42,
+    "pov": "红车",
+    "intent": "近距离前侧压进，收肩伏低，蓄力后释放"
+  },
+  {
+    "shot": 11,
+    "name": "贴地轮胎爆发",
+    "start_frame": 565,
+    "end_frame": 600,
+    "duration": 1.5,
+    "lens_mm": 22,
+    "pov": "红车",
+    "intent": "0.18米低位随前轮，红车加速追上对手"
+  },
+  {
+    "shot": 12,
+    "name": "穿越机冲出拉升",
+    "start_frame": 601,
+    "end_frame": 636,
+    "duration": 1.5,
+    "lens_mm": 23,
+    "pov": "红车",
+    "intent": "低位侧后急追后拉升，将领先关系揭示出来"
+  },
+  {
+    "shot": 13,
+    "name": "低角度红车冲线",
+    "start_frame": 637,
+    "end_frame": 678,
+    "duration": 1.75,
+    "lens_mm": 25.0,
+    "pov": "红车",
+    "intent": "赛道内侧低位侧后跟拍，两车与终点线同框，红车先过线"
+  },
+  {
+    "shot": 14,
+    "name": "高位揭示胜负",
+    "start_frame": 679,
+    "end_frame": 720,
+    "duration": 1.75,
+    "lens_mm": 24,
+    "pov": "红车",
+    "intent": "短暂高位回收，保留两车差距，完成情绪释放"
+  }
+]

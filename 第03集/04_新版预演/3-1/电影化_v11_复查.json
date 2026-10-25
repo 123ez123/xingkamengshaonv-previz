@@ -1,0 +1,22 @@
+{
+  "reopened": true,
+  "v10_full_audit": "电影化_v10_审核.json",
+  "revised_shot10_frames": 89,
+  "shot10_issues": [],
+  "projectile_conservative_contact_samples": [
+    {
+      "frame": 950,
+      "ball": "球茎_02_高速路径占位",
+      "actor_part": "男生A_头",
+      "expanded_ellipsoid_metric": 0.4452015184476146
+    },
+    {
+      "frame": 966,
+      "ball": "球茎_04_高速路径占位",
+      "actor_part": "男生B_身体",
+      "expanded_ellipsoid_metric": 0.9833274817002006
+    }
+  ],
+  "focus_pan_note": "488—544帧按物距过渡，已移除摄影机附近虚焦跳变",
+  "sounds": 9
+}

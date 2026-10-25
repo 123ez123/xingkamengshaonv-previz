@@ -1,0 +1,925 @@
+{
+  "date": "2026-10-13",
+  "target": "D:\\KIMI\\星卡梦少女真人剧",
+  "files": [
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/教室_S01_正常_精校母版.blend",
+      "bytes": 142282458,
+      "sha256": "486FBCCF9B38B28E586A3C0BCE7182484B05135AAA7A06071FA405125F1365C0",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\classroom_white_v02.blend"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/README_精校说明.md",
+      "bytes": 4033,
+      "sha256": "357A7A11777D625C877834C7150E9FE2D6684A2D193D25F373F37299D394EF75",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\README_精校说明.md"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/layout.json",
+      "bytes": 30453,
+      "sha256": "EF34B1F40DE24BC2618D5B8DE24E35BCC6D411FE9F4B67A9D9AE63FCA1D4CE59",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\layout.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/furniture_positions.csv",
+      "bytes": 1269,
+      "sha256": "75C304DC383F0DAAF7ABF0B27669F590465E7197A2FC56CE93620D044835DDD3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\furniture_positions.csv"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/floor_plan.png",
+      "bytes": 79385,
+      "sha256": "6D63C7D96AD452E3B3E5D2BD99241E0123876C2FC78A2D9A97F8BBB22FF211DF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\floor_plan.png"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/review_sheet.jpg",
+      "bytes": 648709,
+      "sha256": "C470DE656A3C8B3E9117E588F473638B890C89C55224C887939FC05253D5A837",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\review_sheet.jpg"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/saved_scene_audit.json",
+      "bytes": 385,
+      "sha256": "4553289E92CDDA66ACF4DC131E243E62418B493DB5E6807740017D1806B54021",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\saved_scene_audit.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/精校依据/observations.json",
+      "bytes": 19530,
+      "sha256": "B5852374A0AF352B52DDB44C51345CA62B7AA3523108981B190F90F477A7A85B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\calibration\\observations.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/精校依据/reference_metadata.json",
+      "bytes": 651,
+      "sha256": "C24296E8DE9D8A0538E1FE990B9CE8C1F609829FE810392FC25291B4864EE0FD",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\calibration\\reference_metadata.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S01_正常教室/精校依据/reprojection_report.json",
+      "bytes": 1933,
+      "sha256": "228746548F248A7FFB5E1F9E95BF24E274496C5698460C81BCD49F59E4215132",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_reference_v02\\calibration\\reprojection_report.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/教室_S02_打斗后_后门关闭母版.blend",
+      "bytes": 143835704,
+      "sha256": "FDED2559A76DCD486D1FAE5B32CC72123644EDA2795036D78079AF5D5B5759E3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\classroom_S02_postfight_v02_rear_door_closed.blend"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/README_状态复用.md",
+      "bytes": 1801,
+      "sha256": "594846982783F3308F3EA9F2483DC0F248543D8C2355F98984686CC3DB5182DB",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\README_状态复用.md"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/state_layout.json",
+      "bytes": 339031,
+      "sha256": "7EB2C3AACD35B3F29EB63DF9D4B4A1DF32B1B77081F85314879BD1745934A21C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\state_layout.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/furniture_positions_S02.csv",
+      "bytes": 5061,
+      "sha256": "7FB0550A8F6EB96A27ADDB3C4B6E5C1DE2A168FDE90BB4F886B2A6C45A197A64",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\furniture_positions_S02.csv"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/floor_plan.png",
+      "bytes": 111383,
+      "sha256": "03A414ABF7C601BECAC19CBD62B32DC2014857E9B40A7FD3FB1D8548AE3192B9",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\floor_plan.png"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/review_sheet.jpg",
+      "bytes": 444928,
+      "sha256": "7011F673A861EA8DD63376730CF55B41CCDEB5456749FF94A13231D33D4FC213",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\review_sheet.jpg"
+    },
+    {
+      "relative": "第03集/03_场景母版/S02_打斗之后/rear_door_closed_audit.json",
+      "bytes": 452,
+      "sha256": "DA26F68CDC21E32BD20C579173176F039DAE15411303A837BDCE01B2B9E9FF0C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\rear_door_closed_audit.json"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/S02_打斗后参考.png",
+      "bytes": 1551691,
+      "sha256": "CD0532AA7412AFACE96F17F4F94D9D6D84A256739B7E5278AC34FF800B13DCFC",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\classroom_S02_postfight_v02\\references\\S02_reference.png"
+    },
+    {
+      "relative": "第03集/03_场景母版/角色代理与初始站位/第03集_3-1_人物站位审核_v01.blend",
+      "bytes": 147501319,
+      "sha256": "DB42DF917B1BD89B378D17368C4A81969F1CA4C0C79AEDAB3E169243519CAE28",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\第03集_3-1_人物站位审核_v01.blend"
+    },
+    {
+      "relative": "第03集/03_场景母版/角色代理与初始站位/README_站位审核.md",
+      "bytes": 2947,
+      "sha256": "BE0331D851979B09434D0F0ABC801F3E197C50E2B5B4B40C09ED53B897BDC965",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\README_站位审核.md"
+    },
+    {
+      "relative": "第03集/03_场景母版/角色代理与初始站位/blocking_layout.json",
+      "bytes": 218192,
+      "sha256": "BC1A648768C481A40C7393E85549E1D6B81C1C950EDBBE1166AB95018E26582B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\blocking_layout.json"
+    },
+    {
+      "relative": "第03集/03_场景母版/角色代理与初始站位/floor_plan.png",
+      "bytes": 106838,
+      "sha256": "C9370EC3FE8173A2F9F616A30C07D513701CE7C60E2B50B6C8B670151404F03E",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\floor_plan.png"
+    },
+    {
+      "relative": "第03集/03_场景母版/角色代理与初始站位/review_sheet.jpg",
+      "bytes": 511669,
+      "sha256": "25502AE7A50FFC2AEA3D5BF59EDFABE1A422099268E13661F5A4F9C409DE7191",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\review_sheet.jpg"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景01_三四分之三看英语角.png",
+      "bytes": 27446083,
+      "sha256": "BCE28AED5610E53D02D505ED38F50B54C9B669E06262ED6137BCB8863EBF7471",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景01_三四分之三看英语角.png"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景02_三四分之三看黑板.png",
+      "bytes": 17163274,
+      "sha256": "63DFDD940B35B61222AD3FD2DF1B50725E58E42BCF498CB1522D7B25F501E451",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景02_三四分之三看黑板.png"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景03_看门与走廊侧.png",
+      "bytes": 19078911,
+      "sha256": "0C8103101D24348D33391E237E18B3F9BC088F1AF10B0DCC341626BBC907A232",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景03_看门与走廊侧.png"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景04_看窗与黑板侧.png",
+      "bytes": 27750231,
+      "sha256": "C6E8C77F9AA9E1EB93E06732DE311F88647FB7B2480BE83900C9948F338F79DA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景04_看窗与黑板侧.png"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景05_黑板正面.png",
+      "bytes": 19760326,
+      "sha256": "1C1ADDE674EE6EFEA388934E1E636F7D5C65A11E5A9D7E382AAA00296806E678",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景05_黑板正面.png"
+    },
+    {
+      "relative": "第03集/02_资产/场景参考/教室背景06_英语角正面.png",
+      "bytes": 30572568,
+      "sha256": "088136CF6A98D2CC177308AB26F21C87EE0B69F3F03A94C6FB7F7D4A15B7FD51",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\教室背景06_英语角正面.png"
+    },
+    {
+      "relative": "第03集/02_资产/角色参考/角色参考_桃子双精灵粉桃真人图.png",
+      "bytes": 588297,
+      "sha256": "11A6BD168BD486889F6A7A08D6D36B3208B478515FABC9EEA7B6311CF53859FA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\角色参考_桃子双精灵粉桃真人图.png"
+    },
+    {
+      "relative": "第03集/02_资产/角色参考/角色参考_桃子双精灵造型图.png",
+      "bytes": 819976,
+      "sha256": "2F06B5E2F7B4848C3700846BA18D266521B21788E5A68AC31D6C5EE5B7F67C4C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\资产参考图\\角色参考_桃子双精灵造型图.png"
+    },
+    {
+      "relative": "第03集/02_资产/人物站位参考/人物正面参考.png",
+      "bytes": 819976,
+      "sha256": "2F06B5E2F7B4848C3700846BA18D266521B21788E5A68AC31D6C5EE5B7F67C4C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物正面参考.png"
+    },
+    {
+      "relative": "第03集/02_资产/人物站位参考/人物站位参考.png",
+      "bytes": 1741848,
+      "sha256": "E3F75FCA5C4E36E8062BFB106194D6EB9F80D3370BE73C1EEF6B875A19050BB5",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物站位参考.png"
+    },
+    {
+      "relative": "第03集/02_资产/人物站位参考/人物背向参考.png",
+      "bytes": 1895682,
+      "sha256": "419DEB0E08CB3E988197B4D3086F15D1FF45AE2C09D418CC0409832D815C353C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\人物背向参考.png"
+    },
+    {
+      "relative": "第03集/02_资产/人物站位参考/补充_左右与肩宠.png",
+      "bytes": 588297,
+      "sha256": "11A6BD168BD486889F6A7A08D6D36B3208B478515FABC9EEA7B6311CF53859FA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_blocking_v01\\references\\补充_左右与肩宠.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/第03集_3-1_Seedance简化调度版v04.blend",
+      "bytes": 152407350,
+      "sha256": "767DA6579159069DE873AD1AC0D4A15840C9EB70E9AB92DF837F80586B85E9FF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\第03集_3-1_Seedance简化调度版v04.blend"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/简化调度版说明.md",
+      "bytes": 1342,
+      "sha256": "AACC96FFD024AD895C517509DE66024A5473D4F616D422D2FF2866BDF2B2D4F7",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\简化调度版说明.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/简化调度检查.json",
+      "bytes": 437,
+      "sha256": "4D8DE68A8B7F411AA0801406C8875DBC7C6D4B32713FBEFB60A8387F7685133A",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\简化调度检查.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/animation_manifest.json",
+      "bytes": 271138,
+      "sha256": "A8FD3BCCD27D5AB1FF23B45D704C80C28ECB469B454720C5BF9702BFF2BF0A8A",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\animation_manifest.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0096.png",
+      "bytes": 603100,
+      "sha256": "22A469982F2C66106AF42F3986FCBDEE7EB54D24DBA161CD013649DB748DA326",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0096.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0138.png",
+      "bytes": 548385,
+      "sha256": "600CF0B9E3218BFE54D105255E2CF5253AEFEDA03E51DE69F51803E504FB7A57",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0138.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0250.png",
+      "bytes": 551502,
+      "sha256": "3E8F911D792676FC4EF76AA8110C9E8F15E13532E03CB3E7BC3756D24B14E2E8",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0250.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0297.png",
+      "bytes": 503307,
+      "sha256": "FBC6E660353D88F4E6A1BB540A78601501A9ABD3772430972438FD54E3364BBE",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0297.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0421.png",
+      "bytes": 610559,
+      "sha256": "A561246BDFF90C765677E22A7CF1479D280AF469ABBDADFCBC5B2973C7C0B0A1",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0421.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0526.png",
+      "bytes": 494840,
+      "sha256": "71834F1C2530490CFA939D32182B471241C9ECAB9FFA63F37AABA30073719E56",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0526.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0656.png",
+      "bytes": 548530,
+      "sha256": "37229958AD8B8538B22F4EE1BE30A5D2C1916E3643246C2554B37F213A3C8A0D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0656.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0672.png",
+      "bytes": 546787,
+      "sha256": "F926BD895FF54887D061DAB469503E99DEDC23C5A017487661CC6CAD3AE25FEF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0672.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0673.png",
+      "bytes": 560846,
+      "sha256": "CC4C998E3DF2CF85179F0352461357303F10B47B4810DA52D49C0964377A437D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0673.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0684.png",
+      "bytes": 561485,
+      "sha256": "F7EFD1A0781AD58C4ED709162EA62F8F736344B655D89214BAF747C261ED4730",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0684.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0722.png",
+      "bytes": 475210,
+      "sha256": "628CCC8AAEA98995E76113EF05FD50FF6D4DBB6AE98638BBF6A64472128154D0",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0722.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0787.png",
+      "bytes": 480879,
+      "sha256": "D8229E03B8BD51F012F2A36F45F4986729F5FD710DB702C4CE14CF42E59195A6",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0787.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0851.png",
+      "bytes": 575074,
+      "sha256": "182EBA29B74B84FC420651F44FCC3AA641D6E1EDF68CEEE36CE3A0C29F571B48",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0851.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0900.png",
+      "bytes": 583713,
+      "sha256": "97C9F223D9D66BF5201ECD076F184AD9B94647D0EC14E4A710A23954D9541922",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0900.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0930.png",
+      "bytes": 514887,
+      "sha256": "812807B850533C37AEA99CC23A5173D6D27B79393F062B0A04227147A9020CDF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0930.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_0972.png",
+      "bytes": 556236,
+      "sha256": "3E0BCBA316103141A99C8C1FE69205AFEEEB525BEA99E4FF8FD67A62464321F5",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_0972.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1009.png",
+      "bytes": 588395,
+      "sha256": "2F56B7ADE53DE335F51BC53505DC009E32C8C7BD7DDB6834E2253BDC009377A9",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1009.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1028.png",
+      "bytes": 583540,
+      "sha256": "1D836101601C5CFED1CE66CF531C0427CE743E461972748ED424AC71A504E857",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1028.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1044.png",
+      "bytes": 567798,
+      "sha256": "1BD3DD41CE0EBA88EDDDFE86E355A6CC5272BBEE804ACC651ADEAA539869C1B6",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1044.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1060.png",
+      "bytes": 482616,
+      "sha256": "DF35BAE3F9C91C28FF24FC478F458DC5D321F69BAD50B4F4965FEE5794F76898",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1060.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1090.png",
+      "bytes": 529951,
+      "sha256": "84EE877C3A2D066125AF1862A12049E2CC54D48DADDAF27E2D0D6958D719215C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1090.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1116.png",
+      "bytes": 590152,
+      "sha256": "A74651D4C905AF26AE9FD13E7EE79445AF49158691FA667BED764126E7C43CB8",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1116.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1146.png",
+      "bytes": 521591,
+      "sha256": "E07CA3F35E34CAC04191C24A066B29A76ABD5E864A0503BACD5F88BC1FE34E57",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1146.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1170.png",
+      "bytes": 489627,
+      "sha256": "5539352EDBA44393507D0ECC8C4BA5DAE91ADA9C00E4A808AC11CFBC122E7CCD",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1170.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/frame_1215.png",
+      "bytes": 575999,
+      "sha256": "8B38B417E8AC06655DC985C70E4856F668BDF3D76A452D4712F6C8ADFF54D3CA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\frame_1215.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/probe_12A_A.png",
+      "bytes": 585506,
+      "sha256": "83A6D56FF436F5C3C05599DED52F4819362473BD2A59CAA02D794CF5CA59750B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\probe_12A_A.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/probe_12A_B.png",
+      "bytes": 578058,
+      "sha256": "5EA414BB377731F9FA2EEC3F8AB65119E2BD97793AB64C4F90F39110FC55A0E3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\probe_12A_B.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/probe_12A_C.png",
+      "bytes": 588628,
+      "sha256": "7E9242DED52451501A5E59CFFB2A444B0CAAAD7B676799156786187C2F9E7E13",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\probe_12A_C.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/probe_12A_D.png",
+      "bytes": 562542,
+      "sha256": "97E73A75EB5CC721B0D1978028208F755F0FB81A5CABCF65BB7DE69C43D851A1",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\probe_12A_D.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/最终审核图/probe_12A_E.png",
+      "bytes": 557095,
+      "sha256": "C0377C61C3183E290B32AD06FDCE49C6FC7F669FD9793B1678FBE4B06733A143",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc01_final_v04\\qa_stills\\probe_12A_E.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/EP03_3-1_v04_01_28s.mp4",
+      "bytes": 9987589,
+      "sha256": "B26ED012861EFDAF94BFAEF9DB429E1FC59E0B617D23785C98B89E8424E0257D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\EP03_3-1_v04_01_28s.mp4"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/EP03_3-1_v04_02_23s25.mp4",
+      "bytes": 10066252,
+      "sha256": "75DBC65499EA76E5A1BBF66EC00723A6D848441328BE24159DC31CC5554F466F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\EP03_3-1_v04_02_23s25.mp4"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/第一段_Seedance提示词.txt",
+      "bytes": 5341,
+      "sha256": "BABAB892E58BE016D8E054850602F2C684134CE410456C746F4A4C7D1701E111",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\第一段_Seedance提示词.txt"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/第二段_Seedance提示词.txt",
+      "bytes": 5593,
+      "sha256": "CCECBCB5BF6F2C0D11E0A21EDA84891BB6D05CC5D90C09F7AC88ADC81F375940",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\第二段_Seedance提示词.txt"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/使用说明与上传清单.md",
+      "bytes": 3537,
+      "sha256": "E332D8889AABE5026CFA4983704C6B414F82B87D47A24FBE8DEFE00176E62A41",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\使用说明与上传清单.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-1/Seedance双段交付/导出检查.json",
+      "bytes": 1143,
+      "sha256": "A7A16FA354B6AA898A4AA3944EEC77A6550FD0EBE33B343DD940A18E7D88750D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\exports\\ep03_sc01_seedance_two_parts_v04\\导出检查.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/第03集_3-3_摄影机预演_临时对白_v17.blend",
+      "bytes": 147615630,
+      "sha256": "9BC318B4A7FA2661EFF21D6343F4C48854A94AA52E69B8F3DDFD55B7465877C8",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\第03集_3-3_摄影机预演_临时对白_v17.blend"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/第03集_3-3_人物走位_v06.blend",
+      "bytes": 144072967,
+      "sha256": "6C4EF14B9187485B55366A770CC04EF9328029CA3F2716E9947A397B1C68BEF6",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\第03集_3-3_人物走位_v06.blend"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/3-3_导演分镜讨论_v01.md",
+      "bytes": 12452,
+      "sha256": "AFE6617B65479BE858BDEE533546AA76A23DE3538AD817B8D0B88537DBC7E07D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\3-3_导演分镜讨论_v01.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/摄影机镜头清单_v15.json",
+      "bytes": 11774,
+      "sha256": "C15A6D38F3D0679C8F9049B82349505FE9CF24846A70D9EB694D588F659A6575",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机镜头清单_v15.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/摄影机审核说明_v15.md",
+      "bytes": 2216,
+      "sha256": "A98C73BF3EFE0E5A323ECDF91B104B0912E3881C35B4403606BDF42C76BD0BA0",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机审核说明_v15.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/摄影机终检_v15.json",
+      "bytes": 12251,
+      "sha256": "5A225BBBF557DA4B036603C16EFE1A0BAEB7A0AE258868E147A56B04E4CF198B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检_v15.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/走位清单_v06.json",
+      "bytes": 2082,
+      "sha256": "6AE27095D9AA3070A221B002538E1571D7E5673447125577394B487F764616DF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\走位清单_v06.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/走位审核说明_v06.md",
+      "bytes": 1905,
+      "sha256": "9AFDCF9E14BBAA15F8F70F54414C87E1427FC02EEA53E584130E8713FE5AB7A7",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\走位审核说明_v06.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白清单_v01.json",
+      "bytes": 7658,
+      "sha256": "EFB3C0CFBCA7ED684063E3CF04105941835E34D26D77494A71F2855BD75C20E2",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白清单_v01.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白使用说明_v17.md",
+      "bytes": 1558,
+      "sha256": "3590BA5A17FB37440FFB813DACA482E4D7ED555B9425E53E9ED85E22A4C01834",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白使用说明_v17.md"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白打包报告_v17.json",
+      "bytes": 226,
+      "sha256": "E74D9F5F3E81488DE4E8E56F47E05E642F3F3D496522A7A29ED27618090C85EC",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白打包报告_v17.json"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D001.wav",
+      "bytes": 95976,
+      "sha256": "EDC75087EF815805743A1BF16FCDB2C180FA940F8FF6EA5FE60510AEEFCF734C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D001.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D002.wav",
+      "bytes": 220880,
+      "sha256": "27C301561F142773C54065552A2EA6777620C2DF12CF60A74EB9C96C081A135D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D002.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D003.wav",
+      "bytes": 96334,
+      "sha256": "BDFCBC9CE3C19983099356AA2D2E9CBED320928236724D09427947D62E660A45",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D003.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D004.wav",
+      "bytes": 55680,
+      "sha256": "A7F546C884382F84BEDE8BFEAA6D589E78D21D69FA93579DAE45E01A90A8B50F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D004.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D005.wav",
+      "bytes": 71654,
+      "sha256": "F45C4EF5F86C2D4E36A573590A0B03B4E5105836212850B056ACC9F20E5092F7",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D005.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D006.wav",
+      "bytes": 154640,
+      "sha256": "0E39998CB7C372ED478CFC53B7A54B5C98E857C778DB04EDC2750766FA1BC4BA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D006.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D007.wav",
+      "bytes": 135724,
+      "sha256": "2530F4659E91AB169DC063E374D8743CB41225F22725A5747DBDF8D42121B1DB",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D007.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D008.wav",
+      "bytes": 149196,
+      "sha256": "91368434ACA3E60D069ADAAFA8BFE2D3545C4CBC2F22D41C8873F4B7403FEF59",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D008.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D009.wav",
+      "bytes": 150548,
+      "sha256": "B54636A5DE32042F3029D689672200CC6CFE9E1FAE6E096447EF549CA379B165",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D009.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D010.wav",
+      "bytes": 55680,
+      "sha256": "A7F546C884382F84BEDE8BFEAA6D589E78D21D69FA93579DAE45E01A90A8B50F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D010.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D011.wav",
+      "bytes": 34594,
+      "sha256": "C6FFFAA3636EAAEE6B6843E446DAF2227459F290E4E07453C214B9C70CA5649D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D011.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D012.wav",
+      "bytes": 38492,
+      "sha256": "1B0C53C3D95D009DDA9D00DBDC89FA27B7FF59EBB3AC447929C76AEACCB1E3E6",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D012.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D013.wav",
+      "bytes": 73448,
+      "sha256": "28845D6052763308312E92928BAC413F48195F0DA6399142A8970C973B37AE63",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D013.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D014.wav",
+      "bytes": 182574,
+      "sha256": "F4766DDF76F2416DFA2F5BA65ECC739B42D4CFD4AE562EFF0F4E4A9F527EF65A",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D014.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D015.wav",
+      "bytes": 128888,
+      "sha256": "10367D4E9F3F5732BC61FEB03BBA1F918DDA2F3240F637C88B2F4BF78DD586F3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D015.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D016.wav",
+      "bytes": 142698,
+      "sha256": "8A1B15FF849061E2A9AC3C6CC694927493B6804600CD8D559E6617E54C8964E8",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D016.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D017.wav",
+      "bytes": 127234,
+      "sha256": "2C3F9C20DE9E56396D685BE3C2793C00BEEB085E72C30B6E69C2A24DFDF4573B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D017.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D018.wav",
+      "bytes": 171492,
+      "sha256": "0A2888E03BEA4BCB746D8AC72319B961ACC8B0006DAF53A68D1D3595AB20C854",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D018.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D019.wav",
+      "bytes": 128118,
+      "sha256": "636BF75A7EB79B4A23B3034966617C723EEC0639B0A3AB91FDE94008BBDF8095",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D019.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D020.wav",
+      "bytes": 103064,
+      "sha256": "FAC30BAEEAEC6E1CA5AA4989F51F06816E01302631EFCD5628FB79AE9544023F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D020.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D021.wav",
+      "bytes": 82558,
+      "sha256": "10C2451CBB084E053B40E73A9C50DFFC488EA93568427872AC32748D1360F03F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D021.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D022.wav",
+      "bytes": 58392,
+      "sha256": "1824EDEE8305A9218CEFCC51F06C145277FF19A93A16FA8283D616C865FE8B09",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D022.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D023.wav",
+      "bytes": 36626,
+      "sha256": "8255242B961A49BB7EC70E04DC5C44AA0F65BDE3F05B9B837C63FC4DF8832647",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D023.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D024.wav",
+      "bytes": 74998,
+      "sha256": "9FADD44FA4D1F3ECE18E367F0D9FA8133D66809C6E2BA435078621141132799F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D024.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D025.wav",
+      "bytes": 111096,
+      "sha256": "16BFF1BB7AD6B3D757B2A8118685AC184D444388680BAEACAEF3095A9700F855",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D025.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D026.wav",
+      "bytes": 99830,
+      "sha256": "06AC6FED71038D7376FEBE0AA49C60E78465334ACE39CAEC748DEFC39AC4A41E",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D026.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D027.wav",
+      "bytes": 223876,
+      "sha256": "8207B81DD739288E46FE40963A89F634F16A825CA557C3F1244A1E476FDBFE0D",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D027.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D028.wav",
+      "bytes": 63118,
+      "sha256": "2A49CC455AC4CB2BD0D6A160BF0853E473DD4C4F9DD602B89824EEACE53B1444",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D028.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D029.wav",
+      "bytes": 84098,
+      "sha256": "FE04EC08ECCFD710975D8564498C4A270C6730EE65B6751DAB46E1428737112B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D029.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D030.wav",
+      "bytes": 77770,
+      "sha256": "776D0B2B23681E1414B21CCF5ABB6F2CEA597034811779FA2292E83E4A8775ED",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D030.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D031.wav",
+      "bytes": 156688,
+      "sha256": "BBF4A650936F484562E138C881529963A59D840721F52411FB2A4E0CFDDCC860",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D031.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D032.wav",
+      "bytes": 102494,
+      "sha256": "0A3640ACC382189B5BB5742D0E1887F15DDF31948A27FD1EE34F4EDB553C5CDE",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D032.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D033.wav",
+      "bytes": 76586,
+      "sha256": "92CEC383EE9573E69EC813B5EB3E1952FFB05EDEB06D39F1DCA317A2CE777096",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D033.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D034.wav",
+      "bytes": 82078,
+      "sha256": "9EE2064B60A90095FF52BEEA2E3CFB87F3270B778B809E527B8615507AE0E369",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D034.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D035.wav",
+      "bytes": 80866,
+      "sha256": "0BF044BDBC27455A3333C626B51976282D411A637097AB16BBFADF219FA9BA0A",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D035.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D036.wav",
+      "bytes": 115006,
+      "sha256": "9EFF77AF050384DB28F84B86FC179F7F70074B2FC4EC3C0912BD0D172D258DE5",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D036.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D037.wav",
+      "bytes": 118826,
+      "sha256": "4EA05A3F8CFB7554DF5CE62616318FDA077B4330F7EDAF8C6AD9C34122BB4658",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D037.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D038.wav",
+      "bytes": 121582,
+      "sha256": "DC3AAAE452F03C42808B3419BA54209785A71DB1D11EBB00E318CBD13AAB22DB",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D038.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D039.wav",
+      "bytes": 196886,
+      "sha256": "C117DF223E8C3489F4F536879ADACE99B388FAD12C5C5FF6903C64C88B30E1EA",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D039.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D040.wav",
+      "bytes": 127660,
+      "sha256": "7BA289A8298EFC1437EDB603239DE9409CB3B40AE700F17EF28CE07658E0BD99",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D040.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D041.wav",
+      "bytes": 152384,
+      "sha256": "82746AB36FC0E0D55BF38D24C1FA92CC7EAC96C9F6C96D2E833359A46FFD38EF",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D041.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D042.wav",
+      "bytes": 336550,
+      "sha256": "459ED1A2415314EA13560C87475FC1C8F9872E9F99A5609F36A1F77D9FDD6E1B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D042.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D043.wav",
+      "bytes": 158968,
+      "sha256": "94E549179A3968E332360B5BEC9566291211544381E1C2954CF75D839E10C924",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D043.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D044.wav",
+      "bytes": 192686,
+      "sha256": "B0BB7B53776737387C9D07E19C48FA473B54798C9CFD30BFF258D5864C6CB85F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D044.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D045.wav",
+      "bytes": 109222,
+      "sha256": "7B4E4ED61C80399DDE611A2E5BDA1164FE2B33654F5C17DE6C3987C0747001F4",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D045.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D046.wav",
+      "bytes": 90760,
+      "sha256": "C907FE32283A52D2D3DA32A43A2F41CEAEA269A466846E631C61984B7D37AE1C",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D046.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/临时对白音频_v01/D047.wav",
+      "bytes": 142354,
+      "sha256": "92F334B683B955BD798562F65364560A32C58AE03FA888FD23DC0D6B3D8BDDC0",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\临时对白音频_v01\\D047.wav"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/01_后门打不开.png",
+      "bytes": 510603,
+      "sha256": "B728539F0F391653B9F8960D1D2B2A0AB5621C93CA1759AA8656BD27BC8AFC96",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\01_后门打不开.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/10_听见前门呼唤.png",
+      "bytes": 532619,
+      "sha256": "9FB7255137E508D3CB8C8A76AF3E0CC8FD636BD156451DBC71660A114531D00E",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\10_听见前门呼唤.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/11_粉桃领朋友入门.png",
+      "bytes": 596957,
+      "sha256": "F4EC09AB721D2E97ACFEDB6883882169D963FC746951E740BA594696850D7A46",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\11_粉桃领朋友入门.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/21_严诺一遭攻击闪避.png",
+      "bytes": 622003,
+      "sha256": "D4026F68AB88AF0271F96529285E77CA2E7205882DECD2D79A70F66BB022422B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\21_严诺一遭攻击闪避.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/33_拥抱与第一次停顿.png",
+      "bytes": 594018,
+      "sha256": "C45272671BEFF8125816D8468FA802FAA5382AA25F6EE47D151B54AEFBA7AC94",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\33_拥抱与第一次停顿.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/35_桃子看见严诺一脸伤.png",
+      "bytes": 584196,
+      "sha256": "C9943299D205250575DC8F764B034E618A3050C576414DD66A46E6BF54815EB1",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\35_桃子看见严诺一脸伤.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/39_托脸真心确认.png",
+      "bytes": 543385,
+      "sha256": "BD3FC7973746235E04584DA3C6DA77F2C68C10D6F140FCC3007BB7207B7084F3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\39_托脸真心确认.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/42_桃子主观扫视教室.png",
+      "bytes": 564105,
+      "sha256": "8F6D7BB263F48DA5F525713B5A349E470294632F9F47BB66C3E43BCAC01BAE37",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\42_桃子主观扫视教室.png"
+    },
+    {
+      "relative": "第03集/05_旧版参考/3-3/最终镜头审核图/46_男C举手机威胁.png",
+      "bytes": 669667,
+      "sha256": "6F98E973573FC69816A0E7F2271287E8F90CCF7D327F52E8FF2CF31CC0D4618A",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\projects\\ep03_sc03_previs_v01\\摄影机终检预览_v15\\46_男C举手机威胁.png"
+    },
+    {
+      "relative": "AGENTS.md",
+      "bytes": 1296,
+      "sha256": "96203122B5EAE8B91E29DFCB28960462C0BA5D66D3C6F69D03E3B3A7E2DA4515",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\AGENTS.md"
+    },
+    {
+      "relative": "README.md",
+      "bytes": 1404,
+      "sha256": "3B863F32AA453EC9E5341D70478686F95E43CA8C166BAA6713D88CAF77D5CABD",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\README.md"
+    },
+    {
+      "relative": "第03集/00_项目交接/工作规范_blockout-previz.md",
+      "bytes": 5604,
+      "sha256": "3755E234BEACA7F02E76FD55D07F288AC4DAC57E3D6394533DF34145077F4E0B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\00_项目交接\\工作规范_blockout-previz.md"
+    },
+    {
+      "relative": "第03集/00_项目交接/资产清单.csv",
+      "bytes": 8387,
+      "sha256": "6E5FF04C0751D51343C389D6AAD381B50B75A91BB5A33FE187B17EC41A6BC49B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\00_项目交接\\资产清单.csv",
+      "note": "Copied inventory updated from planned to verified status after successful copy."
+    },
+    {
+      "relative": "第03集/00_项目交接/重新开始说明.md",
+      "bytes": 3000,
+      "sha256": "00D778D334B3F613499ECFFB638715B5845C3F9A97AD1A26053CFEDF709B51F3",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\00_项目交接\\重新开始说明.md"
+    },
+    {
+      "relative": "第03集/00_项目交接/项目对接记录.md",
+      "bytes": 6232,
+      "sha256": "F68E1ABA0317DA4C3E9E43C9B8CB1DF71AB7524D298086D3E96FBB2DF00DE685",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\00_项目交接\\项目对接记录.md"
+    },
+    {
+      "relative": "第03集/01_剧本/制作改动与原文区别.md",
+      "bytes": 1062,
+      "sha256": "4343DD99806AE4C6BDD4573925016FB06F34004DFADD3FB3B3E072EB3D288D49",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\01_剧本\\制作改动与原文区别.md"
+    },
+    {
+      "relative": "第03集/01_剧本/第三集_原始剧本.md",
+      "bytes": 8699,
+      "sha256": "F2346549234830F084699C73B090D15EDB19E2927BB0CA858988954E38E5C29F",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\01_剧本\\第三集_原始剧本.md"
+    },
+    {
+      "relative": "第03集/02_资产/待补正式资产说明.md",
+      "bytes": 1417,
+      "sha256": "FDED58EA532D1E3BA54EB95B23B031D42D7F72BBFF3ED58C8499A947AAEC459B",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\02_资产\\待补正式资产说明.md"
+    },
+    {
+      "relative": "第03集/04_新版预演/README.md",
+      "bytes": 403,
+      "sha256": "67C85F8E7D63AAE4DCF510ADDB01628AA0E0C53650960AE49EF968BECE58E68E",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\04_新版预演\\README.md"
+    },
+    {
+      "relative": "第03集/AGENTS.md",
+      "bytes": 695,
+      "sha256": "5A644FB300A8E99FFD76670D7A46B9D15850A177E622AA888E734BC123298AC7",
+      "source": "D:\\KIMI\\blender-cinematic-layout-workpack\\migration\\ep03_restart_20261013\\docs\\第03集\\AGENTS.md"
+    }
+  ]
+}

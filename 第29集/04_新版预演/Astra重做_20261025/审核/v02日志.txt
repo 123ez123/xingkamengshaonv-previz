@@ -1,0 +1,10 @@
+00:02.172  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\第29集_Astra预演_v01.blend"
+D:\KIMI\星卡梦少女真人剧\第29集\04_新版预演\Astra重做_20261025\制作脚本\refine_v02.py:36: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  ma=bpy.data.materials.new('黑场_零发光');ma.use_nodes=True;nt=ma.node_tree;nt.nodes.clear();out=nt.nodes.new('ShaderNodeOutputMaterial');em=nt.nodes.new('ShaderNodeEmission');em.inputs[0].default_value=(0,0,0,1);nt.links.new(em.outputs[0],out.inputs[0])
+BlenderMCP addon registered
+信息: 已另存为 "第29集_Astra预演_v02.blend"
+V02 85
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

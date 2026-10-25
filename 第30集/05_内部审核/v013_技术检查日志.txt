@@ -1,0 +1,12 @@
+00:02.282  blend            | Read blend: "D:\KIMI\星卡梦少女真人剧\第30集\04_新版预演\E30_30-1_30-2_v013.blend"
+D:\KIMI\星卡梦少女真人剧\第30集\03_制作脚本\audit_motion_v013.py:11: DeprecationWarning: 'SoundStrip.frame_final_start' is expected to be removed in Blender 6.0
+  for st in s.sequence_editor.strips:out['strips'].append({'scene':s.name,'name':st.name,'start':st.frame_final_start,'end':st.frame_final_end,'mute':st.mute,'volume':st.volume})
+D:\KIMI\星卡梦少女真人剧\第30集\03_制作脚本\audit_motion_v013.py:11: DeprecationWarning: 'SoundStrip.frame_final_end' is expected to be removed in Blender 6.0
+  for st in s.sequence_editor.strips:out['strips'].append({'scene':s.name,'name':st.name,'start':st.frame_final_start,'end':st.frame_final_end,'mute':st.mute,'volume':st.volume})
+BlenderMCP addon registered
+PACKED_SOUND 26 26 ACTIVE 26
+FLAGS [('02_11', 0, 3, 2), ('02_18', 0, 0, 2)]
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

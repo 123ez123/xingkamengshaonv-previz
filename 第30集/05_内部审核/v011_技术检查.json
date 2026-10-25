@@ -1,0 +1,194 @@
+{
+  "file": "D:\\KIMI\\星卡梦少女真人剧\\第30集\\04_新版预演\\E30_30-1_30-2_v011.blend",
+  "libraries": [],
+  "images": 26,
+  "unpacked": [],
+  "scenes": [
+    {
+      "name": "30-1_精灵世界",
+      "frames": 812,
+      "seconds": 33.833333333333336,
+      "fps": 24,
+      "cameras": 10,
+      "cuts": 10
+    },
+    {
+      "name": "30-2_操场夜",
+      "frames": 2854,
+      "seconds": 118.91666666666667,
+      "fps": 24,
+      "cameras": 42,
+      "cuts": 44
+    }
+  ],
+  "closeups": [
+    {
+      "shot": "01_02",
+      "samples": 12,
+      "flagged": []
+    },
+    {
+      "shot": "01_03",
+      "samples": 56,
+      "flagged": []
+    },
+    {
+      "shot": "01_04",
+      "samples": 48,
+      "flagged": []
+    },
+    {
+      "shot": "01_05",
+      "samples": 48,
+      "flagged": []
+    },
+    {
+      "shot": "01_06",
+      "samples": 21,
+      "flagged": []
+    },
+    {
+      "shot": "01_07",
+      "samples": 9,
+      "flagged": []
+    },
+    {
+      "shot": "02_02",
+      "samples": 8,
+      "flagged": []
+    },
+    {
+      "shot": "02_07",
+      "samples": 6,
+      "flagged": []
+    },
+    {
+      "shot": "02_11",
+      "samples": 6,
+      "flagged": []
+    },
+    {
+      "shot": "02_15",
+      "samples": 24,
+      "flagged": []
+    },
+    {
+      "shot": "02_16",
+      "samples": 9,
+      "flagged": []
+    },
+    {
+      "shot": "02_17",
+      "samples": 18,
+      "flagged": []
+    },
+    {
+      "shot": "02_19",
+      "samples": 52,
+      "flagged": []
+    },
+    {
+      "shot": "02_21",
+      "samples": 36,
+      "flagged": []
+    },
+    {
+      "shot": "02_22",
+      "samples": 7,
+      "flagged": []
+    },
+    {
+      "shot": "02_23",
+      "samples": 6,
+      "flagged": []
+    },
+    {
+      "shot": "02_24",
+      "samples": 7,
+      "flagged": []
+    },
+    {
+      "shot": "02_25",
+      "samples": 8,
+      "flagged": []
+    },
+    {
+      "shot": "02_27",
+      "samples": 40,
+      "flagged": []
+    },
+    {
+      "shot": "02_29",
+      "samples": 13,
+      "flagged": []
+    },
+    {
+      "shot": "02_31",
+      "samples": 79,
+      "flagged": []
+    },
+    {
+      "shot": "02_31C",
+      "samples": 26,
+      "flagged": []
+    },
+    {
+      "shot": "02_33",
+      "samples": 32,
+      "flagged": []
+    },
+    {
+      "shot": "02_34",
+      "samples": 48,
+      "flagged": []
+    },
+    {
+      "shot": "02_35",
+      "samples": 68,
+      "flagged": []
+    },
+    {
+      "shot": "02_36",
+      "samples": 23,
+      "flagged": []
+    },
+    {
+      "shot": "02_36B",
+      "samples": 21,
+      "flagged": []
+    },
+    {
+      "shot": "02_36C",
+      "samples": 55,
+      "flagged": []
+    }
+  ],
+  "bursts": [
+    {
+      "old_seconds": [
+        6.7,
+        7.25
+      ],
+      "new_frames": [
+        81.4,
+        88.0
+      ],
+      "new_seconds": 0.27499999999999974,
+      "distance_m": 4.809602907234932,
+      "speed_m_s": 17.48946511721795
+    },
+    {
+      "old_seconds": [
+        16.6,
+        17.1
+      ],
+      "new_frames": [
+        196.2,
+        202.2
+      ],
+      "new_seconds": 0.25,
+      "distance_m": 1.788587645902854,
+      "speed_m_s": 7.154350583611416
+    }
+  ]
+}

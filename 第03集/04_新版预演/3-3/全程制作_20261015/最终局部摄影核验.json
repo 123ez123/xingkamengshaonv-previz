@@ -1,0 +1,59 @@
+{
+  "scope": "全场技术核验后，仅65/66/68摄影机与焦点改变，逐帧查三主脸在框。演员/动作/声音/时长不变。",
+  "checks": [
+    {
+      "shot": 65,
+      "frame": 3360,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 65,
+      "frame": 3399,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 65,
+      "frame": 3438,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 66,
+      "frame": 3439,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 66,
+      "frame": 3487,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 66,
+      "frame": 3535,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 68,
+      "frame": 3657,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 68,
+      "frame": 3712,
+      "height": 1.05,
+      "heads_in_frame": true
+    },
+    {
+      "shot": 68,
+      "frame": 3768,
+      "height": 1.05,
+      "heads_in_frame": true
+    }
+  ]
+}

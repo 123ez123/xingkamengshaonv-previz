@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "saved_scene_reopened": true,
+  "rear_hinge_Z_deg": 0,
+  "front_hinge_Z_deg": 67.99999733881295,
+  "only_rear_door_assembly_moved": true,
+  "changed_objects": [
+    "Door hinge 2",
+    "Open door leaf 2",
+    "Door raised panel 20.45",
+    "Door raised panel 21.2",
+    "Door raised panel 21.88",
+    "Door knob 2"
+  ],
+  "other_object_transforms_checked": 1084,
+  "source_S02_unchanged": true,
+  "errors": []
+}

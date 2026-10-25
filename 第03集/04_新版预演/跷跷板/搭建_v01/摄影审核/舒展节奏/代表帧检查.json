@@ -1,0 +1,269 @@
+[
+  {
+    "shot": 1,
+    "frame": 1
+  },
+  {
+    "shot": 1,
+    "frame": 54
+  },
+  {
+    "shot": 1,
+    "frame": 108
+  },
+  {
+    "shot": 2,
+    "frame": 109
+  },
+  {
+    "shot": 2,
+    "frame": 123
+  },
+  {
+    "shot": 2,
+    "frame": 137
+  },
+  {
+    "shot": 3,
+    "frame": 138
+  },
+  {
+    "shot": 3,
+    "frame": 161
+  },
+  {
+    "shot": 3,
+    "frame": 185
+  },
+  {
+    "shot": 4,
+    "frame": 186
+  },
+  {
+    "shot": 4,
+    "frame": 202
+  },
+  {
+    "shot": 4,
+    "frame": 218
+  },
+  {
+    "shot": 5,
+    "frame": 219
+  },
+  {
+    "shot": 5,
+    "frame": 251
+  },
+  {
+    "shot": 5,
+    "frame": 283
+  },
+  {
+    "shot": 6,
+    "frame": 284
+  },
+  {
+    "shot": 6,
+    "frame": 313
+  },
+  {
+    "shot": 6,
+    "frame": 343
+  },
+  {
+    "shot": 7,
+    "frame": 344
+  },
+  {
+    "shot": 7,
+    "frame": 359
+  },
+  {
+    "shot": 7,
+    "frame": 374
+  },
+  {
+    "shot": 8,
+    "frame": 375
+  },
+  {
+    "shot": 8,
+    "frame": 401
+  },
+  {
+    "shot": 8,
+    "frame": 427
+  },
+  {
+    "shot": 9,
+    "frame": 428
+  },
+  {
+    "shot": 9,
+    "frame": 454
+  },
+  {
+    "shot": 9,
+    "frame": 480
+  },
+  {
+    "shot": 10,
+    "frame": 481
+  },
+  {
+    "shot": 10,
+    "frame": 493
+  },
+  {
+    "shot": 10,
+    "frame": 506
+  },
+  {
+    "shot": 11,
+    "frame": 507
+  },
+  {
+    "shot": 11,
+    "frame": 512
+  },
+  {
+    "shot": 11,
+    "frame": 518
+  },
+  {
+    "shot": 12,
+    "frame": 519
+  },
+  {
+    "shot": 12,
+    "frame": 527
+  },
+  {
+    "shot": 12,
+    "frame": 535
+  },
+  {
+    "shot": 13,
+    "frame": 536,
+    "center_ray_first_hit": "下层地面"
+  },
+  {
+    "shot": 13,
+    "frame": 551,
+    "center_ray_first_hit": "下层地面"
+  },
+  {
+    "shot": 13,
+    "frame": 566,
+    "center_ray_first_hit": "下层地面"
+  },
+  {
+    "shot": 14,
+    "frame": 567
+  },
+  {
+    "shot": 14,
+    "frame": 572
+  },
+  {
+    "shot": 14,
+    "frame": 578
+  },
+  {
+    "shot": 15,
+    "frame": 579
+  },
+  {
+    "shot": 15,
+    "frame": 601
+  },
+  {
+    "shot": 15,
+    "frame": 623
+  },
+  {
+    "shot": 16,
+    "frame": 624
+  },
+  {
+    "shot": 16,
+    "frame": 653
+  },
+  {
+    "shot": 16,
+    "frame": 683
+  },
+  {
+    "shot": 17,
+    "frame": 684
+  },
+  {
+    "shot": 17,
+    "frame": 704
+  },
+  {
+    "shot": 17,
+    "frame": 724
+  },
+  {
+    "shot": 18,
+    "frame": 725
+  },
+  {
+    "shot": 18,
+    "frame": 738
+  },
+  {
+    "shot": 18,
+    "frame": 751
+  },
+  {
+    "shot": 19,
+    "frame": 752
+  },
+  {
+    "shot": 19,
+    "frame": 761
+  },
+  {
+    "shot": 19,
+    "frame": 771
+  },
+  {
+    "shot": 20,
+    "frame": 772
+  },
+  {
+    "shot": 20,
+    "frame": 780
+  },
+  {
+    "shot": 20,
+    "frame": 788
+  },
+  {
+    "shot": 21,
+    "frame": 789
+  },
+  {
+    "shot": 21,
+    "frame": 821
+  },
+  {
+    "shot": 21,
+    "frame": 854
+  },
+  {
+    "shot": 22,
+    "frame": 855
+  },
+  {
+    "shot": 22,
+    "frame": 917
+  },
+  {
+    "shot": 22,
+    "frame": 980
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "scene": "30-1_精灵世界",
+    "actor": "精灵A",
+    "layer": "精灵A_悬浮层",
+    "amplitude_m": 0.032,
+    "grounded_during_combat": false
+  },
+  {
+    "scene": "30-1_精灵世界",
+    "actor": "精灵B",
+    "layer": "精灵B_悬浮层",
+    "amplitude_m": 0.032,
+    "grounded_during_combat": false
+  },
+  {
+    "scene": "30-1_精灵世界",
+    "actor": "精灵C",
+    "layer": "精灵C_悬浮层",
+    "amplitude_m": 0.032,
+    "grounded_during_combat": false
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "苍冥夜",
+    "layer": "苍冥夜_悬浮层",
+    "amplitude_m": 0.065,
+    "grounded_during_combat": false
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "炮仗花精灵",
+    "layer": "炮仗花精灵_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "君子兰精灵",
+    "layer": "君子兰精灵_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "冰箭精灵",
+    "layer": "冰箭精灵_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "冰麒麟",
+    "layer": "冰麒麟_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "幽冥精灵",
+    "layer": "幽冥精灵_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "玄舞精灵",
+    "layer": "玄舞精灵_悬浮层",
+    "amplitude_m": 0.025,
+    "grounded_during_combat": true
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "粉桃",
+    "owner": "桃子",
+    "layer": "粉桃_位移表演层",
+    "beats": "警戒、撞盾缩退、祝福外侧弧跳、嘤鸣回应、认错安静、释然、各归主人怀中",
+    "avoid_face": "全程先向自己肩外侧位移，落怀后不再绕飞"
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "冰果",
+    "owner": "欧阳雪",
+    "layer": "冰果_位移表演层",
+    "beats": "警戒、撞盾缩退、祝福外侧弧跳、嘤鸣回应、认错安静、释然、各归主人怀中",
+    "avoid_face": "全程先向自己肩外侧位移，落怀后不再绕飞"
+  },
+  {
+    "scene": "30-2_操场夜",
+    "actor": "紫珞",
+    "owner": "严诺一",
+    "layer": "紫珞_位移表演层",
+    "beats": "警戒、撞盾缩退、祝福外侧弧跳、嘤鸣回应、认错安静、释然、各归主人怀中",
+    "avoid_face": "全程先向自己肩外侧位移，落怀后不再绕飞"
+  }
+]

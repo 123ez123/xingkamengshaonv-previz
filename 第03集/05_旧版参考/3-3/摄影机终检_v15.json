@@ -1,0 +1,625 @@
+{
+  "status": "PASS",
+  "shot_count": 46,
+  "frames": 6000,
+  "duration_s": 250,
+  "lens_range_mm": [
+    24,
+    85
+  ],
+  "physical_camera_moves_over_5cm": 29,
+  "rack_focus_shots": [
+    3,
+    19,
+    23,
+    35,
+    38,
+    46
+  ],
+  "handheld_shots": [
+    7,
+    15,
+    16,
+    21,
+    30,
+    36
+  ],
+  "shot_metrics": [
+    {
+      "shot": 1,
+      "seconds": 3,
+      "lens_mm": 85,
+      "move": "track",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -19.945
+    },
+    {
+      "shot": 2,
+      "seconds": 4,
+      "lens_mm": 35,
+      "move": "pull",
+      "travel_m": 0.22,
+      "dialogue_axis_side": -18.941
+    },
+    {
+      "shot": 3,
+      "seconds": 5,
+      "lens_mm": 50,
+      "move": "rack",
+      "travel_m": 0.153,
+      "dialogue_axis_side": -12.309
+    },
+    {
+      "shot": 4,
+      "seconds": 3,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.103,
+      "dialogue_axis_side": -5.858
+    },
+    {
+      "shot": 5,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "pan",
+      "travel_m": 0.251,
+      "dialogue_axis_side": -12.455
+    },
+    {
+      "shot": 6,
+      "seconds": 4,
+      "lens_mm": 24,
+      "move": "truck",
+      "travel_m": 0.2,
+      "dialogue_axis_side": -1.827
+    },
+    {
+      "shot": 7,
+      "seconds": 5,
+      "lens_mm": 35,
+      "move": "handheld",
+      "travel_m": 0.03,
+      "dialogue_axis_side": -6.695
+    },
+    {
+      "shot": 8,
+      "seconds": 7,
+      "lens_mm": 50,
+      "move": "pan",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -5.783
+    },
+    {
+      "shot": 9,
+      "seconds": 8,
+      "lens_mm": 35,
+      "move": "orbit",
+      "travel_m": 0.472,
+      "dialogue_axis_side": -9.822
+    },
+    {
+      "shot": 10,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "pan",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -0.388
+    },
+    {
+      "shot": 11,
+      "seconds": 5,
+      "lens_mm": 35,
+      "move": "pull",
+      "travel_m": 0.1,
+      "dialogue_axis_side": -0.547
+    },
+    {
+      "shot": 12,
+      "seconds": 5,
+      "lens_mm": 24,
+      "move": "push",
+      "travel_m": 0.28,
+      "dialogue_axis_side": -2.479
+    },
+    {
+      "shot": 13,
+      "seconds": 7,
+      "lens_mm": 50,
+      "move": "track",
+      "travel_m": 0.027,
+      "dialogue_axis_side": 0.865
+    },
+    {
+      "shot": 14,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "pull",
+      "travel_m": 0.083,
+      "dialogue_axis_side": -2.921
+    },
+    {
+      "shot": 15,
+      "seconds": 6,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.089,
+      "dialogue_axis_side": -1.042
+    },
+    {
+      "shot": 16,
+      "seconds": 8,
+      "lens_mm": 50,
+      "move": "handheld",
+      "travel_m": 0.014,
+      "dialogue_axis_side": 0.768
+    },
+    {
+      "shot": 17,
+      "seconds": 8,
+      "lens_mm": 85,
+      "move": "pull",
+      "travel_m": 0.08,
+      "dialogue_axis_side": -1.079
+    },
+    {
+      "shot": 18,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "push",
+      "travel_m": 0.12,
+      "dialogue_axis_side": 0.606
+    },
+    {
+      "shot": 19,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "rack",
+      "travel_m": 0.059,
+      "dialogue_axis_side": -0.93
+    },
+    {
+      "shot": 20,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "pan",
+      "travel_m": 0.008,
+      "dialogue_axis_side": -0.084
+    },
+    {
+      "shot": 21,
+      "seconds": 5,
+      "lens_mm": 35,
+      "move": "truck",
+      "travel_m": 0.347,
+      "dialogue_axis_side": 0.849
+    },
+    {
+      "shot": 22,
+      "seconds": 3,
+      "lens_mm": 85,
+      "move": "tilt",
+      "travel_m": 0.001,
+      "dialogue_axis_side": -0.405
+    },
+    {
+      "shot": 23,
+      "seconds": 6,
+      "lens_mm": 50,
+      "move": "rack",
+      "travel_m": 0.054,
+      "dialogue_axis_side": -4.926
+    },
+    {
+      "shot": 24,
+      "seconds": 5,
+      "lens_mm": 35,
+      "move": "pull",
+      "travel_m": 0.18,
+      "dialogue_axis_side": 1.177
+    },
+    {
+      "shot": 25,
+      "seconds": 6,
+      "lens_mm": 50,
+      "move": "pan",
+      "travel_m": 0.038,
+      "dialogue_axis_side": -5.384
+    },
+    {
+      "shot": 26,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.083,
+      "dialogue_axis_side": -0.968
+    },
+    {
+      "shot": 27,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.056,
+      "dialogue_axis_side": 0.07
+    },
+    {
+      "shot": 28,
+      "seconds": 4,
+      "lens_mm": 35,
+      "move": "push",
+      "travel_m": 0.25,
+      "dialogue_axis_side": -0.214
+    },
+    {
+      "shot": 29,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.096,
+      "dialogue_axis_side": 0.014
+    },
+    {
+      "shot": 30,
+      "seconds": 4,
+      "lens_mm": 35,
+      "move": "track",
+      "travel_m": 0.19,
+      "dialogue_axis_side": 1.524
+    },
+    {
+      "shot": 31,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "pull",
+      "travel_m": 0.173,
+      "dialogue_axis_side": -1.355
+    },
+    {
+      "shot": 32,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "truck",
+      "travel_m": 0.331,
+      "dialogue_axis_side": -0.515
+    },
+    {
+      "shot": 33,
+      "seconds": 5,
+      "lens_mm": 50,
+      "move": "orbit",
+      "travel_m": 0.217,
+      "dialogue_axis_side": -0.996
+    },
+    {
+      "shot": 34,
+      "seconds": 5,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.06,
+      "dialogue_axis_side": -0.179
+    },
+    {
+      "shot": 35,
+      "seconds": 5,
+      "lens_mm": 65,
+      "move": "rack",
+      "travel_m": 0.0,
+      "dialogue_axis_side": 0.193
+    },
+    {
+      "shot": 36,
+      "seconds": 9,
+      "lens_mm": 50,
+      "move": "handheld",
+      "travel_m": 0.027,
+      "dialogue_axis_side": -1.021
+    },
+    {
+      "shot": 37,
+      "seconds": 9,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.04,
+      "dialogue_axis_side": -0.178
+    },
+    {
+      "shot": 38,
+      "seconds": 9,
+      "lens_mm": 50,
+      "move": "rack",
+      "travel_m": 0.001,
+      "dialogue_axis_side": -1.0
+    },
+    {
+      "shot": 39,
+      "seconds": 9,
+      "lens_mm": 85,
+      "move": "truck",
+      "travel_m": 0.07,
+      "dialogue_axis_side": -0.751
+    },
+    {
+      "shot": 40,
+      "seconds": 8,
+      "lens_mm": 50,
+      "move": "pull",
+      "travel_m": 0.121,
+      "dialogue_axis_side": -1.158
+    },
+    {
+      "shot": 41,
+      "seconds": 8,
+      "lens_mm": 85,
+      "move": "truck",
+      "travel_m": 0.05,
+      "dialogue_axis_side": -0.724
+    },
+    {
+      "shot": 42,
+      "seconds": 7,
+      "lens_mm": 35,
+      "move": "pan",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -0.2
+    },
+    {
+      "shot": 43,
+      "seconds": 7,
+      "lens_mm": 85,
+      "move": "push",
+      "travel_m": 0.11,
+      "dialogue_axis_side": -0.409
+    },
+    {
+      "shot": 44,
+      "seconds": 4,
+      "lens_mm": 85,
+      "move": "pull",
+      "travel_m": 0.07,
+      "dialogue_axis_side": -0.931
+    },
+    {
+      "shot": 45,
+      "seconds": 4,
+      "lens_mm": 50,
+      "move": "pan",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -0.928
+    },
+    {
+      "shot": 46,
+      "seconds": 6,
+      "lens_mm": 24,
+      "move": "rack",
+      "travel_m": 0.0,
+      "dialogue_axis_side": -1.839
+    }
+  ],
+  "cut_metrics": [
+    {
+      "into_shot": 2,
+      "axis_angle_deg": 151.3,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 3,
+      "axis_angle_deg": 6.7,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 4,
+      "axis_angle_deg": 6.7,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 5,
+      "axis_angle_deg": 22.7,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 6,
+      "axis_angle_deg": 56.2,
+      "lens_step_mm": 26
+    },
+    {
+      "into_shot": 7,
+      "axis_angle_deg": 2.1,
+      "lens_step_mm": 11
+    },
+    {
+      "into_shot": 8,
+      "axis_angle_deg": 0.3,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 9,
+      "axis_angle_deg": 53.3,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 10,
+      "axis_angle_deg": 58.4,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 11,
+      "axis_angle_deg": 39.8,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 12,
+      "axis_angle_deg": 174.3,
+      "lens_step_mm": 11
+    },
+    {
+      "into_shot": 13,
+      "axis_angle_deg": 165.5,
+      "lens_step_mm": 26
+    },
+    {
+      "into_shot": 14,
+      "axis_angle_deg": 156.9,
+      "lens_step_mm": 0
+    },
+    {
+      "into_shot": 15,
+      "axis_angle_deg": 164.2,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 16,
+      "axis_angle_deg": 168.2,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 17,
+      "axis_angle_deg": 170.5,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 18,
+      "axis_angle_deg": 168.5,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 19,
+      "axis_angle_deg": 179.1,
+      "lens_step_mm": 0
+    },
+    {
+      "into_shot": 20,
+      "axis_angle_deg": 0.3,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 21,
+      "axis_angle_deg": 38.1,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 22,
+      "axis_angle_deg": 17.0,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 23,
+      "axis_angle_deg": 93.1,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 24,
+      "axis_angle_deg": 133.3,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 25,
+      "axis_angle_deg": 130.5,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 26,
+      "axis_angle_deg": 34.6,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 27,
+      "axis_angle_deg": 146.6,
+      "lens_step_mm": 0
+    },
+    {
+      "into_shot": 28,
+      "axis_angle_deg": 177.6,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 29,
+      "axis_angle_deg": 175.7,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 30,
+      "axis_angle_deg": 28.7,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 31,
+      "axis_angle_deg": 179.4,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 32,
+      "axis_angle_deg": 62.9,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 33,
+      "axis_angle_deg": 5.7,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 34,
+      "axis_angle_deg": 60.4,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 35,
+      "axis_angle_deg": 176.2,
+      "lens_step_mm": 20
+    },
+    {
+      "into_shot": 36,
+      "axis_angle_deg": 113.2,
+      "lens_step_mm": 15
+    },
+    {
+      "into_shot": 37,
+      "axis_angle_deg": 67.7,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 38,
+      "axis_angle_deg": 67.7,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 39,
+      "axis_angle_deg": 1.2,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 40,
+      "axis_angle_deg": 1.2,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 41,
+      "axis_angle_deg": 0.9,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 42,
+      "axis_angle_deg": 30.4,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 43,
+      "axis_angle_deg": 177.8,
+      "lens_step_mm": 50
+    },
+    {
+      "into_shot": 44,
+      "axis_angle_deg": 98.9,
+      "lens_step_mm": 0
+    },
+    {
+      "into_shot": 45,
+      "axis_angle_deg": 12.0,
+      "lens_step_mm": 35
+    },
+    {
+      "into_shot": 46,
+      "axis_angle_deg": 105.5,
+      "lens_step_mm": 26
+    }
+  ],
+  "notes": "Frontal visibility and prop silhouette were also checked in Eevee stills; detailed acting remains for final assets."
+}

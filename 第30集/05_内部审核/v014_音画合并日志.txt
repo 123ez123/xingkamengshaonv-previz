@@ -1,0 +1,53 @@
+ffmpeg version N-125365-g9a01c1cb6a-20260630 Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 15.2.0 (crosstool-NG 1.28.0.23_185f348)
+  configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-gpl --enable-version3 --disable-debug --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-vulkan --enable-libshaderc --enable-libvorbis --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-libaribb24 --enable-avisynth --enable-chromaprint --enable-libdav1d --enable-libdavs2 --enable-libdvdread --enable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --enable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librav1e --enable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --enable-libvidstab --enable-libvvenc --disable-whisper --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxvid --enable-libzimg --enable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20260630
+  libavutil      61.  2.100 / 61.  2.100
+  libavcodec     63.  2.100 / 63.  2.100
+  libavformat    63.  3.100 / 63.  3.100
+  libavdevice    63.  2.100 / 63.  2.100
+  libavfilter    12.  2.100 / 12.  2.100
+  libswscale     10.  2.100 / 10.  2.100
+  libswresample   7.  2.100 /  7.  2.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '第30集/05_内部审核/E30_v014_画面.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    date            : 2026/10/23 10:16:02
+    encoder         : Lavf61.7.100
+  Duration: 00:02:32.75, start: 0.000000, bitrate: 142 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 480x270 [SAR 1:1 DAR 16:9], 142 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+[aist#1:0/pcm_s16le @ 000001de9ebb5040] Guessed Channel Layout: stereo
+Input #1, wav, from '第30集/02_资产/声音/v012/E30_v012_全段临时混音.wav':
+  Duration: 00:02:32.75, bitrate: 1536 kb/s
+  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to '第30集/05_内部审核/E30_v014_悬浮萌宠_带声预览.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    date            : 2026/10/23 10:16:02
+    encoder         : Lavf63.3.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 480x270 [SAR 1:1 DAR 16:9], q=2-31, 142 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
+    Metadata:
+      encoder         : Lavc63.2.100 aac
+frame=  416 fps=0.0 q=-1.0 size=     512KiB time=00:00:17.33 bitrate= 242.0kbits/s speed=33.9x elapsed=0:00:00.51    
+frame=  837 fps=821 q=-1.0 size=    1280KiB time=00:00:34.87 bitrate= 300.7kbits/s speed=34.2x elapsed=0:00:01.01    
+frame= 1384 fps=895 q=-1.0 size=    2304KiB time=00:00:57.66 bitrate= 327.3kbits/s speed=37.3x elapsed=0:00:01.54    
+frame= 1852 fps=902 q=-1.0 size=    3072KiB time=00:01:17.16 bitrate= 326.1kbits/s speed=37.6x elapsed=0:00:02.05    
+frame= 2386 fps=925 q=-1.0 size=    3840KiB time=00:01:39.41 bitrate= 316.4kbits/s speed=38.5x elapsed=0:00:02.58    
+frame= 2982 fps=965 q=-1.0 size=    4864KiB time=00:02:04.25 bitrate= 320.7kbits/s speed=40.2x elapsed=0:00:03.09    
+frame= 3448 fps=957 q=-1.0 size=    5632KiB time=00:02:23.66 bitrate= 321.1kbits/s speed=39.9x elapsed=0:00:03.60    
+[mp4 @ 000001de9ccc7c40] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001de9cc445c0] video:2648KiB audio:3593KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.238203%
+frame= 3666 fps=968 q=-1.0 Lsize=    6318KiB time=00:02:32.75 bitrate= 338.9kbits/s speed=40.3x elapsed=0:00:03.78    
+[aac @ 000001de9ea9ea80] Qavg: 1040.844

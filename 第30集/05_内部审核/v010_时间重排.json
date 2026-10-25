@@ -1,0 +1,900 @@
+{
+  "changes": [
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_01",
+      "old_frames": [
+        1,
+        96
+      ],
+      "new_frames": [
+        1,
+        60
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.5
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_02",
+      "old_frames": [
+        97,
+        168
+      ],
+      "new_frames": [
+        61,
+        96
+      ],
+      "old_seconds": 3,
+      "new_seconds": 1.5
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_03",
+      "old_frames": [
+        169,
+        336
+      ],
+      "new_frames": [
+        97,
+        264
+      ],
+      "old_seconds": 7,
+      "new_seconds": 7.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_04",
+      "old_frames": [
+        337,
+        480
+      ],
+      "new_frames": [
+        265,
+        408
+      ],
+      "old_seconds": 6,
+      "new_seconds": 6.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_05",
+      "old_frames": [
+        481,
+        624
+      ],
+      "new_frames": [
+        409,
+        552
+      ],
+      "old_seconds": 6,
+      "new_seconds": 6.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_06",
+      "old_frames": [
+        625,
+        720
+      ],
+      "new_frames": [
+        553,
+        616
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.6666666666666665
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_07",
+      "old_frames": [
+        721,
+        768
+      ],
+      "new_frames": [
+        617,
+        644
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.1666666666666667
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_08",
+      "old_frames": [
+        769,
+        864
+      ],
+      "new_frames": [
+        645,
+        692
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.0
+    },
+    {
+      "scene": "30-1_精灵世界",
+      "shot": "01_09",
+      "old_frames": [
+        865,
+        1008
+      ],
+      "new_frames": [
+        693,
+        812
+      ],
+      "old_seconds": 6,
+      "new_seconds": 5.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_01",
+      "old_frames": [
+        1,
+        96
+      ],
+      "new_frames": [
+        1,
+        48
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_02",
+      "old_frames": [
+        97,
+        144
+      ],
+      "new_frames": [
+        49,
+        72
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_03",
+      "old_frames": [
+        145,
+        180
+      ],
+      "new_frames": [
+        73,
+        90
+      ],
+      "old_seconds": 1.5,
+      "new_seconds": 0.75
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_04",
+      "old_frames": [
+        181,
+        240
+      ],
+      "new_frames": [
+        91,
+        120
+      ],
+      "old_seconds": 2.5,
+      "new_seconds": 1.25
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_05",
+      "old_frames": [
+        241,
+        288
+      ],
+      "new_frames": [
+        121,
+        144
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_06",
+      "old_frames": [
+        289,
+        336
+      ],
+      "new_frames": [
+        145,
+        168
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_07",
+      "old_frames": [
+        337,
+        384
+      ],
+      "new_frames": [
+        169,
+        188
+      ],
+      "old_seconds": 2,
+      "new_seconds": 0.8333333333333334
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_08",
+      "old_frames": [
+        385,
+        420
+      ],
+      "new_frames": [
+        189,
+        206
+      ],
+      "old_seconds": 1.5,
+      "new_seconds": 0.75
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_09",
+      "old_frames": [
+        421,
+        480
+      ],
+      "new_frames": [
+        207,
+        236
+      ],
+      "old_seconds": 2.5,
+      "new_seconds": 1.25
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_10",
+      "old_frames": [
+        481,
+        528
+      ],
+      "new_frames": [
+        237,
+        262
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0833333333333333
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_11",
+      "old_frames": [
+        529,
+        576
+      ],
+      "new_frames": [
+        263,
+        282
+      ],
+      "old_seconds": 2,
+      "new_seconds": 0.8333333333333334
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_12",
+      "old_frames": [
+        577,
+        648
+      ],
+      "new_frames": [
+        283,
+        318
+      ],
+      "old_seconds": 3,
+      "new_seconds": 1.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_13",
+      "old_frames": [
+        649,
+        696
+      ],
+      "new_frames": [
+        319,
+        342
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_14",
+      "old_frames": [
+        697,
+        792
+      ],
+      "new_frames": [
+        343,
+        402
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_15",
+      "old_frames": [
+        793,
+        888
+      ],
+      "new_frames": [
+        403,
+        474
+      ],
+      "old_seconds": 4,
+      "new_seconds": 3.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_16",
+      "old_frames": [
+        889,
+        936
+      ],
+      "new_frames": [
+        475,
+        502
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.1666666666666667
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_17",
+      "old_frames": [
+        937,
+        1008
+      ],
+      "new_frames": [
+        503,
+        558
+      ],
+      "old_seconds": 3,
+      "new_seconds": 2.3333333333333335
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_18",
+      "old_frames": [
+        1009,
+        1056
+      ],
+      "new_frames": [
+        559,
+        582
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_19",
+      "old_frames": [
+        1057,
+        1200
+      ],
+      "new_frames": [
+        583,
+        738
+      ],
+      "old_seconds": 6,
+      "new_seconds": 6.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_20",
+      "old_frames": [
+        1201,
+        1248
+      ],
+      "new_frames": [
+        739,
+        762
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_21",
+      "old_frames": [
+        1249,
+        1392
+      ],
+      "new_frames": [
+        763,
+        870
+      ],
+      "old_seconds": 6,
+      "new_seconds": 4.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_22",
+      "old_frames": [
+        1393,
+        1440
+      ],
+      "new_frames": [
+        871,
+        892
+      ],
+      "old_seconds": 2,
+      "new_seconds": 0.9166666666666666
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_23",
+      "old_frames": [
+        1441,
+        1488
+      ],
+      "new_frames": [
+        893,
+        910
+      ],
+      "old_seconds": 2,
+      "new_seconds": 0.75
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_24",
+      "old_frames": [
+        1489,
+        1536
+      ],
+      "new_frames": [
+        911,
+        932
+      ],
+      "old_seconds": 2,
+      "new_seconds": 0.9166666666666666
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_25",
+      "old_frames": [
+        1537,
+        1584
+      ],
+      "new_frames": [
+        933,
+        956
+      ],
+      "old_seconds": 2,
+      "new_seconds": 1.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_26",
+      "old_frames": [
+        1585,
+        1656
+      ],
+      "new_frames": [
+        957,
+        986
+      ],
+      "old_seconds": 3,
+      "new_seconds": 1.25
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_27",
+      "old_frames": [
+        1657,
+        1776
+      ],
+      "new_frames": [
+        987,
+        1106
+      ],
+      "old_seconds": 5,
+      "new_seconds": 5.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_28",
+      "old_frames": [
+        1777,
+        1872
+      ],
+      "new_frames": [
+        1107,
+        1154
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_29",
+      "old_frames": [
+        1873,
+        1968
+      ],
+      "new_frames": [
+        1155,
+        1194
+      ],
+      "old_seconds": 4,
+      "new_seconds": 1.6666666666666667
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_30",
+      "old_frames": [
+        1969,
+        2088
+      ],
+      "new_frames": [
+        1195,
+        1290
+      ],
+      "old_seconds": 5,
+      "new_seconds": 4.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_31",
+      "old_frames": [
+        2089,
+        2472
+      ],
+      "new_frames": [
+        1291,
+        1638
+      ],
+      "old_seconds": 16,
+      "new_seconds": 14.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_32",
+      "old_frames": [
+        2473,
+        2568
+      ],
+      "new_frames": [
+        1639,
+        1698
+      ],
+      "old_seconds": 4,
+      "new_seconds": 2.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_33",
+      "old_frames": [
+        2569,
+        2688
+      ],
+      "new_frames": [
+        1699,
+        1794
+      ],
+      "old_seconds": 5,
+      "new_seconds": 4.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_34",
+      "old_frames": [
+        2689,
+        2856
+      ],
+      "new_frames": [
+        1795,
+        1938
+      ],
+      "old_seconds": 7,
+      "new_seconds": 6.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_35",
+      "old_frames": [
+        2857,
+        3120
+      ],
+      "new_frames": [
+        1939,
+        2142
+      ],
+      "old_seconds": 11,
+      "new_seconds": 8.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_36",
+      "old_frames": [
+        3121,
+        3456
+      ],
+      "new_frames": [
+        2143,
+        2442
+      ],
+      "old_seconds": 14,
+      "new_seconds": 12.5
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_37",
+      "old_frames": [
+        3457,
+        3600
+      ],
+      "new_frames": [
+        2443,
+        2586
+      ],
+      "old_seconds": 6,
+      "new_seconds": 6.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_38",
+      "old_frames": [
+        3601,
+        3744
+      ],
+      "new_frames": [
+        2587,
+        2706
+      ],
+      "old_seconds": 6,
+      "new_seconds": 5.0
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_39",
+      "old_frames": [
+        3745,
+        3816
+      ],
+      "new_frames": [
+        2707,
+        2746
+      ],
+      "old_seconds": 3,
+      "new_seconds": 1.6666666666666667
+    },
+    {
+      "scene": "30-2_操场夜",
+      "shot": "02_40",
+      "old_frames": [
+        3817,
+        3960
+      ],
+      "new_frames": [
+        2747,
+        2854
+      ],
+      "old_seconds": 6,
+      "new_seconds": 4.5
+    }
+  ],
+  "maps": {
+    "30-1_精灵世界": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        97.0,
+        61.0
+      ],
+      [
+        169.0,
+        97.0
+      ],
+      [
+        337.0,
+        265.0
+      ],
+      [
+        481.0,
+        409.0
+      ],
+      [
+        625.0,
+        553.0
+      ],
+      [
+        721.0,
+        617.0
+      ],
+      [
+        769.0,
+        645.0
+      ],
+      [
+        865.0,
+        693.0
+      ],
+      [
+        1009.0,
+        813.0
+      ]
+    ],
+    "30-2_操场夜": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        97.0,
+        49.0
+      ],
+      [
+        145.0,
+        73.0
+      ],
+      [
+        181.0,
+        91.0
+      ],
+      [
+        241.0,
+        121.0
+      ],
+      [
+        289.0,
+        145.0
+      ],
+      [
+        337.0,
+        169.0
+      ],
+      [
+        385.0,
+        189.0
+      ],
+      [
+        421.0,
+        207.0
+      ],
+      [
+        481.0,
+        237.0
+      ],
+      [
+        529.0,
+        263.0
+      ],
+      [
+        577.0,
+        283.0
+      ],
+      [
+        649.0,
+        319.0
+      ],
+      [
+        697.0,
+        343.0
+      ],
+      [
+        793.0,
+        403.0
+      ],
+      [
+        889.0,
+        475.0
+      ],
+      [
+        937.0,
+        503.0
+      ],
+      [
+        1009.0,
+        559.0
+      ],
+      [
+        1057.0,
+        583.0
+      ],
+      [
+        1201.0,
+        739.0
+      ],
+      [
+        1249.0,
+        763.0
+      ],
+      [
+        1393.0,
+        871.0
+      ],
+      [
+        1441.0,
+        893.0
+      ],
+      [
+        1489.0,
+        911.0
+      ],
+      [
+        1537.0,
+        933.0
+      ],
+      [
+        1585.0,
+        957.0
+      ],
+      [
+        1657.0,
+        987.0
+      ],
+      [
+        1777.0,
+        1107.0
+      ],
+      [
+        1873.0,
+        1155.0
+      ],
+      [
+        1969.0,
+        1195.0
+      ],
+      [
+        2089.0,
+        1291.0
+      ],
+      [
+        2473.0,
+        1639.0
+      ],
+      [
+        2569.0,
+        1699.0
+      ],
+      [
+        2689.0,
+        1795.0
+      ],
+      [
+        2857.0,
+        1939.0
+      ],
+      [
+        3121.0,
+        2143.0
+      ],
+      [
+        3457.0,
+        2443.0
+      ],
+      [
+        3601.0,
+        2587.0
+      ],
+      [
+        3745.0,
+        2707.0
+      ],
+      [
+        3817.0,
+        2747.0
+      ],
+      [
+        3961.0,
+        2855.0
+      ]
+    ]
+  }
+}

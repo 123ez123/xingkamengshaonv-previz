@@ -1,0 +1,531 @@
+{
+  "file": "D:\\KIMI\\星卡梦少女真人剧\\第29集\\04_新版预演\\Astra重做_20261025\\第29集_最终白模镜头预演.blend",
+  "sha256": "71b68d878c2ba2321f4e016b72445f7ad22bfd5e6c28d85d50c1fbfa28aa43dd",
+  "reopen": "passed",
+  "frames": [
+    1,
+    7392
+  ],
+  "fps": [
+    24,
+    24
+  ],
+  "resolution": [
+    1280,
+    720
+  ],
+  "camera_markers": 88,
+  "libraries": [],
+  "images": [
+    {
+      "name": "01-幽冥长枪.jpeg",
+      "packed": true
+    },
+    {
+      "name": "05-冰弓箭.png",
+      "packed": true
+    },
+    {
+      "name": "08-冰箭卡牌.png",
+      "packed": true
+    },
+    {
+      "name": "Ai精灵模卡.png",
+      "packed": true
+    },
+    {
+      "name": "严诺一变身装.png",
+      "packed": true
+    },
+    {
+      "name": "信号精灵.jpg",
+      "packed": true
+    },
+    {
+      "name": "冰鉴精灵.png",
+      "packed": true
+    },
+    {
+      "name": "冰鉴精灵动作.png",
+      "packed": true
+    },
+    {
+      "name": "冰麒麟.jpg",
+      "packed": true
+    },
+    {
+      "name": "吉卜星愿狐冰果.png",
+      "packed": true
+    },
+    {
+      "name": "吉卜星愿狐粉桃.png",
+      "packed": true
+    },
+    {
+      "name": "吉卜星愿狐紫珞.png",
+      "packed": true
+    },
+    {
+      "name": "君子兰精灵.jpg",
+      "packed": true
+    },
+    {
+      "name": "君子兰长剑.jpeg",
+      "packed": true
+    },
+    {
+      "name": "夜晚的操场1.jpg",
+      "packed": true
+    },
+    {
+      "name": "夜晚的操场2.jpg",
+      "packed": true
+    },
+    {
+      "name": "幽冥精灵.jpg",
+      "packed": true
+    },
+    {
+      "name": "操场.png",
+      "packed": true
+    },
+    {
+      "name": "操场3.png",
+      "packed": true
+    },
+    {
+      "name": "桃子变身装.png",
+      "packed": true
+    },
+    {
+      "name": "欧阳雪模卡.png",
+      "packed": true
+    },
+    {
+      "name": "步行街.png",
+      "packed": true
+    },
+    {
+      "name": "热搜精灵.jpg",
+      "packed": true
+    },
+    {
+      "name": "玄舞精灵.jpg",
+      "packed": true
+    },
+    {
+      "name": "舞台.jpg",
+      "packed": true
+    },
+    {
+      "name": "舞台2.png",
+      "packed": true
+    },
+    {
+      "name": "苍冥夜.jpg",
+      "packed": true
+    },
+    {
+      "name": "贺岁花精灵.png",
+      "packed": true
+    }
+  ],
+  "sounds": [
+    {
+      "name": "D08.wav",
+      "packed": true
+    },
+    {
+      "name": "D10.wav",
+      "packed": true
+    },
+    {
+      "name": "D14.wav",
+      "packed": true
+    },
+    {
+      "name": "D15.wav",
+      "packed": true
+    },
+    {
+      "name": "D17.wav",
+      "packed": true
+    },
+    {
+      "name": "D18.wav",
+      "packed": true
+    },
+    {
+      "name": "D19.wav",
+      "packed": true
+    },
+    {
+      "name": "D21.wav",
+      "packed": true
+    },
+    {
+      "name": "D22.wav",
+      "packed": true
+    },
+    {
+      "name": "D23.wav",
+      "packed": true
+    },
+    {
+      "name": "D30.wav",
+      "packed": true
+    },
+    {
+      "name": "D32.wav",
+      "packed": true
+    },
+    {
+      "name": "D33.wav",
+      "packed": true
+    },
+    {
+      "name": "D35.wav",
+      "packed": true
+    },
+    {
+      "name": "D36.wav",
+      "packed": true
+    },
+    {
+      "name": "D37.wav",
+      "packed": true
+    },
+    {
+      "name": "D39.wav",
+      "packed": true
+    },
+    {
+      "name": "D40.wav",
+      "packed": true
+    },
+    {
+      "name": "D56.wav",
+      "packed": true
+    },
+    {
+      "name": "D65.wav",
+      "packed": true
+    },
+    {
+      "name": "D69.wav",
+      "packed": true
+    },
+    {
+      "name": "D70.wav",
+      "packed": true
+    },
+    {
+      "name": "D72.wav",
+      "packed": true
+    },
+    {
+      "name": "D73.wav",
+      "packed": true
+    },
+    {
+      "name": "临时120BPM节拍_无歌词.wav",
+      "packed": true
+    },
+    {
+      "name": "临时冲击.wav",
+      "packed": true
+    },
+    {
+      "name": "临时星光.wav",
+      "packed": true
+    },
+    {
+      "name": "本轮审核混音_308秒.wav",
+      "packed": true
+    },
+    {
+      "name": "本轮节拍_218秒.wav",
+      "packed": true
+    }
+  ],
+  "sequence_dependencies": [
+    {
+      "场景": "审核_完整24fps_含叠化",
+      "type": "MOVIE",
+      "path": "//..\\..\\06_输出\\Astra重做_20261025\\完整预演_无声.mp4",
+      "exists": true
+    },
+    {
+      "场景": "审核_完整24fps_含叠化",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\本轮审核混音_308秒.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D08.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D10.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D14.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D15.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D17.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D18.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D19.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D21.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D22.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D23.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D30.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D32.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D33.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D35.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D36.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D37.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D39.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D40.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D56.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D65.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D69.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D70.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D72.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\D73.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时120BPM节拍_无歌词.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时冲击.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\本轮节拍_218秒.wav",
+      "packed": true,
+      "exists": true
+    },
+    {
+      "场景": "第29集_Astra_连续场面",
+      "type": "SOUND",
+      "path": "//..\\..\\02_资产\\Astra重做_20261025\\声音\\临时星光.wav",
+      "packed": true,
+      "exists": true
+    }
+  ],
+  "old_file_unchanged": true,
+  "attack_samples": [
+    {
+      "object": "袭击黑球_0",
+      "seconds": [
+        4.9,
+        5.6
+      ],
+      "distance_m": 10.025,
+      "mean_speed_m_s": 14.321,
+      "note": "仅爆发区间几何速度；摄影机中的速度与命中反应仍以实际回放审核"
+    },
+    {
+      "object": "袭击黑球_0",
+      "seconds": [
+        28.4,
+        29.0
+      ],
+      "distance_m": 11.45,
+      "mean_speed_m_s": 19.083,
+      "note": "仅爆发区间几何速度；摄影机中的速度与命中反应仍以实际回放审核"
+    },
+    {
+      "object": "苍冥夜_本轮黑雾根",
+      "seconds": [
+        247,
+        249.6
+      ],
+      "distance_m": 14.701,
+      "mean_speed_m_s": 5.654,
+      "note": "仅爆发区间几何速度；摄影机中的速度与命中反应仍以实际回放审核"
+    }
+  ],
+  "user_approval": "not_claimed"
+}

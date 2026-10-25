@@ -1,0 +1,18 @@
+{
+  "reopened": true,
+  "shot3_frames_checked": 96,
+  "shot3_issues": [],
+  "microphone_tip_world_z": {
+    "178": 1.0399999618530273,
+    "196": 0.9067330360412598,
+    "268": 0.9067330360412598,
+    "285": 1.0399999618530273
+  },
+  "prior_final_audit": "电影化_v12_最终核验.json",
+  "shot_count": 14,
+  "seconds": 62,
+  "engine": "BLENDER_EEVEE",
+  "original_voices_preserved": true,
+  "packed_sound_count": 9,
+  "viewport_mode": "RENDERED"
+}

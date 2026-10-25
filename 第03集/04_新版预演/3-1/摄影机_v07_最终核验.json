@@ -1,0 +1,41 @@
+{
+  "reopened": true,
+  "v04_all_frame_scan": "摄影机_v04_筛查.json",
+  "tail_frames_checked": [
+    1465,
+    1466,
+    1467,
+    1468,
+    1469,
+    1470,
+    1471,
+    1472,
+    1473,
+    1474,
+    1475,
+    1476,
+    1477,
+    1478,
+    1479,
+    1480,
+    1481,
+    1482,
+    1483,
+    1484,
+    1485,
+    1486,
+    1487,
+    1488
+  ],
+  "tail_face_patch_9_ray_points": true,
+  "other_animation_unchanged_from_v04": true,
+  "all_audio_packed": true,
+  "sound_count": 8,
+  "linked_libraries": 0,
+  "rapid_action_representatives": "审核帧_v06/22—24与30镜；这些相机与v07一致",
+  "tail_representatives": [
+    1465,
+    1476,
+    1488
+  ]
+}

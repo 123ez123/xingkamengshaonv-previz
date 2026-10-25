@@ -1,0 +1,949 @@
+{
+  "segments": [
+    {
+      "segment": 1,
+      "folder": "P01_受击与识别能量循环",
+      "seconds": 27.958333333333332,
+      "video_sha256": "c50687d3cd4ac97037e1d29bbb781cf689f36f721d129b0e8152466a329104f2",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 16,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "AI精灵",
+        "热搜精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 2
+    },
+    {
+      "segment": 2,
+      "folder": "P02_再次躲闪与净化任务",
+      "seconds": 19.583333333333332,
+      "video_sha256": "2ad386b6bc3d9719e3e025cf0ea38c88971731fc1640129f67942f10fcb36bc1",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 13,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "AI精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 1
+    },
+    {
+      "segment": 3,
+      "folder": "P03_发现传播办法并达成共识",
+      "seconds": 24.5,
+      "video_sha256": "df87fdb8a06c0aa4ca91db2b2ba340c391feb0723371c6b95a75f9fc8829e04f",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 15,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "AI精灵",
+        "热搜精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 4
+    },
+    {
+      "segment": 4,
+      "folder": "P04_合击争取时差与歌舞开场",
+      "seconds": 29.375,
+      "video_sha256": "54117f57fd6d9bb2f1665c7b2ffa0198ffb1a2dd087463979ba7d233c99421b5",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 15,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 4
+    },
+    {
+      "segment": 5,
+      "folder": "P05_AI接令与直播准备",
+      "seconds": 20.666666666666668,
+      "video_sha256": "f7fac325c41e22fba0871d3a0678d154f1b7f3327b7fd3bda5de1fbf17d7f2dc",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 14,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "AI精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 2
+    },
+    {
+      "segment": 6,
+      "folder": "P06_信号接令与伙伴配合",
+      "seconds": 27.625,
+      "video_sha256": "18b12c28a12628d4e64055b06e7a32221471ec8a25ea4e5993189df1a9cfedc9",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 14,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "热搜精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 3
+    },
+    {
+      "segment": 7,
+      "folder": "P07_热搜接令与幕墙衔接",
+      "seconds": 17.375,
+      "video_sha256": "fa59f1f187f5ee4e751e9da48f9b86b6f5ccaab3020c9c069d521a1ae7cf92e2",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 17,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "AI精灵",
+        "热搜精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 2
+    },
+    {
+      "segment": 8,
+      "folder": "P08_街头情绪松动与净化感知",
+      "seconds": 21.0,
+      "video_sha256": "6a79f6d30c332a024ddbb1780adb340569eabe243d81e2d3ae1c6c1e252b4749",
+      "formal_images_copied": 3,
+      "missing_or_undesignated": 5,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一"
+      ],
+      "dialogue_count": 0
+    },
+    {
+      "segment": 9,
+      "folder": "P09_路人恢复与直播执行",
+      "seconds": 30.0,
+      "video_sha256": "992af1808578abf31d34a7d91e37111eef10c98aa7974e0d9f683391951293c7",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 18,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "AI精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 0
+    },
+    {
+      "segment": 10,
+      "folder": "P10_净化融入歌声并扩散全城",
+      "seconds": 26.291666666666668,
+      "video_sha256": "a4da7c15d089c9276e0fb1edc4f68d7633844382b7606dfeac9576027390adb3",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 12,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "AI精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 1
+    },
+    {
+      "segment": 11,
+      "folder": "P11_断供反扑与守护者阻挡",
+      "seconds": 28.25,
+      "video_sha256": "6c3e04e67e747d3fceaf5933d34a57f66103bbf19c22de3d5c375a0a81cffeea",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 18,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "AI精灵",
+        "热搜精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 5
+    },
+    {
+      "segment": 12,
+      "folder": "P12_防线承压与粉桃想到办法",
+      "seconds": 19.0,
+      "video_sha256": "87594cec5df1020e3ad7fdf84c35df012784821a9ea2167ce4011a05cc33bc82",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 15,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "玄舞精灵",
+        "热搜精灵",
+        "信号精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 0
+    },
+    {
+      "segment": 13,
+      "folder": "P13_三宠相抵与星光升空",
+      "seconds": 19.0,
+      "video_sha256": "23576cf8c2b2680368380a100df7c7e89eb272f788fed9faa1266f2477c6e396",
+      "formal_images_copied": 6,
+      "missing_or_undesignated": 13,
+      "cast": [
+        "桃子",
+        "欧阳雪",
+        "严诺一",
+        "炮仗花精灵",
+        "君子兰精灵",
+        "冰箭精灵",
+        "冰麒麟",
+        "幽冥精灵",
+        "AI精灵",
+        "粉桃",
+        "冰果",
+        "紫珞"
+      ],
+      "dialogue_count": 0
+    }
+  ],
+  "asset_copies": [
+    {
+      "segment": 1,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 1,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 1,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 1,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 1,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 1,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 2,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 2,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 2,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 2,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 2,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 2,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 3,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 3,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 3,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 3,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 3,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 3,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 4,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 4,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 4,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 4,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 4,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 4,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 5,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 5,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 5,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 5,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 5,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 5,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 6,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 6,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 6,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 6,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 6,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 6,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 7,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 7,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 7,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 7,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 7,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 7,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 8,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 8,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 8,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 9,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 9,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 9,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 9,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 9,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 9,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 10,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 10,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 10,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 10,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 10,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 10,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 11,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 11,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 11,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 11,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 11,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 11,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 12,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 12,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 12,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 12,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 12,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 12,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    },
+    {
+      "segment": 13,
+      "role": "桃子",
+      "file": "资产/正式角色图/桃子变身装.png",
+      "source": "02_资产\\正式图\\桃子变身装.png",
+      "sha256": "4b7a38a59808797152e472cdce042954f959a6848d0502b5866c10744b67f3d9"
+    },
+    {
+      "segment": 13,
+      "role": "欧阳雪",
+      "file": "资产/正式角色图/欧阳雪动作.png",
+      "source": "02_资产\\正式图\\欧阳雪动作.png",
+      "sha256": "76e4781534347567285347f54b2e2c00ca056d3e9949ab739d5e43f1cd21abbf"
+    },
+    {
+      "segment": 13,
+      "role": "严诺一",
+      "file": "资产/正式角色图/严诺一变身装.png",
+      "source": "02_资产\\正式图\\严诺一变身装.png",
+      "sha256": "d28ac493c7041dafde4c1f628caae145b63a373ead24ffccc4e905411779b804"
+    },
+    {
+      "segment": 13,
+      "role": "粉桃",
+      "file": "资产/正式角色图/吉卜星愿狐粉桃整合图.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+      "sha256": "8ac3614a9e0a2e3cc3def33039317988b51424dfc8e858896a5411c8f1cf8dba"
+    },
+    {
+      "segment": 13,
+      "role": "冰果",
+      "file": "资产/正式角色图/吉卜星愿狐冰果_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+      "sha256": "c27f6c8e22ba8a38f39d83290a5667bff83784438f74654bcae383eb7c4bc72d"
+    },
+    {
+      "segment": 13,
+      "role": "紫珞",
+      "file": "资产/正式角色图/吉卜星愿狐紫珞_发光.png",
+      "source": "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+      "sha256": "d411a42499a6e69c5b786d5de246a72fb17690ad7aa957c883da02db77550e5f"
+    }
+  ],
+  "total_segments": 13,
+  "total_formal_image_copies": 75,
+  "unique_formal_sources": [
+    "02_资产\\正式图\\严诺一变身装.png",
+    "02_资产\\正式图\\吉卜星愿狐冰果_发光.png",
+    "02_资产\\正式图\\吉卜星愿狐粉桃整合图.png",
+    "02_资产\\正式图\\吉卜星愿狐紫珞_发光.png",
+    "02_资产\\正式图\\桃子变身装.png",
+    "02_资产\\正式图\\欧阳雪动作.png"
+  ],
+  "all_video_hashes_match": true,
+  "all_copied_images_hashes_match": true,
+  "dialogue_count": 24,
+  "dialogue_unique_assignment": [
+    [
+      8,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      15,
+      3
+    ],
+    [
+      17,
+      3
+    ],
+    [
+      18,
+      3
+    ],
+    [
+      19,
+      3
+    ],
+    [
+      21,
+      4
+    ],
+    [
+      22,
+      4
+    ],
+    [
+      23,
+      4
+    ],
+    [
+      30,
+      4
+    ],
+    [
+      32,
+      5
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      35,
+      6
+    ],
+    [
+      36,
+      6
+    ],
+    [
+      37,
+      6
+    ],
+    [
+      39,
+      7
+    ],
+    [
+      40,
+      7
+    ],
+    [
+      56,
+      10
+    ],
+    [
+      65,
+      11
+    ],
+    [
+      69,
+      11
+    ],
+    [
+      70,
+      11
+    ],
+    [
+      72,
+      11
+    ],
+    [
+      73,
+      11
+    ]
+  ],
+  "unexecuted": "未上传/平台点选/付费生成；正式缺图未假装齐备。"
+}

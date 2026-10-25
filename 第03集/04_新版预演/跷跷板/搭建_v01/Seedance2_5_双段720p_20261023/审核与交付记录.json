@@ -1,0 +1,46 @@
+{
+  "version": "Seedance2_5_双段720p_20261023",
+  "rendered_frames": 1016,
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "parts_frames": [
+    374,
+    642
+  ],
+  "parts_seconds": [
+    15.583333333333334,
+    26.75
+  ],
+  "gap_or_overlap_frames": 0,
+  "source_camera_markers_checked_all_frames": true,
+  "representative_frames_inspected": 72,
+  "playback": {
+    "speed": 1,
+    "first_ended": true,
+    "second_ended": true,
+    "audio": "silent reference; dialogue written in prompts",
+    "inspection_scope": "1x playback to end plus start/mid/end contact sheets; no claim of human inspection of every frame"
+  },
+  "dialogue_source_frames": [
+    203,
+    398,
+    449
+  ],
+  "colors": {
+    "1": "red",
+    "2": "green",
+    "3": "yellow",
+    "4": "blue"
+  },
+  "actual_image_binding": "user will select images using @ templates",
+  "platform_generation_performed": false,
+  "platform_limits_verified": false,
+  "remaining_limitations": [
+    "previs proxy acting rather than final character performance",
+    "no temporary spoken dialogue in reference MP4s",
+    "image identities not yet selected on platform"
+  ]
+}

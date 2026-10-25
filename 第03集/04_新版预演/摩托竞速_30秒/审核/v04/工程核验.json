@@ -1,0 +1,36 @@
+{
+  "reopened": true,
+  "fps": 24,
+  "frame_range": [
+    1,
+    720
+  ],
+  "duration_s": 30.0,
+  "active_camera_cuts": 14,
+  "cut_frames": [
+    1,
+    73,
+    121,
+    181,
+    241,
+    301,
+    337,
+    385,
+    445,
+    505,
+    565,
+    601,
+    637,
+    679
+  ],
+  "saved_camera_count_including_archive": 15,
+  "low_camera_outside_wall_frames": [],
+  "red_head_frame_warnings_excluding_intentional_detail_shots": [],
+  "approx_bike_side_clearance_m": 0.5399998569488526,
+  "approx_red_wall_clearance_m": 0.5649998092651369,
+  "front_wheel_finish_frames": {
+    "RED": 665,
+    "BLUE": 669
+  },
+  "external_libraries": 0
+}

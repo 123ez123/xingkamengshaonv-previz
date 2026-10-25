@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "护花铜铃_透明钟形轮廓"
+  ],
+  "property": "use_backface_culling=True",
+  "evidence": "透明罩景深试验/背面剔除.jpg",
+  "reason": "罩内观察的Eevee透明面深度干扰目标人物景深；对照渲染确认",
+  "cameras_actions_audio_unchanged": true,
+  "rechecked_shots": [
+    14,
+    16,
+    18
+  ]
+}

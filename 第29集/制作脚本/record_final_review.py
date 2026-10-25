@@ -1,0 +1,35 @@
+import json,hashlib
+from pathlib import Path
+EP=Path(__file__).resolve().parents[1];REV=EP/'06_输出/审核材料'
+media=json.loads((REV/'最终视频核验.json').read_text(encoding='utf-8'))
+receipt={
+ 'date':'2026-10-22',
+ 'method':'本地浏览器视频播放器1倍速带声音播放，读取播放器状态并查看每0.5秒留存的图像；不是人工逐句听审。',
+ 'ended':True,
+ 'full_playback':{
+  'sha256':'cff5683eb10563992f05486101412aa123005756fab14f2af53ca70f34af90bd',
+  'duration_seconds':310.625,'ended':True,'playback_rate':1,'muted':False,'volume':1,
+  'presented_frames':7456,'encoded_frames':7455,'dropped_frames':0,
+  'history_images':622,'history_pages_reviewed':list(range(1,19)),
+  'sampling_seconds':0.5,
+  'time_observations':[{'video':45.446,'wall':45.5},{'video':84.198,'wall':84.3},{'video':134.781,'wall':134.8},{'video':309.845,'wall':309.9}],
+  'note':'presented计入初始海报/展示帧；编码帧数以ffprobe为准。结束后墙钟继续走，不作为影片长度。'},
+ 'repair':{'shot':51,'frames':[3891,3914],
+  'defect':'舞台取源场景的切镜标记在渲染时重新绑定幕墙机位，造成补渲源为灰底。',
+  'fix':'补渲脚本移除时间轴切镜标记后指定舞台相机；重新补渲24帧、合成并编码；工程重封装、重开。',
+  'other_rendered_source_frames_and_audio_unchanged':True,
+  'black_interval_checked':[2070,2081],
+  'final_full_movie_sha256':media['sha256']},
+ 'final_repair_playback':{'source_range_seconds':[158,170],
+  'clip_sha256':hashlib.sha256((REV/'本地审片/transition.mp4').read_bytes()).hexdigest(),
+  'duration_seconds':12,'ended':True,'playback_rate':1,'muted':False,'volume':1,
+  'presented_frames':288,'dropped_frames':0,'wall_seconds':12.1,'history_images':24,
+  'visual_result':'舞台图像正常出现，随后叠化为幕墙视频，继续切入步行街。复核F3908为实际交叠画面。'},
+ 'limitations':['最终哈希文件进行了完整解码和局部12秒回放，未再次全片1倍速播放。',
+  '0.5秒观察图并非逐像素审查；近景射线、群像检查和Eevee代表图作为补充。',
+  '未宣称真人听审、正式配音或正式歌曲验收。']}
+(REV/'连续回放记录_终版.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2),encoding='utf-8')
+p=REV/'最终图板来源.json';d=json.loads(p.read_text(encoding='utf-8'))
+d['eevee']='以v13代表图为基础，v14发现镜头和v16更新群像/执行镜头局部替换；最终54张。Workbench依据逐帧来源映射，v15替换40/41、v16替换47/68；其余摄影、几何及调度沿已核验源。灯光在Workbench中不生效。'
+p.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')
+print('REVIEW_RECEIPT_WRITTEN',media['sha256'])
